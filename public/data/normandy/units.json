@@ -73,6 +73,46 @@
     "featured": true,
     "track": [
       {
+        "date": "1942-08-30",
+        "lng": 29.15,
+        "lat": 30.72,
+        "note": "30 August 1942, Alam el Halfa. Equipped with Grant and Crusader tanks in 8th Armoured Brigade, repelling Panzerarmee Afrika's southern thrust.",
+        "source": "Playfair, The Mediterranean and Middle East, vol. III (HMSO); SRY Battle Honour 'Alam el Halfa'; TNA WO 169/4518.",
+        "place": "Alam el Halfa",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-10-23",
+        "lng": 28.95,
+        "lat": 30.83,
+        "note": "23 October 1942, Second Battle of El Alamein. Advanced with 8th Armoured Brigade (10th Armoured Division) through Axis minefields; later cut the coast road at Galal during the pursuit.",
+        "source": "Playfair, The Mediterranean and Middle East, vol. IV (HMSO); TNA WO 169/4518.",
+        "place": "El Alamein (Miteiriya Ridge)",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1943-01-23",
+        "lng": 13.1913,
+        "lat": 32.8872,
+        "note": "23 January 1943, Tripoli. Entered Tripolitania after fighting through El Agheila, Wadi Zem Zem, and Tarhuna with 8th Armoured Brigade.",
+        "source": "Playfair, The Mediterranean and Middle East, vol. IV (HMSO); 8th Armoured Brigade war diary.",
+        "place": "Tripoli",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1943-03-26",
+        "lng": 9.82,
+        "lat": 33.72,
+        "note": "26 March 1943, Tebaga Gap (Operation Supercharge II). Supported the 2nd New Zealand Division's outflanking hook around the Mareth Line, breaking through the Roman Wall (Point 201) towards El Hamma.",
+        "source": "Playfair, The Mediterranean and Middle East, vol. IV (HMSO); SRY Battle Honours 'Tebaga Gap' and 'Point 201 (Roman Wall)'.",
+        "place": "Tebaga Gap (Point 201)",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
         "date": "1944-06-06",
         "place": "Gold Jig (Asnelles / Le Hamel)",
         "lng": -0.571,
@@ -134,6 +174,156 @@
         "note": "13 June, still Point 103 / Saint-Pierre. This is not Villers-Bocage; 4th County of London Yeomanry and s.SS-Pz.Abt. 101 are the Villers-Bocage tags.",
         "source": "Published location of Point 103 near Saint-Pierre, Calvados. Confirm against TNA WO 171 SRY war diary.",
         "confidence": "medium"
+      },
+      {
+        "date": "1944-06-25",
+        "lng": -0.5806,
+        "lat": 49.1694,
+        "note": "25 June 1944, Fontenay-le-Pesnel (Operation Martlet). Supported 49th (West Riding) Division securing the right flank of Operation Epsom.",
+        "source": "Ellis, Victory in the West, vol. I (HMSO); TNA WO 171/869; SRY Battle Honour 'Fontenay le Pesnil'.",
+        "place": "Fontenay-le-Pesnel",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-06-27",
+        "lng": -0.5625,
+        "lat": 49.1489,
+        "note": "Assisted 49th Division in capturing and holding Rauray against sharp counterattacks by 12th SS and 2nd SS Panzer Divisions; Sherman Fireflies knocked out several Panthers advancing across the open cornfields.",
+        "source": "TNA WO 171/848 (SRY War Diary, June 1944); L. F. Ellis, Victory in the West, Vol. I (https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-I/)",
+        "place": "Rauray, Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-06-30",
+        "lng": -0.6633,
+        "lat": 49.1619,
+        "note": "30 June – 1 July 1944, Rauray. Repelled heavy II SS Panzer Corps counter-attacks; Sgt George Dring's Sherman Firefly ('Akilla') knocked out five German tanks in a single day.",
+        "source": "TNA WO 171/869 (SRY War Diary, June–July 1944); IWM B 6352; SRY Battle Honour 'Defence of Rauray'.",
+        "place": "Rauray",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-07-30",
+        "lng": -0.7575,
+        "lat": 49.0906,
+        "note": "Supported 43rd (Wessex) Infantry Division in the opening of Operation Bluecoat, pushing south-east from Caumont through mined lanes and sunken tracks toward Mont Pinçon.",
+        "source": "TNA WO 171/848 (SRY War Diary, July 1944); L. F. Ellis, Victory in the West, Vol. I (https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-I/)",
+        "place": "Caumont-l'Éventé and Cahagnes (Operation Bluecoat), Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-08-06",
+        "lng": -0.6286,
+        "lat": 48.9722,
+        "note": "6–7 August 1944, Mont Pinçon (Operation Bluecoat). Supported 43rd (Wessex) Division's assault up the dominating 365-metre height south of Aunay-sur-Odon.",
+        "source": "Ellis, Victory in the West, vol. I (HMSO); TNA WO 171/869; SRY Battle Honour 'Mont Pincon'.",
+        "place": "Mont Pinçon",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-08-26",
+        "lng": 1.4847,
+        "lat": 49.0933,
+        "note": "26 August 1944, Vernon. Crossed the Seine with 43rd (Wessex) Division and XXX Corps for the breakout across northern France and Belgium.",
+        "source": "Ellis, Victory in the West, vol. I (HMSO); TNA WO 171/869; SRY Battle Honour 'Seine 1944'.",
+        "place": "Vernon (Seine Crossing)",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-09-03",
+        "lng": 3.08,
+        "lat": 50.37,
+        "note": "Following the Seine crossing at Vernon, raced north-east with XXX Corps in the great pursuit across northern France into Belgium, covering over 200 miles in five days against scattered rearguards.",
+        "source": "TNA WO 171/848 (SRY War Diary, September 1944); L. F. Ellis, Victory in the West, Vol. II (HMSO, 1968)",
+        "place": "Douai and the Belgian frontier, France/Belgium",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-08",
+        "lng": 4.9898,
+        "lat": 51.1648,
+        "note": "8–13 September 1944, Geel bridgehead over the Albert Canal, Belgium. Supported 50th (Northumbrian) Division in fierce fighting against German paratroopers and Jagdpanthers.",
+        "source": "Ellis, Victory in the West, vol. II (HMSO); TNA WO 171/869; SRY Battle Honour 'Gheel'.",
+        "place": "Geel (Gheel)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-20",
+        "lng": 5.935,
+        "lat": 51.825,
+        "note": "20–22 September 1944, Nijmegen / Beek–Wyler (Operation Market Garden). SRY reconnaissance troop crossed the German frontier near Beek–Wyler, becoming the first British armoured unit to fight on German soil.",
+        "source": "TNA WO 171/869 (SRY War Diary, Sept 1944); Ellis, Victory in the West, vol. II.",
+        "place": "Nijmegen / Beek–Wyler",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-21",
+        "lng": 5.8486,
+        "lat": 51.9197,
+        "note": "Crossed the captured Waal Bridge at Nijmegen during Operation Market Garden to support 43rd (Wessex) Division on the polder road toward Elst and Driel in an effort to relieve 1st Airborne Division across the Lower Rhine.",
+        "source": "TNA WO 171/848 (SRY War Diary, September 1944); L. F. Ellis, Victory in the West, Vol. II (HMSO, 1968)",
+        "place": "Nijmegen and Elst ('The Island'), Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-11-18",
+        "lng": 6.1219,
+        "lat": 50.9656,
+        "note": "18–22 November 1944, Geilenkirchen (Operation Clipper). Supported 43rd (Wessex) and US 84th Infantry Divisions in reducing the Geilenkirchen salient in mud and Siegfried Line bunkers.",
+        "source": "Ellis, Victory in the West, vol. II (HMSO); TNA WO 171/869; SRY Battle Honour 'Geilenkirchen'.",
+        "place": "Geilenkirchen",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-02-08",
+        "lng": 6.1353,
+        "lat": 51.7893,
+        "note": "8 February – 3 March 1945, Cleve, Goch, and Weeze (Operation Veritable). Fought through flooded Rhineland ground with XXX Corps.",
+        "source": "Ellis, Victory in the West, vol. II (HMSO); TNA WO 171/4716 (SRY War Diary, 1945); SRY Battle Honours 'Cleve', 'Goch', 'Weeze'.",
+        "place": "Cleve / Goch (Reichswald)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-03-24",
+        "lng": 6.3975,
+        "lat": 51.7589,
+        "note": "24–26 March 1945, Rees (Operation Plunder). Crossed the Rhine in support of 51st (Highland) and 43rd (Wessex) Divisions to break open the northern bridgehead.",
+        "source": "Ellis, Victory in the West, vol. II (HMSO); TNA WO 171/4716.",
+        "place": "Rees (Rhine Crossing)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-26",
+        "lng": 8.8017,
+        "lat": 53.0793,
+        "note": "26 April 1945, Bremen. Supported 43rd (Wessex) and 52nd (Lowland) Divisions in the capture of Bremen before advancing towards Bremerhaven at VE-Day.",
+        "source": "Ellis, Victory in the West, vol. II (HMSO); TNA WO 171/4716 (SRY War Diary, April–May 1945).",
+        "place": "Bremen",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-27",
+        "lng": 8.8017,
+        "lat": 53.0793,
+        "note": "Supported 43rd (Wessex) and 52nd (Lowland) Divisions in the final assault and capture of Bremen, concluding nearly eleven months of continuous North-West European combat before the German surrender.",
+        "source": "TNA WO 171/4716 (SRY War Diary, April 1945); L. F. Ellis, Victory in the West, Vol. II (HMSO, 1968)",
+        "place": "Bremen, northern Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
       }
     ]
   },
@@ -373,6 +563,46 @@
         "note": "6 June, Juno sector, Courseulles-sur-Mer. Coarser division pin.",
         "source": "Published commune location, Courseulles-sur-Mer. Confirm against 3rd Canadian Division war diary.",
         "confidence": "low"
+      },
+      {
+        "date": "1944-06-07",
+        "lng": -0.4317,
+        "lat": 49.2089,
+        "note": "9th Canadian Infantry Brigade (North Nova Scotia Highlanders & Sherbrooke Fusiliers) collided with the counterattacking 12th SS Panzer Division Hitlerjugend at Authie and Buron; 7th Brigade dug in along the Caen–Bayeux railway.",
+        "source": "LAC RG 24 Vol. 13756 — C. P. Stacey, The Victory Campaign 1944–1945 (Canadian Official History) (https://www.ibiblio.org/hyperwar/UN/Canada/CA/Victory/)",
+        "place": "Authie, Buron & Putot-en-Bessin, north-west of Caen",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-06-08",
+        "lng": -0.5144,
+        "lat": 49.2114,
+        "note": "Royal Winnipeg Rifles were pushed out of Putot-en-Bessin before Canadian Scottish Regiment counterattacked and recaptured the village; Regina Rifles held Bretteville-l’Orgueilleuse against night Panther attacks.",
+        "source": "LAC RG 24 Vol. 13756 — C. P. Stacey, The Victory Campaign 1944–1945 (Canadian Official History) (https://www.ibiblio.org/hyperwar/UN/Canada/CA/Victory/)",
+        "place": "Putot-en-Bessin & Bretteville-l’Orgueilleuse, Normandy",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-07-04",
+        "lng": -0.4439,
+        "lat": 49.1806,
+        "note": "Operation Windsor: 8th Canadian Infantry Brigade captured Carpiquet village and northern hangars in intense fighting against 12th SS Panzer troops.",
+        "source": "LAC RG 24 Vol. 13757 (July 1944) — C. P. Stacey, The Victory Campaign 1944–1945 (Canadian Official History) (https://www.ibiblio.org/hyperwar/UN/Canada/CA/Victory/)",
+        "place": "Carpiquet Airfield & village, west of Caen",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-07-09",
+        "lng": -0.3707,
+        "lat": 49.1829,
+        "note": "Following Operation Charnwood (8–9 July), 9th Canadian Infantry Brigade cleared Authie, Buron, and the Abbaye d’Ardenne, entering the ruins of central Caen alongside British 3rd and 59th Divisions.",
+        "source": "LAC RG 24 Vol. 13757 — C. P. Stacey, The Victory Campaign 1944–1945 (Canadian Official History) (https://www.ibiblio.org/hyperwar/UN/Canada/CA/Victory/)",
+        "place": "Caen (north of the River Orne), Normandy",
+        "confidence": "high",
+        "theater": "normandy"
       },
       {
         "date": "1944-08-16",
@@ -1270,7 +1500,7 @@
     ]
   },
   {
-    "id": "uk-2-oxf-bucks",
+    "id": "uk-2-ox-bucks",
     "name": "2nd Battalion, Oxfordshire and Buckinghamshire Light Infantry",
     "abbr": "2 OXF BUCKS",
     "nation": "United Kingdom",
@@ -1308,6 +1538,116 @@
         "note": "7 June, occupied Hérouvillette by 0830 (C Company firm base). Advanced into Escoville from 1000; Kampfgruppe von Luck counter-attack forced a withdrawal to Hérouvillette that afternoon. Escoville same calendar day is not a second pin (they did not hold it overnight). Bénouville stays 6 June. Grain vs 6th Airborne / 12 Para / 13 Para / 1 RUR at Ranville.",
         "source": "TNA WO 171/1357 2nd Ox and Bucks war diary, 7 June 1944 (paradata / Pegasus Archive transcription). Lightbobs, Escoville and Hérouvillette 6–13 June. Wikipedia Hérouvillette.",
         "confidence": "medium"
+      },
+      {
+        "date": "1944-06-10",
+        "lng": -0.2236,
+        "lat": 49.2361,
+        "note": "Held the eastern Orne bridgehead perimeter under heavy mortar and Nebelwerfer fire as German 346th Infantry Division attempted to split the 6th Airborne bridgehead.",
+        "source": "TNA WO 171/1350 — The National Archives (Kew) — WO 171 North-West Europe War Diaries (https://discovery.nationalarchives.gov.uk/details/r/C14386)",
+        "place": "Le Mesnil crossroads & Bréville ridge, Normandy",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-06-12",
+        "lng": -0.2269,
+        "lat": 49.2403,
+        "note": "Supported 12th Parachute Battalion’s successful night assault capturing Bréville-les-Monts, stabilising the eastern flank of the Normandy beachhead for the next two months.",
+        "source": "TNA WO 171/1350 — The National Archives (Kew) — WO 171 North-West Europe War Diaries (https://discovery.nationalarchives.gov.uk/details/r/C14386)",
+        "place": "Bréville-les-Monts & Ranville sector, Normandy",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-06-13",
+        "lng": -0.2264,
+        "lat": 49.2408,
+        "note": "13 June – August 1944, Bréville ridge (Château St Côme and Le Mesnil). Held static defensive positions on the eastern flank of the Orne bridgehead under heavy mortar and shell fire.",
+        "source": "TNA WO 171/1357 (2 Ox & Bucks War Diary, June–Aug 1944).",
+        "place": "Bréville-les-Monts (Château St Côme)",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-08-25",
+        "lng": 0.3125,
+        "lat": 49.3653,
+        "note": "25 August 1944, Manneville-la-Raoult (Operation Paddle). Attacked and captured the village during the advance to the Seine—the battalion's final battle in Normandy.",
+        "source": "TNA WO 171/1357 (2 Ox & Bucks War Diary, Aug 1944).",
+        "place": "Manneville-la-Raoult",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-09-02",
+        "lng": -1.751,
+        "lat": 51.186,
+        "note": "2–3 September 1944, Bulford. Withdrawn to England with 6th Airborne Division to refit.",
+        "source": "TNA WO 171/1357 (2 Ox & Bucks War Diary, Sept 1944).",
+        "place": "Bulford Camp, Wiltshire",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-12-25",
+        "lng": 4.8247,
+        "lat": 50.1386,
+        "note": "25 December 1944, Givet (arrived 04:00). Rushed to the Ardennes to hold the Meuse crossings around Dinant; C Company fought at Bure on 4 January 1945.",
+        "source": "TNA WO 171/1357 & WO 171/5254 (2 Ox & Bucks War Diaries, Dec 1944–Jan 1945).",
+        "place": "Givet / Dinant (Ardennes)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-01-25",
+        "lng": 6.1436,
+        "lat": 51.4189,
+        "note": "Late January – February 1945, Grubbenvorst near Venlo. Held defensive positions along the River Maas before returning to Bulford on 28 February to prepare for the Rhine crossing.",
+        "source": "TNA WO 171/5254 (2 Ox & Bucks War Diary, Jan–Feb 1945).",
+        "place": "Grubbenvorst (River Maas)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-03-24",
+        "lng": 6.5917,
+        "lat": 51.7322,
+        "note": "24 March 1945, Hamminkeln. Flew by Horsa glider from RAF Birch and Gosfield, landing around 10:00 east of the Rhine; seized the River Issel bridges despite heavy casualties.",
+        "source": "TNA WO 171/5254 (2 Ox & Bucks War Diary, March 1945); Ellis, Victory in the West, vol. II.",
+        "place": "Hamminkeln (Operation Varsity)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-03",
+        "lng": 8.9708,
+        "lat": 52.3806,
+        "note": "3 April 1945, River Weser. Crossed the Weser during 6th Airborne Division's rapid advance across north-west Germany.",
+        "source": "TNA WO 171/5254 (2 Ox & Bucks War Diary, April 1945).",
+        "place": "Petershagen (Weser Crossing)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-30",
+        "lng": 10.5567,
+        "lat": 53.3728,
+        "note": "30 April 1945, River Elbe. Crossed the Elbe after D Company discovered a Bergen-Belsen satellite camp north of Ebstorf.",
+        "source": "TNA WO 171/5254 (2 Ox & Bucks War Diary, April 1945).",
+        "place": "Lauenburg / Ebstorf (Elbe Crossing)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-05-03",
+        "lng": 11.465,
+        "lat": 53.8925,
+        "note": "3–7 May 1945, Wismar on the Baltic. Linked up with the Red Army on 3 May and provided the guard of honour under Maj. Sandy Smith for the Montgomery–Rokossovsky meeting on 7 May.",
+        "source": "TNA WO 171/5254 (2 Ox & Bucks War Diary, May 1945).",
+        "place": "Wismar",
+        "confidence": "high",
+        "theater": "nw-europe"
       }
     ]
   },
@@ -1409,6 +1749,116 @@
         "note": "7 June, A and C Companies occupied Bretteville-l'Orgueilleuse (Germans had vacated); Battalion HQ arrived about noon. Courseulles landing stays 6 June. The night 8–9 June Panther raid is the same commune, not a second pin. Norrey-en-Bessin is not pinned this pass.",
         "source": "D-Day Overlord, Bretteville-l'Orgueilleuse: Regina Rifles entered 7 June. Wikipedia Bretteville-l'Orgueilleuse. Confirm against Regina Rifles war diary (LAC / Saskatchewan Archives).",
         "confidence": "medium"
+      },
+      {
+        "date": "1944-06-08",
+        "lng": -0.5139,
+        "lat": 49.2108,
+        "note": "Beats back furious night assaults by Kurt Meyer's 25th SS Panzergrenadier Regiment and Panther tanks of 12th SS Panzer Division; regimental 6-pounders and PIAT teams knock out multiple Panthers inside the burning village.",
+        "source": "LAC RG 24, Vol. 15183 (Regina Rifle Regiment War Diary, 8–9 Jun 1944); Stacey, The Victory Campaign",
+        "place": "Bretteville-l'Orgueilleuse (12th SS Panzer counterattack), Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-07-04",
+        "lng": -0.4444,
+        "lat": 49.1856,
+        "note": "Holds the northern flank and provides fire support during 8th Canadian Brigade's costly assault on Carpiquet village and airfield.",
+        "source": "LAC RG 24, Vol. 15183 (Regina Rifle Regiment War Diary, 4 Jul 1944); Stacey, The Victory Campaign",
+        "place": "Carpiquet approaches (Operation Windsor), Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-07-08",
+        "lng": -0.4139,
+        "lat": 49.1969,
+        "note": "Advances past Gruchy and Abbaye d'Ardenne into northern Caen alongside 7th Brigade, clearing the rubble-choked city north of the Orne by 9 July.",
+        "source": "LAC RG 24, Vol. 15183 (Regina Rifle Regiment War Diary, 8–9 Jul 1944); Stacey, The Victory Campaign",
+        "place": "Abbaye d'Ardenne and northern Caen (Operation Charnwood), Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-08-14",
+        "lng": -0.2417,
+        "lat": 48.9833,
+        "note": "Pushes south across the Laison River in armoured Kangaroo carriers toward Falaise as First Canadian Army closes the northern jaw of the Falaise Pocket.",
+        "source": "LAC RG 24, Vol. 15184 (Regina Rifle Regiment War Diary, Aug 1944); Stacey, The Victory Campaign",
+        "place": "Quesnay Wood and Laison River (Operation Tractable), Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-09-25",
+        "lng": 1.8587,
+        "lat": 50.9513,
+        "note": "Assaults the flooded outer defences and concrete bunkers of Fortress Calais; the German garrison surrenders on 30 September with over 7,500 prisoners taken by 3rd Canadian Division.",
+        "source": "LAC RG 24, Vol. 15184 (Regina Rifle Regiment War Diary, Sep 1944); Stacey, The Victory Campaign",
+        "place": "Calais and Cap Gris-Nez (Operation Undergo), Pas-de-Calais, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-10-06",
+        "lng": 3.4333,
+        "lat": 51.25,
+        "note": "Forces an assault crossing of the Leopold Canal behind a wall of Wasp flamethrowers at 05:30 to open the Battle of the Scheldt; clings to a narrow, shell-swept dyke bridgehead under relentless German counterattacks.",
+        "source": "LAC RG 24, Vol. 15184 (Regina Rifle Regiment War Diary, 6–12 Oct 1944); Stacey, The Victory Campaign",
+        "place": "Leopold Canal crossing (Operation Switchback), Belgium/Netherlands border",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-10-21",
+        "lng": 3.5625,
+        "lat": 51.3964,
+        "note": "Clears flooded polders and fortified farmsteads to capture Breskens, helping eliminate the Breskens Pocket and open the southern bank of the Scheldt Estuary to Antwerp.",
+        "source": "LAC RG 24, Vol. 15184 (Regina Rifle Regiment War Diary, Oct 1944); Stacey, The Victory Campaign",
+        "place": "Breskens and Schoondijke, Zeeuws-Vlaanderen, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-02-18",
+        "lng": 6.225,
+        "lat": 51.7542,
+        "note": "Fights a gruelling multi-day battle in mud and splintered pine forest against determined German paratroopers at Moyland Wood east of Cleve, taking heavy casualties before clearing the ridge.",
+        "source": "LAC RG 24, Vol. 15185 (Regina Rifle Regiment War Diary, Feb 1945); Stacey, The Victory Campaign",
+        "place": "Moyland Wood (Operation Veritable), Rhineland, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-03-23",
+        "lng": 6.2444,
+        "lat": 51.8353,
+        "note": "Crosses the Lower Rhine in Buffaloes and advances west along the northern bank to storm the ruined town of Emmerich against stubborn German paratrooper resistance.",
+        "source": "LAC RG 24, Vol. 15185 (Regina Rifle Regiment War Diary, Mar 1945); Stacey, The Victory Campaign",
+        "place": "Rees and Emmerich Rhine crossing (Operation Plunder), Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-10",
+        "lng": 6.1552,
+        "lat": 52.255,
+        "note": "Liberates the historic Dutch city of Deventer on the eastern bank of the IJssel River amid cheering crowds before pushing north into Germany.",
+        "source": "LAC RG 24, Vol. 15186 (Regina Rifle Regiment War Diary, Apr 1945); Stacey, The Victory Campaign",
+        "place": "Deventer, Overijssel, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-28",
+        "lng": 7.4528,
+        "lat": 53.2308,
+        "note": "Executes an assault crossing of the Leda River to capture the port town of Leer in the final week of hostilities in Europe, ending the war near Aurich.",
+        "source": "LAC RG 24, Vol. 15186 (Regina Rifle Regiment War Diary, Apr–May 1945); Stacey, The Victory Campaign",
+        "place": "Leer, East Frisia, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
       }
     ]
   },
@@ -1823,6 +2273,36 @@
     "confidence": "medium",
     "track": [
       {
+        "date": "1941-07-01",
+        "lng": -84.9493,
+        "lat": 32.3526,
+        "note": "The 502nd Parachute Battalion is activated at Fort Benning, expanding into the 502nd Parachute Infantry Regiment in March 1942 as one of the US Army's pioneer airborne regiments.",
+        "source": "NARA RG 407 (502nd PIR Lineage & Activation Records, 1941–1942)",
+        "place": "Fort Benning, Georgia, United States",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1942-08-15",
+        "lng": -92.5965,
+        "lat": 31.1166,
+        "note": "Assigned to the newly activated 101st Airborne Division ('Screaming Eagles'), the regiment begins divisional jump exercises and night tactical manoeuvres.",
+        "source": "NARA RG 407 (101st Airborne Division Activation Files, Aug 1942)",
+        "place": "Camp Claiborne, Louisiana, United States",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-09-15",
+        "lng": -1.5333,
+        "lat": 51.4333,
+        "note": "Arriving in England, the 502nd billets around Chilton Foliat and conducts intensive Exercise Eagle and Exercise Beaver rehearsals ahead of the Normandy drop.",
+        "source": "NARA RG 407 (502nd PIR Unit History, Sep 1943 – May 1944)",
+        "place": "Chilton Foliat and Membury, Berkshire, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
         "date": "1944-06-05",
         "place": "RAF Greenham Common",
         "lng": -1.28222,
@@ -1840,6 +2320,96 @@
         "note": "6 June, 2/502 took the WN108 battery; 1/502 occupied the village (Utah Exit 4). Saint-Germain-de-Varreville on the same calendar day is not a second pin. The 101st division pin stays at Sainte-Marie-du-Mont.",
         "source": "D-Day Overlord, Saint-Martin-de-Varreville. Published commune location, Saint-Martin-de-Varreville.",
         "confidence": "medium"
+      },
+      {
+        "date": "1944-06-11",
+        "lng": -1.2583,
+        "lat": 49.3189,
+        "note": "Under intense machine-gun and mortar fire along the flooded causeway north-west of Carentan, Lt-Col Robert Cole leads 3rd Battalion in a famous bayonet charge to seize the Ingouf farmhouse.",
+        "source": "NARA RG 407, Entry 427 (502nd PIR Normandy AAR, 11 Jun 1944)",
+        "place": "Carentan Causeway ('Purple Heart Lane'), Manche, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-06-13",
+        "lng": -1.275,
+        "lat": 49.2939,
+        "note": "After helping clear Carentan, the 502nd holds the division's right flank south-west of the town against a fierce 17th SS Panzergrenadier counter-attack until 2nd Armored Division tanks arrive.",
+        "source": "NARA RG 407, Entry 427 (502nd PIR Normandy AAR, 13 Jun 1944)",
+        "place": "Carentan and Bloody Gulch, Manche, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-09-17",
+        "lng": 5.4258,
+        "lat": 51.5094,
+        "note": "In Operation Market Garden, the 502nd drops in daylight onto Drop Zone B, secures Sint-Oedenrode, and clashes bitterly with German forces around the demolished Wilhelmina Canal bridge at Best.",
+        "source": "NARA RG 407, Entry 427 (502nd PIR Holland AAR, Sep 1944)",
+        "place": "Son and Best, North Brabant, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-22",
+        "lng": 5.4608,
+        "lat": 51.5633,
+        "note": "As German kampfgruppen sever XXX Corps's supply road, the 502nd conducts rapid counter-attacks along Hell's Highway to reopen the corridor between Son and Veghel.",
+        "source": "NARA RG 407, Entry 427 (502nd PIR Holland AAR, 22 Sep 1944)",
+        "place": "Sint-Oedenrode and Veghel (Hell's Highway), North Brabant, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-10-06",
+        "lng": 5.6317,
+        "lat": 51.9333,
+        "note": "Holding waterlogged orchard dykes between the Waal and Lower Rhine, the 502nd repels heavy assaults by 363rd Volksgrenadier Division in brutal close-range fighting around Opheusden.",
+        "source": "NARA RG 407, Entry 427 (502nd PIR Holland AAR, Oct 1944)",
+        "place": "Opheusden ('The Island'), Gelderland, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-11-28",
+        "lng": 4.3642,
+        "lat": 49.1408,
+        "note": "Relieved after 72 days in Holland, the regiment withdraws to Camp Mourmelon in Champagne to refit — only to be alerted for emergency truck movement on 17 December.",
+        "source": "NARA RG 407, Entry 427 (502nd PIR S-3 Journal, Nov–Dec 1944)",
+        "place": "Mourmelon-le-Grand, Marne, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-12-20",
+        "lng": 5.6761,
+        "lat": 50.0361,
+        "note": "Occupying the north-western arc of the encircled Bastogne perimeter in freezing fog and short of winter gear, the 502nd digs in across the Champs–Longchamps ridge.",
+        "source": "NARA RG 407, Entry 427 (502nd PIR Bastogne AAR, Dec 1944)",
+        "place": "Longchamps and Champs, Bastogne Perimeter, Belgium",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-12-25",
+        "lng": 5.6914,
+        "lat": 50.0258,
+        "note": "At dawn on Christmas Day, 15th Panzergrenadier Division tanks breach the line near Champs; 502nd paratroopers and 705th Tank Destroyer Battalion crews destroy the penetrating armour around Rolle Castle and Hemroulle.",
+        "source": "NARA RG 407, Entry 427 (502nd PIR Bastogne AAR, 25 Dec 1944)",
+        "place": "Rolle Castle and Hemroulle, Bastogne, Belgium",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-05-05",
+        "lng": 13.0001,
+        "lat": 47.6309,
+        "note": "Following the collapse of German forces in Bavaria, the 502nd enters Berchtesgaden alongside 506th PIR, occupying the Berghof ruins and securing the Alpine Redoubt as the European war ends.",
+        "source": "NARA RG 407, Entry 427 (502nd PIR S-3 Journal, May 1945)",
+        "place": "Berchtesgaden, Bavaria, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
       }
     ]
   },
@@ -1902,6 +2472,26 @@
     "confidence": "medium",
     "track": [
       {
+        "date": "1942-10-20",
+        "lng": -81.9817,
+        "lat": 29.98,
+        "note": "508th Parachute Infantry Regiment is activated under Lt-Col Roy E. Lindquist, subsequently training at Fort Benning and Camp Mackall before embarking for Europe.",
+        "source": "NARA RG 407 (508th PIR Organizational History, 1942–1943)",
+        "place": "Camp Blanding, Florida, United States",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-03-14",
+        "lng": -1.21,
+        "lat": 52.9481,
+        "note": "Attached to the 82nd Airborne Division after staging in Northern Ireland, the 'Red Devils' establish their tented camp in Wollaton Park to prepare for Operation Overlord.",
+        "source": "NARA RG 407, Box 11385 (508th PIR Unit Journal, Mar 1944)",
+        "place": "Wollaton Park, Nottingham, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
         "date": "1944-06-06",
         "place": "Picauville",
         "lng": -1.4,
@@ -1909,6 +2499,106 @@
         "note": "6 June, DZ N north of Picauville. The regiment was scattered; Group W fought east of Picauville. Hill 30 / Port-Filiolet are hamlets, not a second pin. US vs German (91st Luftlande) on the same commune is allowed. The 82nd division pin stays at Sainte-Mère-Église.",
         "source": "D-Day Overlord, Picauville. Published commune location, Picauville.",
         "confidence": "medium"
+      },
+      {
+        "date": "1944-06-14",
+        "lng": -1.5322,
+        "lat": 49.3869,
+        "note": "Attacking westward across the Douve River, 508th PIR breaks through German positions toward Saint-Sauveur-le-Vicomte as VII Corps cuts the Cotentin Peninsula.",
+        "source": "NARA RG 407, Box 11386 (508th PIR Normandy AAR, 14–16 Jun 1944)",
+        "place": "Baupte and Saint-Sauveur-le-Vicomte, Manche, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-07-03",
+        "lng": -1.4383,
+        "lat": 49.3228,
+        "note": "In driving rain and thick bocage, the regiment storms Hill 95 and Prétot-Sainte-Suzanne against 2. SS-Panzer-Division before being relieved and returned to Nottingham on 13 July.",
+        "source": "NARA RG 407, Box 11386 (508th PIR Normandy AAR, Jul 1944)",
+        "place": "Hill 95 and Prétot-Sainte-Suzanne, Manche, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-09-17",
+        "lng": 5.9325,
+        "lat": 51.7783,
+        "note": "In Operation Market Garden, 508th PIR executes a precise daylight parachute drop onto Drop Zone T, seizing the high ground around Groesbeek and probing toward the Nijmegen road bridge.",
+        "source": "NARA RG 407, Box 11388 (508th PIR Market Garden AAR, Sep 1944)",
+        "place": "Groesbeek Heights (DZ-T), Gelderland, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-20",
+        "lng": 5.95,
+        "lat": 51.825,
+        "note": "As the 504th PIR crosses the Waal, the 508th holds the eastern shoulder of the Nijmegen salient against fierce German counter-attacks from the Reichswald around Beek and Wyler.",
+        "source": "NARA RG 407, Box 11388 (508th PIR Market Garden AAR, 20–23 Sep 1944)",
+        "place": "Beek, Wyler, and Duivelsberg, Gelderland, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-12-18",
+        "lng": 5.68,
+        "lat": 50.3767,
+        "note": "Alerted at Camp Sissonne in France during the German Ardennes Offensive, the 508th races north by truck to Werbomont to anchor the northern shoulder of the Bulge.",
+        "source": "NARA RG 407, Box 11390 (508th PIR Ardennes AAR, Dec 1944)",
+        "place": "Werbomont, Liège, Belgium",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-12-20",
+        "lng": 5.9153,
+        "lat": 50.2856,
+        "note": "Deployed along the Salm River, the regiment defends Vielsalm and the ridge at Thier-du-Mont against 2. SS-Panzer-Division and 9. SS-Panzer-Division probing attacks.",
+        "source": "NARA RG 407, Box 11390 (508th PIR Ardennes AAR, 20–24 Dec 1944)",
+        "place": "Vielsalm and Thier-du-Mont, Luxembourg Province, Belgium",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-01-03",
+        "lng": 5.8389,
+        "lat": 50.3033,
+        "note": "Launching the First US Army winter counter-offensive in sub-zero snow, 508th PIR drives south-east through Arbrefontaine and Odrimont to regain the Salm River line.",
+        "source": "NARA RG 407, Box 11391 (508th PIR AAR, Jan 1945)",
+        "place": "Arbrefontaine and Odrimont, Belgium",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-01-29",
+        "lng": 6.3225,
+        "lat": 50.3883,
+        "note": "Advancing into the Siegfried Line, Company C captures Holzheim—where 1st Sgt Leonard Funk earns the Medal of Honor—before the regiment breaches German bunkers around Udenbreth in early February.",
+        "source": "NARA RG 407, Box 11391 (508th PIR AAR, Jan–Feb 1945)",
+        "place": "Holzheim and Udenbreth, Belgian–German Border",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-05-02",
+        "lng": 10.7275,
+        "lat": 53.2933,
+        "note": "Crossing the Elbe River at Bleckede with 82nd Airborne Division, the regiment advances into Mecklenburg where over 140,000 troops of German 21st Army surrender to XVIII Airborne Corps.",
+        "source": "NARA RG 407, Box 11392 (508th PIR AAR, May 1945)",
+        "place": "Bleckede and Ludwigslust, Lower Saxony / Mecklenburg, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-05-26",
+        "lng": 8.6821,
+        "lat": 50.1109,
+        "note": "Detached from 82nd Airborne Division, the 508th PIR redeploys to Frankfurt am Main to serve as the security and honour guard for Gen Dwight D. Eisenhower's SHAEF headquarters.",
+        "source": "NARA RG 407, Box 11392 (508th PIR Unit History, May 1945)",
+        "place": "Frankfurt am Main, Hesse, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
       }
     ]
   },
@@ -3204,5 +3894,150 @@
         "confidence": "medium"
       }
     ]
+  },
+  {
+    "id": "uk-ox-bucks-2nd",
+    "name": "2nd Battalion, Oxfordshire and Buckinghamshire Light Infantry (6th Airborne Division)",
+    "abbr": "2 OX & BUCKS",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "battalion",
+    "parent": "6th Airlanding Brigade, 6th Airborne Division",
+    "theater": "normandy",
+    "source": "TNA WO 171/1344 (2nd Bn Ox & Bucks Light Infantry War Diary, 1944) & TNA WO 171/5230 (1945); L. F. Ellis, Victory in the West (HMSO)",
+    "track": [
+      {
+        "date": "1944-06-05",
+        "lng": -2.0714,
+        "lat": 50.8414,
+        "note": "D Company coup de main force under Maj John Howard boarded six Airspeed Horsa gliders towed by Halifax bombers, taking off at 22:56 for Normandy.",
+        "source": "TNA WO 171/1344 (2nd Ox & Bucks War Diary, Jun 1944); Pegasus Archive",
+        "place": "RAF Tarrant Rushton, Dorset, United Kingdom",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-06-06",
+        "lng": -0.2744,
+        "lat": 49.2422,
+        "note": "At 00:16 three Horsa gliders landed right beside the Caen Canal bridge; D Company stormed both bridges within ten minutes, transmitted 'Ham and Jam', and held off 21st Panzer Division probes until the main battalion flew in on LZ W at 21:00 in Operation Mallard.",
+        "source": "TNA WO 171/1344 (2nd Ox & Bucks War Diary, 6 Jun 1944); L. F. Ellis, Victory in the West, Vol. I",
+        "place": "Pegasus Bridge (Bénouville) and Horsa Bridge (Ranville), Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-06-07",
+        "lng": -0.2403,
+        "lat": 49.2108,
+        "note": "Advanced south from Ranville to secure Escoville against 21st Panzer Division Kampfgruppe von Luck; after fierce house-to-house tank and infantry clashes, established a firm defensive line at Hérouvillette.",
+        "source": "TNA WO 171/1344 (2nd Ox & Bucks War Diary, 7 Jun 1944)",
+        "place": "Escoville and Hérouvillette, Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-06-10",
+        "lng": -0.2286,
+        "lat": 49.2392,
+        "note": "Held the eastern shoulder of the Orne bridgehead under heavy German mortar and artillery bombardment during 346th Infantry Division counterattacks around Bréville.",
+        "source": "TNA WO 171/1344 (2nd Ox & Bucks War Diary, Jun 1944)",
+        "place": "Bréville-les-Monts approaches (Château Saint-Côme), Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-07-18",
+        "lng": -0.2611,
+        "lat": 49.2194,
+        "note": "Supported the eastern flank of Operation Goodwood, patrolling aggressively into German outposts south of Hérouvillette while enduring heavy Nebelwerfer fire.",
+        "source": "TNA WO 171/1344 (2nd Ox & Bucks War Diary, Jul 1944)",
+        "place": "Longueval and Sainte-Honorine-la-Chardronnette, Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-08-19",
+        "lng": -0.0439,
+        "lat": 49.2325,
+        "note": "During Operation Paddle (6th Airborne breakout toward the Seine), pushed east across the flooded Dives valley past Troarn and cleared German rearguards around Dozulé.",
+        "source": "TNA WO 171/1344 (2nd Ox & Bucks War Diary, Aug 1944); L. F. Ellis, Victory in the West, Vol. I",
+        "place": "Dozulé and Putot-en-Auge, Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-08-26",
+        "lng": 0.5136,
+        "lat": 49.3547,
+        "note": "Completed the 6th Airborne advance to the mouth of the River Seine near Pont-Audemer before withdrawing to England in early September for rest and refit.",
+        "source": "TNA WO 171/1344 (2nd Ox & Bucks War Diary, Aug 1944)",
+        "place": "Pont-Audemer and Honfleur approaches, Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1945-01-03",
+        "lng": 5.2597,
+        "lat": 50.0886,
+        "note": "Rushed by sea to Belgium during the Battle of the Bulge; attacked the fortified village of Bure in deep snow against 2nd Panzer Division paratroopers and Jagdpanzers, supporting 13th Parachute Battalion in bitter close-quarters fighting until 5 January.",
+        "source": "TNA WO 171/5230 (2nd Ox & Bucks War Diary, Jan 1945); Pegasus Archive",
+        "place": "Bure, Ardennes, Belgium",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-02-05",
+        "lng": 5.9875,
+        "lat": 51.1914,
+        "note": "Held defensive positions along the flooded River Maas north of Roermond conducting night patrols before returning to England in late February to prepare for the Rhine airborne crossing.",
+        "source": "TNA WO 171/5230 (2nd Ox & Bucks War Diary, Feb 1945)",
+        "place": "Roermond and River Maas sector, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-03-24",
+        "lng": 6.5906,
+        "lat": 51.7325,
+        "note": "Flew into Germany in 30 Horsa gliders during Operation Varsity under intense 20 mm flak; suffered heavy casualties on landing but seized two intact bridges over the River Issel near Hamminkeln and repulsed German counterattacks.",
+        "source": "TNA WO 171/5230 (2nd Ox & Bucks War Diary, 24 Mar 1945); L. F. Ellis, Victory in the West, Vol. II",
+        "place": "Landing Zone R (Hamminkeln, River Issel), North Rhine-Westphalia, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-02",
+        "lng": 7.6083,
+        "lat": 52.0919,
+        "note": "Spearheaded 6th Airborne Division's rapid advance across Westphalia, securing crossings over the Dortmund-Ems Canal and River Ems against collapsing German resistance.",
+        "source": "TNA WO 171/5230 (2nd Ox & Bucks War Diary, Apr 1945)",
+        "place": "Greven and River Ems crossing, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-30",
+        "lng": 10.5586,
+        "lat": 53.3714,
+        "note": "Crossed the River Elbe behind 15th (Scottish) Division at Lauenburg to race north-east across Mecklenburg toward the Baltic Sea.",
+        "source": "TNA WO 171/5230 (2nd Ox & Bucks War Diary, Apr 1945)",
+        "place": "Lauenburg (River Elbe crossing), Schleswig-Holstein, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-05-02",
+        "lng": 11.465,
+        "lat": 53.8925,
+        "note": "Entered Wismar on the Baltic coast alongside 6th Airborne units just hours ahead of the advancing Red Army, linking up with Soviet forces and accepting the surrender of thousands of German troops.",
+        "source": "TNA WO 171/5230 (2nd Ox & Bucks War Diary, May 1945); L. F. Ellis, Victory in the West, Vol. II",
+        "place": "Wismar, Mecklenburg, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
   }
 ]

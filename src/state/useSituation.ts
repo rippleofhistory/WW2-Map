@@ -422,7 +422,7 @@ function createState(): State {
       fronts: true,
       units: true,
       battles: embed.battles !== "off",
-      labels: true,
+      labels: false,
       occupation: true,
       controlAreas: controlAreasDefault(url.theater),
     },

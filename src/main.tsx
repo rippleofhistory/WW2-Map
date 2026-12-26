@@ -9,6 +9,16 @@ import { readRoute } from "./lib/embed.ts";
 
 const route = readRoute(window.location.pathname);
 
+if (route === "embed") {
+  let canonical = document.querySelector('link[rel="canonical"]');
+  if (!(canonical instanceof HTMLLinkElement)) {
+    canonical = document.createElement("link");
+    canonical.setAttribute("rel", "canonical");
+    document.head.append(canonical);
+  }
+  canonical.setAttribute("href", "https://www.ww2hub.net/maps");
+}
+
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     {route === "snippet" ? (

@@ -45,8 +45,8 @@ export const THEATERS: readonly Theater[] = [
   {
     id: "eastern-front",
     label: "Eastern Front",
-    center: [32, 52],
-    zoom: 5.5,
+    center: [38.5, 50.2],
+    zoom: 4.4,
     bounds: [12, 42, 55, 72],
     start: "1939-09-01",
     end: "1945-05-09",
@@ -95,9 +95,9 @@ export function theaterById(id: TheaterId): Theater {
   return theater ?? THEATERS[0];
 }
 
-/** Default camera zoom for a theater. Eastern Front stays near 5.5 so armies read, not a cloud of dots. */
+/** Default camera zoom for a theater. Eastern Front stays wide enough to hold the 1941–43 front and army pins. */
 export function theaterCameraZoom(theater: Theater, narrow = false): number {
-  if (theater.id === "eastern-front") return narrow ? Math.max(5, theater.zoom - 0.3) : theater.zoom;
+  if (theater.id === "eastern-front") return narrow ? Math.max(3.8, theater.zoom - 0.3) : theater.zoom;
   return narrow ? Math.max(2, theater.zoom - 1.3) : theater.zoom;
 }
 

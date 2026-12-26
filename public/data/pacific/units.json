@@ -1,1 +1,1840 @@
-[]
+[
+  {
+    "id": "au-39th-bn",
+    "name": "39th Australian Infantry Battalion",
+    "abbr": "39 BN",
+    "nation": "Australia",
+    "side": "allied",
+    "echelon": "battalion",
+    "parent": "30th Australian Infantry Brigade / Maroubra Force",
+    "theater": "pacific",
+    "source": "AWM52 8/3/78 (39th Australian Infantry Battalion War Diary, 1942–1943); Dudley McCarthy, South-West Pacific Area – First Year: Kokoda to Wau (Australian Official History)",
+    "track": [
+      {
+        "date": "1942-01-03",
+        "lng": 147.1803,
+        "lat": -9.4438,
+        "note": "Disembarks from HMT Aquitania at Port Moresby; the young Victorian militia battalion builds coastal defences and endures Japanese air raids while training in tropical conditions.",
+        "source": "AWM52 8/3/78 (39th Battalion War Diary, Jan 1942); Dudley McCarthy, Kokoda to Wau",
+        "place": "Port Moresby, Papua",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-07-07",
+        "lng": 147.4667,
+        "lat": -9.4333,
+        "note": "B Company under Capt Sam Templeton steps off from Ilolo into the Owen Stanley Range as part of Maroubra Force, marching north along the steep mud track toward Kokoda.",
+        "source": "AWM52 8/3/78 (39th Battalion War Diary, Jul 1942); McCarthy, Kokoda to Wau",
+        "place": "Ilolo and Uberi (southern Kokoda Track), Papua",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-07-23",
+        "lng": 148.0333,
+        "lat": -8.8333,
+        "note": "First engagement of the Kokoda Track campaign: forward platoon of B Company and the Papuan Infantry Battalion ambush Japanese troops of the Yokoyama Advance Force pushing inland from Buna.",
+        "source": "AWM52 8/3/78 (39th Battalion War Diary, 23 Jul 1942); McCarthy, Kokoda to Wau",
+        "place": "Awala, northern Papua",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-07-26",
+        "lng": 147.8333,
+        "lat": -8.8833,
+        "note": "Outflanked on the Oivi ridge by superior Japanese forces, B Company fights a desperate twilight withdrawal through the jungle; Capt Sam Templeton is lost while moving forward to warn an isolated platoon.",
+        "source": "AWM52 8/3/78 (39th Battalion War Diary, 26 Jul 1942); McCarthy, Kokoda to Wau",
+        "place": "Oivi, Papua",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-07-28",
+        "lng": 147.7375,
+        "lat": -8.8781,
+        "note": "Lt-Col William Owen leads roughly 80 men back onto the Kokoda plateau to hold the vital airstrip; in fierce night fighting on 28–29 July Owen is mortally wounded and the survivors pull back to Deniki.",
+        "source": "AWM52 8/3/78 (39th Battalion War Diary, 28–29 Jul 1942); McCarthy, Kokoda to Wau",
+        "place": "Kokoda Village and Plateau, Papua",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-08-08",
+        "lng": 147.7167,
+        "lat": -8.9167,
+        "note": "Reinforced to ~480 men under Maj Alan Cameron, 39th Battalion launches a three-company counterattack from Deniki; A Company briefly recaptures Kokoda village before Japanese counter-pressure forces a withdrawal back to Deniki.",
+        "source": "AWM52 8/3/78 (39th Battalion War Diary, 8–10 Aug 1942); McCarthy, Kokoda to Wau",
+        "place": "Deniki and Pirivi, Papua",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-08-14",
+        "lng": 147.7167,
+        "lat": -8.95,
+        "note": "Under heavy pressure in driving mountain rain from Maj-Gen Tomitaro Horii's newly arrived South Seas Detachment, the battered 39th Battalion breaks contact at Deniki and falls back to the Isurava ridge.",
+        "source": "AWM52 8/3/78 (39th Battalion War Diary, 14 Aug 1942); McCarthy, Kokoda to Wau",
+        "place": "Deniki withdrawal to Isurava, Papua",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-08-16",
+        "lng": 147.7333,
+        "lat": -8.9833,
+        "note": "Lt-Col Ralph Honner arrives at Isurava to assume command of the exhausted, malaria-ridden militia battalion, reorganising its defensive perimeter astride the narrow jungle track.",
+        "source": "AWM52 8/3/78 (39th Battalion War Diary, 16 Aug 1942); McCarthy, Kokoda to Wau",
+        "place": "Isurava, Owen Stanley Range, Papua",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-08-26",
+        "lng": 147.7333,
+        "lat": -8.9833,
+        "note": "Japanese 144th Infantry Regiment assaults Isurava with mountain guns and heavy mortars; the 39th Battalion holds the forward jungle slopes under incessant attacks as lead companies of the 2/14th Battalion (AIF) reach the ridge.",
+        "source": "AWM52 8/3/78 (39th Battalion War Diary, 26–28 Aug 1942); McCarthy, Kokoda to Wau",
+        "place": "Isurava battle opens, Papua",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-08-30",
+        "lng": 147.7167,
+        "lat": -9,
+        "note": "After four days of brutal close-quarters fighting alongside the 2/14th Battalion, the 39th Battalion is ordered to withdraw through Alola as Japanese flanking columns threaten to cut the track behind them.",
+        "source": "AWM52 8/3/78 (39th Battalion War Diary, 30 Aug 1942); McCarthy, Kokoda to Wau",
+        "place": "Isurava stand and withdrawal to Alola, Papua",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-09-02",
+        "lng": 147.7,
+        "lat": -9.05,
+        "note": "Reduced to barely 200 ragged effectives, the 39th Battalion conducts stubborn rearguard ambushes above Eora Creek until relieved on 5 September and marched back to Menari, where Brig Potts salutes their stand.",
+        "source": "AWM52 8/3/78 (39th Battalion War Diary, 2–6 Sep 1942); McCarthy, Kokoda to Wau",
+        "place": "Eora Creek and Templeton's Crossing, Papua",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-12-07",
+        "lng": 148.3214,
+        "lat": -8.6361,
+        "note": "Rebuilt and flown over the Owen Stanley Range to Popondetta, Lt-Col Honner's 39th Battalion joins 21st Brigade for the final assault on the heavily bunkered Japanese beachhead at Gona.",
+        "source": "AWM52 8/3/78 (39th Battalion War Diary, 7 Dec 1942); McCarthy, Kokoda to Wau",
+        "place": "Gona, northern Papua",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-12-09",
+        "lng": 148.3214,
+        "lat": -8.6361,
+        "note": "Overruns the last Japanese log-and-earth bunkers at Gona Mission in fierce close-quarters combat before moving to Huggins Roadblock on the Sanananda track; disbanded in July 1943 after returning to Australia.",
+        "source": "AWM52 8/3/78 (39th Battalion War Diary, 9 Dec 1942); McCarthy, Kokoda to Wau",
+        "place": "Gona Mission captured, Papua",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "au-22nd-bde",
+    "name": "22nd Australian Infantry Brigade (8th Australian Division)",
+    "abbr": "22nd Australian In",
+    "nation": "Australia",
+    "side": "allied",
+    "echelon": "battalion",
+    "parent": "Parent formation not stated in the sourced pack",
+    "theater": "pacific",
+    "source": "AWM52 8/2/22 (HQ 22 Australian Infantry Brigade War Diary, February 1942)",
+    "track": [
+      {
+        "date": "1942-02-08",
+        "lng": 103.6881,
+        "lat": 1.4308,
+        "note": "After intense Japanese artillery bombardment cut field telephone lines, 2/18th, 2/19th, and 2/20th Battalions faced the main night amphibious assault of the Japanese 5th and 18th Divisions across the Johor Strait from 22:30.",
+        "source": "AWM52 8/2/22 (22 Aust Inf Bde HQ, Feb 1942) — Lionel Wigmore, The Japanese Thrust (Australian Official History, AWM) (https://www.awm.gov.au/collection/RCDIG1070203)",
+        "place": "Sarimbun Beach & Ama Keng, north-west Singapore",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-02-09",
+        "lng": 103.7089,
+        "lat": 1.3872,
+        "note": "Outflanked through mangrove swamps between widely spaced posts, the brigade fell back through Tengah Airfield toward the Jurong defensive line; 2/20th Battalion suffered over 330 killed on 8–9 February.",
+        "source": "AWM52 8/2/22 — Lionel Wigmore, The Japanese Thrust (Australian Official History, AWM) (https://www.awm.gov.au/collection/RCDIG1070203)",
+        "place": "Tengah Airfield & Jurong Line, Singapore",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-02-10",
+        "lng": 103.7719,
+        "lat": 1.3774,
+        "note": "Following a misunderstood withdrawal order from the Jurong Line, elements of the brigade and 2/29th Bn attempted to hold Bukit Timah village against Japanese armour advancing down Woodlands Road.",
+        "source": "AWM52 8/2/22 — Lionel Wigmore, The Japanese Thrust (Australian Official History, AWM) (https://www.awm.gov.au/collection/RCDIG1070203)",
+        "place": "Bukit Panjang & Bukit Timah Road, Singapore",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-02-12",
+        "lng": 103.8165,
+        "lat": 1.3095,
+        "note": "Consolidated into a tight perimeter around Tanglin Barracks and Holland Road as Malaya Command drew back to protect Singapore’s central reservoirs and city water supply.",
+        "source": "AWM52 8/2/22 — Lionel Wigmore, The Japanese Thrust (Australian Official History, AWM) (https://www.awm.gov.au/collection/RCDIG1070203)",
+        "place": "Tanglin & Reformatory Road perimeter, Singapore",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-02-15",
+        "lng": 103.8195,
+        "lat": 1.3048,
+        "note": "Maintained defensive positions under continuous shelling until Lieutenant-General Percival’s ceasefire took effect at 20:30 following the surrender at the Ford Factory.",
+        "source": "AWM52 8/2/22 — Lionel Wigmore, The Japanese Thrust (Australian Official History, AWM) (https://www.awm.gov.au/collection/RCDIG1070203)",
+        "place": "Tanglin Perimeter, Singapore",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "us-28th-marines",
+    "name": "28th Marine Regiment (5th Marine Division)",
+    "abbr": "28th Marine Regime",
+    "nation": "United States",
+    "side": "allied",
+    "echelon": "battalion",
+    "parent": "Parent formation not stated in the sourced pack",
+    "theater": "pacific",
+    "source": "NARA RG 127 — 28th Marine Regiment Action Report, Iwo Jima (Feb–Mar 1945)",
+    "track": [
+      {
+        "date": "1945-02-19",
+        "lng": 141.3008,
+        "lat": 24.7564,
+        "note": "Landed at 09:00 on volcanic black-ash terraces; 1st Battalion drove 700 yards across the narrow southern neck of the island in 90 minutes, isolating Mount Suribachi from the rest of Iwo Jima.",
+        "source": "NARA RG 127 — 28th Marines Action Report, 19 Feb 1945 — Whitman S. Bartley, Iwo Jima: Amphibious Epic (USMC Historical Monograph) (https://www.ibiblio.org/hyperwar/USMC/USMC-M-IwoJima/)",
+        "place": "Green Beach (south-eastern coast, base of Mount Suribachi), Iwo Jima",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1945-02-20",
+        "lng": 141.2942,
+        "lat": 24.7536,
+        "note": "2nd and 3rd Battalions began systematic reduction of mutually supporting concrete pillboxes and cave entrances around Suribachi’s base using flamethrowers, satchel charges, and Sherman tank fire.",
+        "source": "NARA RG 127 — 28th Marines Action Report — Whitman S. Bartley, Iwo Jima: Amphibious Epic (USMC Historical Monograph) (https://www.ibiblio.org/hyperwar/USMC/USMC-M-IwoJima/)",
+        "place": "Northern base of Mount Suribachi, Iwo Jima",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1945-02-23",
+        "lng": 141.2892,
+        "lat": 24.7492,
+        "note": "A 40-man patrol of E Company, 2/28th Marines (led by 1st Lt Harold Schrier) scaled the crater rim and raised an American flag at 10:20; a larger replacement flag was raised around 12:00 (photographed by Joe Rosenthal).",
+        "source": "NARA RG 127 — 28th Marines Action Report, 23 Feb 1945 — Whitman S. Bartley, Iwo Jima: Amphibious Epic (USMC Historical Monograph) (https://www.ibiblio.org/hyperwar/USMC/USMC-M-IwoJima/)",
+        "place": "Summit of Mount Suribachi (554 ft), Iwo Jima",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1945-03-01",
+        "lng": 141.3125,
+        "lat": 24.7975,
+        "note": "Reassigned north to join the 5th Marine Division main line; assaulted heavily fortified coral ridges and anti-tank ditches around Hill 362A, suffering severe casualties from reverse-slope Japanese mortars and concealed caves.",
+        "source": "NARA RG 127 — 28th Marines Action Report — Whitman S. Bartley, Iwo Jima: Amphibious Epic (USMC Historical Monograph) (https://www.ibiblio.org/hyperwar/USMC/USMC-M-IwoJima/)",
+        "place": "Hill 362A & Nishi Ridge, north-western Iwo Jima",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "au-2-14th-bn",
+    "name": "2/14th Australian Infantry Battalion",
+    "abbr": "2/14 Bn",
+    "nation": "Australia",
+    "side": "allied",
+    "echelon": "battalion",
+    "parent": "au-21st-bde",
+    "theater": "pacific",
+    "source": "AWM52 8/3/14 (2/14th Australian Infantry Battalion War Diary, Aug–Sep 1942); Dudley McCarthy, South-West Pacific Area – First Year (AWM, 1959)",
+    "track": [
+      {
+        "date": "1942-08-16",
+        "lng": 147.482,
+        "lat": -9.359,
+        "note": "Leading battalion of 21st Australian Infantry Brigade stepped off from Owers' Corner to march over the Owen Stanley Range and reinforce the militia 39th Battalion.",
+        "source": "AWM52 8/3/14 (2/14th Bn War Diary, 16 Aug 1942); McCarthy (AWM, 1959)",
+        "place": "Owers' Corner (Start of Kokoda Track)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-08-26",
+        "lng": 147.7375,
+        "lat": -8.9931,
+        "note": "Arrived at Isurava just as Maj-Gen Horii's South Seas Detachment launched its full-scale assault; 2/14th and 39th Battalions fought side-by-side in the four-day Battle of Isurava.",
+        "source": "AWM52 8/3/14 (2/14th Bn War Diary, 26 Aug 1942); McCarthy (AWM, 1959)",
+        "place": "Isurava, Kokoda Track",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-08-29",
+        "lng": 147.736,
+        "lat": -8.996,
+        "note": "Pte Bruce Kingsbury launched a lone Bren-gun counter-attack that broke a Japanese breakthrough on the right flank (posthumous Victoria Cross); Lt-Col Arthur Key was captured during the subsequent withdrawal.",
+        "source": "AWM52 8/3/14 (2/14th Bn War Diary, 29 Aug 1942); London Gazette 35893; McCarthy (1959)",
+        "place": "Isurava Ridge",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-09-01",
+        "lng": 147.725,
+        "lat": -9.035,
+        "note": "Fought a sharp rearguard action across the steep Eora Creek gorge while wounded were evacuated along the mud-choked track by Papuan carriers.",
+        "source": "AWM52 8/3/14 (2/14th Bn War Diary, 1–2 Sep 1942); McCarthy (AWM, 1959)",
+        "place": "Eora Creek, Kokoda Track",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-09-05",
+        "lng": 147.711,
+        "lat": -9.077,
+        "note": "Conducted fighting withdrawal through high-altitude cloud forest near the Gap before consolidating with 2/16th and 2/27th Battalions on Mission Ridge.",
+        "source": "AWM52 8/3/14 (2/14th Bn War Diary, 5 Sep 1942); McCarthy (AWM, 1959)",
+        "place": "Templeton's Crossing, Owen Stanley Range",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-09-08",
+        "lng": 147.661,
+        "lat": -9.155,
+        "note": "Cut off when IJA 144th Infantry Regiment infiltrated behind Brigade HQ; remnants of 2/14th and 2/16th Battalions formed a composite battalion to break out southwards to Menari.",
+        "source": "AWM52 8/3/14 (2/14th Bn War Diary, 8 Sep 1942); McCarthy (AWM, 1959)",
+        "place": "Brigade Hill / Mission Ridge (Efogi)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-09-14",
+        "lng": 147.552,
+        "lat": -9.318,
+        "note": "Composite 2/14th–2/16th Battalion fought its final delaying action at Ioribaiwa before being relieved by fresh 25th Brigade units on Imita Ridge on 17 September.",
+        "source": "AWM52 8/3/14 (2/14th Bn War Diary, 14–17 Sep 1942); McCarthy (AWM, 1959)",
+        "place": "Ioribaiwa Ridge",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "jp-144th-inf-regt",
+    "name": "IJA 144th Infantry Regiment",
+    "abbr": "144 Inf Regt",
+    "nation": "Japan",
+    "side": "japanese",
+    "echelon": "regiment",
+    "parent": "jp-south-seas",
+    "theater": "pacific",
+    "source": "Senshi Sōsho Vol. 14 (South Pacific Area Army Operations); Steven Bullard (trans.), Japanese Army Operations in the South Pacific Area (AWM, 2007)",
+    "track": [
+      {
+        "date": "1942-07-21",
+        "lng": 148.395,
+        "lat": -8.67,
+        "note": "1st Battalion, 144th Infantry Regiment landed with the Yokoyama Advance Force on the northern Papuan coast and pushed inland towards Kokoda.",
+        "source": "Senshi Sōsho Vol. 14; Bullard (AWM, 2007)",
+        "place": "Buna – Gona Beachhead, Papua",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-07-29",
+        "lng": 147.7375,
+        "lat": -8.8783,
+        "note": "Captured Kokoda plateau in a night assault against the Australian 39th Battalion, killing Lt-Col William Owen.",
+        "source": "Senshi Sōsho Vol. 14; McCarthy (AWM, 1959)",
+        "place": "Kokoda Village & Airstrip",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-08-26",
+        "lng": 147.7375,
+        "lat": -8.9931,
+        "note": "Main body of Col Kusunose's 144th Infantry Regiment assaulted Australian 39th and 2/14th Battalions at Isurava, forcing them back by 30 August at heavy cost.",
+        "source": "Senshi Sōsho Vol. 14; Bullard (AWM, 2007)",
+        "place": "Isurava, Kokoda Track",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-09-16",
+        "lng": 147.552,
+        "lat": -9.318,
+        "note": "Captured Ioribaiwa Ridge within sight of Port Moresby's coastal plain, but exhausted and starving at the end of a 100-mile supply line, received 17th Army orders to withdraw on 24 September.",
+        "source": "Senshi Sōsho Vol. 14; Bullard (AWM, 2007)",
+        "place": "Ioribaiwa Ridge (Southernmost Point)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-10-22",
+        "lng": 147.725,
+        "lat": -9.035,
+        "note": "Fought a tenacious seven-day defensive stand above Eora Creek against 16th Australian Brigade before retiring towards Kokoda and Oivi.",
+        "source": "Senshi Sōsho Vol. 14; McCarthy (AWM, 1959)",
+        "place": "Eora Creek Defensive Line",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-11-10",
+        "lng": 147.878,
+        "lat": -8.855,
+        "note": "Outflanked and shattered by Australian 16th and 25th Brigades in the Battle of Oivi–Gorari; survivors retreated across the flooded Kumusi River towards Buna–Gona.",
+        "source": "Senshi Sōsho Vol. 14; Bullard (AWM, 2007)",
+        "place": "Oivi – Gorari, Northern Papua",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "us-2nd-marines-regt",
+    "name": "2nd Marine Regiment (Combat Team 2)",
+    "abbr": "2 Marines",
+    "nation": "United States",
+    "side": "allied",
+    "echelon": "regiment",
+    "parent": "us-2nd-marines",
+    "theater": "pacific",
+    "source": "NARA RG 127 (Combat Team 2 Special Action Report, Tarawa, Nov 1943); Henry I. Shaw, Bernard C. Nalty & Edwin T. Turnbladh, Central Pacific Drive (USMC, 1966)",
+    "track": [
+      {
+        "date": "1943-11-20",
+        "lng": 172.927,
+        "lat": 1.3595,
+        "note": "Stormed ashore across the fringing coral reef in LVT amtracs; follow-up Higgins boats grounded on the reef forcing Marines to wade 500 yards under raking fire; Col David Shoup established CP beside the Burns Philp pier.",
+        "source": "NARA RG 127 (CT 2 SAR, 20 Nov 1943); Shaw, Nalty & Turnbladh (1966)",
+        "place": "Red Beaches 1, 2 & 3 (Betio, Tarawa Atoll)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1943-11-21",
+        "lng": 172.924,
+        "lat": 1.356,
+        "note": "1/2 Marines pushed south across the airstrip to the southern shore while Maj Michael Ryan's composite force secured Green Beach on Betio's western tip, enabling 6th Marines to land.",
+        "source": "NARA RG 127 (CT 2 SAR, 21 Nov 1943); Shaw, Nalty & Turnbladh (1966)",
+        "place": "Betio Airfield & Green Beach Link-up",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1943-11-22",
+        "lng": 172.925,
+        "lat": 1.3585,
+        "note": "Reduced the heavily fortified Japanese coconut-log and concrete bunker complex between Red Beaches 1 and 2 using flamethrowers, satchel charges and Sherman tanks.",
+        "source": "NARA RG 127 (CT 2 SAR, 22 Nov 1943); Shaw, Nalty & Turnbladh (1966)",
+        "place": "Central Pocket (Red Beach 1/2 Boundary), Betio",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1943-11-23",
+        "lng": 172.9317,
+        "lat": 1.3567,
+        "note": "Final Japanese resistance on Betio ended at 13:12 hours after 76 hours of continuous close-quarters combat; Col Shoup was awarded the Medal of Honor.",
+        "source": "NARA RG 127 (CT 2 SAR, 23 Nov 1943); Shaw, Nalty & Turnbladh (1966)",
+        "place": "Betio Islet (Secured)",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "us-1st-marine-regt",
+    "name": "1st Marine Regiment",
+    "abbr": "1 Marines",
+    "nation": "United States",
+    "side": "allied",
+    "echelon": "regiment",
+    "parent": "us-1st-marines",
+    "theater": "pacific",
+    "source": "NARA RG 127 (1st Marine Regiment Special Action Report, Peleliu, Sep 1944); Frank O. Hough, The Assault on Peleliu (USMC, 1950)",
+    "track": [
+      {
+        "date": "1944-09-15",
+        "lng": 134.236,
+        "lat": 7.001,
+        "note": "Col Lewis B. 'Chesty' Puller's regiment assaulted the northernmost beaches under enfilading 47mm anti-tank fire from the coral promontory known as 'The Point'; K Company, 3/1 Marines seized The Point by afternoon.",
+        "source": "NARA RG 127 (1st Marines SAR, 15 Sep 1944); Hough (USMC, 1950)",
+        "place": "White Beaches 1 & 2 (Peleliu)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-09-16",
+        "lng": 134.2385,
+        "lat": 7.0065,
+        "note": "Repelled violent Japanese counter-attacks on The Point and pushed north-east past the wrecked airfield revetments into the foothills of the Umurbrogol coral ridges.",
+        "source": "NARA RG 127 (1st Marines SAR, 16 Sep 1944); Hough (USMC, 1950)",
+        "place": "The Point & North-West Airfield Edge",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-09-17",
+        "lng": 134.244,
+        "lat": 7.0125,
+        "note": "Assaulted sheer jagged coral ridges honeycombed with Japanese 2nd Infantry Regiment caves in 115°F heat; 1/1 and 2/1 Marines suffered crippling casualties against interlocking fire.",
+        "source": "NARA RG 127 (1st Marines SAR, 17–18 Sep 1944); Hough (USMC, 1950)",
+        "place": "Hill 200 & Southern Umurbrogol ('Bloody Nose Ridge')",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-09-19",
+        "lng": 134.2455,
+        "lat": 7.0155,
+        "note": "2/1 Marines and remnants of 1/1 Marines clung to shattered coral crests under mortar and machine-gun fire from higher Japanese caves; regiment reduced to under half combat strength.",
+        "source": "NARA RG 127 (1st Marines SAR, 19–20 Sep 1944); Hough (USMC, 1950)",
+        "place": "Five Sisters & Walt Ridge Approaches, Peleliu",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-09-23",
+        "lng": 134.237,
+        "lat": 6.995,
+        "note": "Relieved on Bloody Nose Ridge by US 321st Infantry Regiment (81st Division) and 7th Marines after suffering 1,749 casualties in six days — the highest regimental loss rate of the campaign.",
+        "source": "NARA RG 127 (1st Marines SAR, 23 Sep 1944); Hough (USMC, 1950)",
+        "place": "Peleliu Beach Reserve (Relieved by 321st Infantry)",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "us-taffy-3",
+    "name": "Task Unit 77.4.3 ('Taffy 3')",
+    "abbr": "Taffy 3",
+    "nation": "United States",
+    "side": "allied",
+    "echelon": "brigade",
+    "parent": "us-7th-fleet",
+    "theater": "pacific",
+    "source": "NARA RG 38 (TU 77.4.3 & USS Johnston / USS Samuel B. Roberts Action Reports, Oct 1944); Samuel Eliot Morison, Leyte, June 1944–January 1945 (1958)",
+    "track": [
+      {
+        "date": "1944-10-20",
+        "lng": 125.95,
+        "lat": 11.15,
+        "note": "Rear Adm Clifton Sprague's six Casablanca-class escort carriers (Fanshaw Bay, St. Lo, White Plains, Kalinin Bay, Kitkun Bay, Gambier Bay) and seven destroyer/DE escorts launched close air support strikes for MacArthur's Leyte landings.",
+        "source": "NARA RG 38 (TU 77.4.3 Action Report, 20 Oct 1944); Morison Vol. XII (1958)",
+        "place": "Off Leyte Gulf (Eastern Station)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-10-24",
+        "lng": 126.15,
+        "lat": 11.75,
+        "note": "Conducted air support and anti-submarine patrols east of Samar as US Third Fleet fought the Sibuyan Sea air battle and steamed north after Ozawa's decoy carriers.",
+        "source": "NARA RG 38 (TU 77.4.3 Action Report, 24 Oct 1944)",
+        "place": "Off Samar (Northern Escort Carrier Operating Area)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-10-25",
+        "lng": 126.25,
+        "lat": 11.75,
+        "note": "At 06:45 hours, surprised by Vice Adm Kurita's Centre Force (4 battleships incl. Yamato, 6 heavy cruisers, 2 light cruisers, 11 destroyers). Destroyers Johnston, Hoel, Heermann and DE Samuel B. Roberts charged through heavy shells to launch torpedo attacks while FM-2 Wildcats and TBM Avengers harried the Japanese; despite losing Gambier Bay, Johnston, Hoel, Samuel B. Roberts and St. Lo (to kamikaze), Kurita broke off at 09:20.",
+        "source": "NARA RG 38 (TU 77.4.3, USS Johnston & USS Samuel B. Roberts Action Reports, 25 Oct 1944); Morison Vol. XII (1958)",
+        "place": "Battle off Samar (11°45'N, 126°15'E)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-10-26",
+        "lng": 126.5,
+        "lat": 10.6,
+        "note": "Surviving escort carriers and escorts conducted survivor rescue operations and retired towards Manus for battle-damage repair; TU 77.4.3 was awarded the Presidential Unit Citation.",
+        "source": "NHHC DANFS; Morison Vol. XII (1958)",
+        "place": "Off Leyte Gulf (Withdrawal towards Manus)",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "ijn-1st-air-fleet",
+    "name": "1st Air Fleet (Kidō Butai)",
+    "abbr": "1 Air Flt",
+    "nation": "Japan",
+    "side": "japanese",
+    "echelon": "corps",
+    "parent": "ijn-combined-fleet",
+    "theater": "pacific",
+    "source": "Senshi Sōsho Vol. 10 (Hawaii Operation); NHHC; Gordon W. Prange, At Dawn We Slept (1981)",
+    "track": [
+      {
+        "date": "1941-11-26",
+        "lng": 147.625,
+        "lat": 44.9833,
+        "note": "Vice Admiral Chūichi Nagumo's six-carrier Striking Force (Akagi, Kaga, Sōryū, Hiryū, Shōkaku, Zuikaku) sortied under strict radio silence across the stormy North Pacific.",
+        "source": "Senshi Sōsho Vol. 10; Prange (1981)",
+        "place": "Hitokappu Bay (Kasatka Bay), Etorofu, Kuril Islands",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1941-12-02",
+        "lng": 170,
+        "lat": 42,
+        "note": "Received Combined Fleet's coded confirmation 'Niitakayama nobore 1208' confirming the attack date of 8 December Tokyo time (7 December Honolulu time).",
+        "source": "Senshi Sōsho Vol. 10; Morison, Vol. III (1948)",
+        "place": "North Pacific (42°N, 170°E — 'Climb Mount Niitaka' signal)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1941-12-06",
+        "lng": -158,
+        "lat": 31,
+        "note": "Completed final at-sea refuelling from fleet oilers and increased speed to 24 knots on a due-south run-in towards the Oahu launch point.",
+        "source": "Senshi Sōsho Vol. 10; Prange (1981)",
+        "place": "North-West of Oahu (31°N, 158°W — Final refuelling & turn south)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1941-12-07",
+        "lng": -158,
+        "lat": 26,
+        "note": "Launched 353 aircraft in two waves (06:00 and 07:15 Hawaiian time) against Pearl Harbor and Oahu airfields, sinking or crippling eight US battleships for the loss of 29 Japanese aircraft; Nagumo withdrew north-west without launching a third wave.",
+        "source": "Senshi Sōsho Vol. 10; NHHC; Morison, Vol. III (1948)",
+        "place": "230 nautical miles north of Oahu (26°N, 158°W — Launch Point)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1941-12-23",
+        "lng": 132.42,
+        "lat": 34.01,
+        "note": "Main body returned to the Inland Sea after detaching 2nd Carrier Division (Sōryū and Hiryū) to support the capture of Wake Island on 21–23 December.",
+        "source": "Senshi Sōsho Vol. 10; Morison, Vol. III (1948)",
+        "place": "Hashirajima Anchorage, Inland Sea, Japan",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "us-26th-cav-ps",
+    "name": "26th Cavalry Regiment (Philippine Scouts)",
+    "abbr": "26 Cav (PS)",
+    "nation": "United States",
+    "side": "allied",
+    "echelon": "regiment",
+    "parent": "us-usaffe",
+    "theater": "pacific",
+    "source": "NARA RG 407 (26th Cavalry Regiment PS Operational Reports); Louis Morton, The Fall of the Philippines (US Army CMH, 1953)",
+    "track": [
+      {
+        "date": "1941-12-22",
+        "lng": 120.4,
+        "lat": 16.25,
+        "note": "Colonel Clinton Pierce's horse-mounted Philippine Scouts met the IJA 48th Division landing at Lingayen Gulf, fighting a sharp delaying action at Damortis to buy time for North Luzon Force.",
+        "source": "NARA RG 407; Morton, The Fall of the Philippines (1953)",
+        "place": "Damortis – Lingayen Gulf, Luzon",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1941-12-24",
+        "lng": 120.5931,
+        "lat": 16.0489,
+        "note": "Held Binalonan crossroads for over four hours against Japanese armour and infantry, enabling the 11th and 21st Philippine Army Divisions to escape south along Route 3.",
+        "source": "Morton, The Fall of the Philippines (US Army CMH, 1953)",
+        "place": "Binalonan, Pangasinan, Luzon",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-01-06",
+        "lng": 120.4833,
+        "lat": 14.8667,
+        "note": "Covered the final withdrawal of USAFFE troops across the Calumpit bridges into the Bataan Peninsula before taking up reserve positions behind the Abucay–Mauban line.",
+        "source": "Morton (US Army CMH, 1953)",
+        "place": "Layac Junction, entrance to Bataan Peninsula",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-01-16",
+        "lng": 120.2667,
+        "lat": 14.6778,
+        "note": "Lieutenant Edwin Ramsey's Troop G executed the last mounted cavalry charge in US Army history, driving Japanese advance troops out of Morong village and securing the western coast road.",
+        "source": "NARA RG 407; Morton (US Army CMH, 1953)",
+        "place": "Morong, western Bataan",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-02-01",
+        "lng": 120.3917,
+        "lat": 14.6,
+        "note": "With horses slaughtered for rations during the Bataan starvation siege, the regiment converted into a motorised/dismounted infantry unit holding the I Corps reserve.",
+        "source": "Morton (US Army CMH, 1953)",
+        "place": "Bagac – Orion Main Battle Position, Bataan",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-04-09",
+        "lng": 120.485,
+        "lat": 14.4333,
+        "note": "Fought to exhaustion as the final line collapsed after Mount Samat; surrendered with Luzon Force on 9 April 1942, though several officers escaped to lead Luzon guerrilla resistance.",
+        "source": "Morton, The Fall of the Philippines (US Army CMH, 1953)",
+        "place": "Mariveles / Lamao sector, southern Bataan",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "uss-lexington-cv2",
+    "name": "Task Force 11 / USS Lexington (CV-2)",
+    "abbr": "USS Lexington",
+    "nation": "United States",
+    "side": "allied",
+    "echelon": "brigade",
+    "parent": "us-tf-17",
+    "theater": "pacific",
+    "source": "NHHC (USS Lexington CV-2 Action Report, May 1942); John B. Lundstrom, The First Team (1984); Samuel Eliot Morison, Vol. IV (1949)",
+    "track": [
+      {
+        "date": "1942-05-01",
+        "lng": 161.9167,
+        "lat": -16.2667,
+        "note": "Rear Admiral Aubrey Fitch's Task Force 11 (USS Lexington) rendezvoused with Rear Admiral Fletcher's Task Force 17 (USS Yorktown) in the Coral Sea to contest Operation MO.",
+        "source": "NHHC; Morison, Vol. IV (1949)",
+        "place": "Coral Sea Rendezvous (16°16'S, 161°55'E)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-05-05",
+        "lng": 159,
+        "lat": -15,
+        "note": "Completed refuelling from USS Neosho as Station HYPO intelligence confirmed Japanese carrier and Port Moresby invasion forces approaching from Rabaul.",
+        "source": "Lundstrom, The First Team (1984)",
+        "place": "South of Guadalcanal (15°00'S, 159°00'E)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-05-07",
+        "lng": 152.9167,
+        "lat": -10.4833,
+        "note": "Lexington and Yorktown launched 93 aircraft against the MO Main Force; Lexington's dive-bombers and torpedo planes struck light carrier Shōhō, sinking her within minutes ('Scratch one flattop!').",
+        "source": "NHHC Action Report; Lundstrom (1984)",
+        "place": "Off Misima Island, Louisiade Archipelago (10°29'S, 152°55'E — Strike target)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-05-08",
+        "lng": 155.5,
+        "lat": -15.3333,
+        "note": "In history's first carrier-versus-carrier duel, Lexington aircraft helped put three bombs into Shōkaku, but Japanese torpedo and dive-bombers hit Lexington with two torpedoes and two bombs; internal aviation-gasoline vapour explosions forced abandon ship at 17:07.",
+        "source": "NHHC Action Report; Morison, Vol. IV (1949)",
+        "place": "Coral Sea Carrier Action (15°20'S, 155°30'E)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-05-09",
+        "lng": 158.8,
+        "lat": -18.5,
+        "note": "Following Lexington's scuttling by USS Phelps at 19:56 on 8 May (with 216 crew lost and 2,735 rescued), her surviving airmen and sailors withdrew aboard TF 17 cruisers and destroyers towards Nouméa and Tongatapu, having turned back the Port Moresby invasion.",
+        "source": "NHHC Action Report; Morison, Vol. IV (1949)",
+        "place": "South-East Coral Sea (En route to Tongatapu, Tonga)",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "ijn-5th-carrier-div",
+    "name": "5th Carrier Division (Shōkaku & Zuikaku)",
+    "abbr": "CarDiv 5",
+    "nation": "Japan",
+    "side": "japanese",
+    "echelon": "brigade",
+    "parent": "ijn-mo-striking-force",
+    "theater": "pacific",
+    "source": "Senshi Sōsho Vol. 49 (South-East Area Naval Operations); John B. Lundstrom, The First Team (1984)",
+    "track": [
+      {
+        "date": "1942-05-01",
+        "lng": 151.85,
+        "lat": 7.45,
+        "note": "Rear Admiral Chūichi Hara's 5th Carrier Division (Shōkaku and Zuikaku) sortied from Truk as the striking arm of Vice Admiral Takagi's MO Carrier Striking Force.",
+        "source": "Senshi Sōsho Vol. 49; Lundstrom (1984)",
+        "place": "Truk Lagoon, Caroline Islands",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-05-05",
+        "lng": 163,
+        "lat": -11.5,
+        "note": "Rounded the eastern tip of the Solomon Islands chain to enter the Coral Sea behind Task Force 17.",
+        "source": "Senshi Sōsho Vol. 49; Morison, Vol. IV (1949)",
+        "place": "East of San Cristobal, Solomon Islands (11°30'S, 163°00'E)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-05-07",
+        "lng": 158,
+        "lat": -13.5,
+        "note": "Launched an all-out strike against what reconnaissance misreported as a carrier and cruiser, sinking destroyer USS Sims and crippling oiler USS Neosho while losing 11 aircraft in an abortive dusk search.",
+        "source": "Senshi Sōsho Vol. 49; Lundstrom (1984)",
+        "place": "Central Coral Sea (13°30'S, 158°00'E)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-05-08",
+        "lng": 156.3333,
+        "lat": -12,
+        "note": "Struck USS Lexington fatally and damaged USS Yorktown, but Shōkaku took three 1,000-lb bomb hits disabling her flight deck and Zuikaku lost over half her air group—eliminating both carriers from the Battle of Midway.",
+        "source": "Senshi Sōsho Vol. 49; Lundstrom (1984)",
+        "place": "Coral Sea Main Carrier Engagement (12°00'S, 156°20'E)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-05-17",
+        "lng": 132.55,
+        "lat": 34.23,
+        "note": "Shōkaku limped into Kure for two months of drydock repairs after surviving a severe storm; Zuikaku returned to rebuild her depleted air wing.",
+        "source": "Senshi Sōsho Vol. 49",
+        "place": "Kure Naval Base, Hiroshima, Japan",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "abda-striking-force",
+    "name": "ABDA Combined Striking Force",
+    "abbr": "ABDA Force",
+    "nation": "Netherlands",
+    "side": "allied",
+    "echelon": "corps",
+    "parent": "Parent formation not stated in the sourced pack",
+    "theater": "pacific",
+    "source": "Samuel Eliot Morison, Vol. III (1948); G. Hermon Gill, Royal Australian Navy 1939–1942 (AWM, 1957); Jeffrey Cox, Rising Sun, Falling Skies (2014)",
+    "track": [
+      {
+        "date": "1942-02-26",
+        "lng": 112.7378,
+        "lat": -7.2,
+        "note": "Rear-Admiral Karel Doorman assembled cruisers De Ruyter, Java, Exeter, Houston, and Perth plus nine destroyers at Surabaya, sailing that evening to hunt the Japanese Eastern Invasion Force.",
+        "source": "Morison (1948); Cox (2014)",
+        "place": "Surabaya Naval Base, East Java",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-02-27",
+        "lng": 112,
+        "lat": -6.2,
+        "note": "Engaged Admiral Takagi's heavy cruisers and destroyer squadrons at 16:16; HMS Exeter was crippled and Kortenaer and Electra sunk by day, followed at 23:32 by Long Lance torpedoes sinking De Ruyter and Java with Doorman lost.",
+        "source": "Morison (1948); Gill (AWM, 1957)",
+        "place": "Java Sea, north-west of Surabaya",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-02-28",
+        "lng": 106.8833,
+        "lat": -6.1,
+        "note": "Surviving cruisers USS Houston and HMAS Perth refuelled at Tanjong Priok and sailed west at 19:30 under orders to escape through Sunda Strait to Tjilatjap.",
+        "source": "Gill (AWM, 1957)",
+        "place": "Tanjong Priok (Batavia), West Java",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-03-01",
+        "lng": 106.1333,
+        "lat": -5.95,
+        "note": "Houston and Perth blundered into the Japanese Western Java Invasion Force landing at Banten Bay; fighting until ammunition was exhausted, both cruisers were sunk shortly after midnight.",
+        "source": "Morison (1948); Gill (1957)",
+        "place": "Banten Bay, Sunda Strait",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-03-02",
+        "lng": 112.65,
+        "lat": -5.8,
+        "note": "Damaged HMS Exeter, HMS Encounter, and USS Pope were intercepted and sunk off Bawean on 1 March, while only the four destroyers of US DesDiv 58 escaped via Bali Strait to Australia.",
+        "source": "Cox (2014); Morison (1948)",
+        "place": "Bawean Island – Bali Strait escape route",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "au-18th-bde",
+    "name": "18th Australian Infantry Brigade (AIF)",
+    "abbr": "18 Aus Bde",
+    "nation": "Australia",
+    "side": "allied",
+    "echelon": "brigade",
+    "parent": "au-milne-force",
+    "theater": "pacific",
+    "source": "AWM52 (18th Infantry Brigade War Diary, Aug–Sep 1942); Dudley McCarthy, South-West Pacific Area – First Year (AWM, 1959); Peter Brune (2003)",
+    "track": [
+      {
+        "date": "1942-08-21",
+        "lng": 150.35,
+        "lat": -10.3167,
+        "note": "Brigadier George Wootten's Tobruk-veteran 18th Brigade completed disembarkation at Gili Gili to reinforce 7th Militia Brigade defending the newly built Milne Bay airstrips.",
+        "source": "McCarthy (AWM, 1959)",
+        "place": "Gili Gili Wharf, Milne Bay, Papua",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-08-27",
+        "lng": 150.45,
+        "lat": -10.3167,
+        "note": "2/10th Battalion advanced east to KB Mission and absorbed a night assault led by two Japanese Type 95 light tanks, withdrawing across the Gama River in heavy rain.",
+        "source": "AWM52 (18 Bde War Diary, 27–28 Aug 1942); McCarthy (1959)",
+        "place": "KB Mission, north shore of Milne Bay",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-08-31",
+        "lng": 150.3917,
+        "lat": -10.3167,
+        "note": "Following the 7th Brigade's bloody repulse of three Japanese night assaults across No. 3 Strip, 2/12th Battalion launched the brigade's counteroffensive eastwards along the muddy coastal track.",
+        "source": "McCarthy (AWM, 1959)",
+        "place": "No. 3 Strip (Turnbull Field), Milne Bay",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-09-01",
+        "lng": 150.45,
+        "lat": -10.3167,
+        "note": "2/12th Battalion crossed the Gama River and retook KB Mission against stubborn Japanese rearguards concealed in coconut plantations.",
+        "source": "AWM52 (18 Bde War Diary, 1 Sep 1942)",
+        "place": "Gama River & KB Mission recaptured",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-09-04",
+        "lng": 150.4917,
+        "lat": -10.3333,
+        "note": "2/9th Battalion pushed past Goroni against Japanese machine-gun posts; Corporal John French silenced three posts single-handedly, earning a posthumous Victoria Cross.",
+        "source": "McCarthy (AWM, 1959); Brune (2003)",
+        "place": "Goroni – Kilarbo coastal track",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-09-07",
+        "lng": 150.5333,
+        "lat": -10.35,
+        "note": "Cleared the remaining Japanese beachhead after IJN cruisers evacuated surviving SNLF troops on the nights of 5–6 September, sealing Japan's first decisive land defeat in the Pacific War.",
+        "source": "McCarthy (AWM, 1959)",
+        "place": "Waga Waga & K.B. eastern beaches",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "us-tf-58",
+    "name": "Task Force 58 (Fast Carrier Task Force, USN)",
+    "abbr": "TF 58",
+    "nation": "United States",
+    "side": "allied",
+    "echelon": "corps",
+    "parent": "Parent formation not stated in the sourced pack",
+    "theater": "pacific",
+    "source": "Samuel Eliot Morison, Vol. VIII (1953); William T. Y'Blood, Red Sun Setting (1981); NARA (RG 38, Task Force 58 Action Report, Jun 1944)",
+    "track": [
+      {
+        "date": "1944-06-06",
+        "lng": 171.38,
+        "lat": 7.1164,
+        "note": "Vice-Admiral Marc Mitscher sortied from Majuro with fifteen aircraft carriers, seven fast battleships, and over 900 aircraft to open Operation Forager against the Marianas.",
+        "source": "Morison (1953)",
+        "place": "Majuro Atoll, Marshall Islands",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-06-11",
+        "lng": 146.5,
+        "lat": 15,
+        "note": "Launched afternoon fighter sweeps over Saipan, Tinian, and Guam, destroying roughly 150 Japanese land-based aircraft on the first day to secure air supremacy.",
+        "source": "Morison (1953); Y'Blood (1981)",
+        "place": "East of Saipan & Guam, Mariana Islands",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-06-19",
+        "lng": 142.3,
+        "lat": 14.3,
+        "note": "Intercepted four massive Japanese carrier air raids with radar-directed F6F Hellcats and VT-fused AA fire, shooting down over 300 enemy aircraft for the loss of only 29 US planes in combat.",
+        "source": "NARA RG 38 (TF 58 Action Report); Morison (1953)",
+        "place": "Philippine Sea, 150 nm west of Guam ('Turkey Shoot')",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-06-20",
+        "lng": 136.8,
+        "lat": 15.1,
+        "note": "Launched a 216-plane strike at extreme range late in the afternoon, sinking fleet carrier Hiyō and two oilers; Mitscher famously turned on fleet searchlights to guide returning pilots home in darkness.",
+        "source": "Morison (1953); Y'Blood (1981)",
+        "place": "Central Philippine Sea (275-mile Twilight Strike)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-06-24",
+        "lng": 144.8,
+        "lat": 15.8,
+        "note": "With Ozawa's First Mobile Fleet in full retreat to Okinawa, Task Force 58 returned to the Marianas to provide direct air support for US forces on Saipan and strike Iwo Jima.",
+        "source": "Morison (1953)",
+        "place": "West of Saipan & Pagan Island",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "us-3rd-marine-div",
+    "name": "3rd Marine Division (USMC)",
+    "abbr": "3 MarDiv",
+    "nation": "United States",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "us-iii-amphib-corps",
+    "theater": "pacific",
+    "source": "Henry I. Shaw et al., History of U.S. Marine Corps Operations in World War II, Vol. III (1966); Philip A. Crowl (CMH, 1960); NARA (3rd Marine Division Action Report, Guam)",
+    "track": [
+      {
+        "date": "1944-07-21",
+        "lng": 144.7167,
+        "lat": 13.4736,
+        "note": "Major General Allen Turnage's 3rd Marine Division stormed ashore across coral reefs at Asan at 08:30 against heavy mortar and flanking fire from Adelup Point and Chonito Cliff.",
+        "source": "Shaw et al. (USMC, 1966)",
+        "place": "Asan Beaches (Red, Green, Blue), Guam",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-07-23",
+        "lng": 144.725,
+        "lat": 13.468,
+        "note": "3rd Marines fought bitterly up the steep, cave-riddled slopes of Bundschu Ridge overlooking the beachhead to expand the shallow perimeter.",
+        "source": "Shaw et al. (USMC, 1966)",
+        "place": "Bundschu Ridge & Chonito Cliff",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-07-25",
+        "lng": 144.7333,
+        "lat": 13.46,
+        "note": "21st and 9th Marines absorbed a massive nocturnal Japanese banzai counterattack led by General Takashina's 29th Division, inflicting over 3,500 enemy casualties by dawn on 26 July.",
+        "source": "Crowl (CMH, 1960); Shaw et al. (1966)",
+        "place": "Fonte Plateau — Night Counterattack",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-07-28",
+        "lng": 144.72,
+        "lat": 13.445,
+        "note": "Secured Fonte Plateau and linked up with the 77th Infantry Division and 1st Provisional Marine Brigade advancing from Agat, unifying the US beachheads.",
+        "source": "Shaw et al. (USMC, 1966)",
+        "place": "Fonte Ridge & Mount Chachao",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-08-03",
+        "lng": 144.825,
+        "lat": 13.5333,
+        "note": "Pushed rapidly north along the western coastal roads past Agana and Finegayan through dense limestone jungle against scattered Japanese rearguards.",
+        "source": "Shaw et al. (USMC, 1966)",
+        "place": "Finegayan & Tumon Bay, northern Guam",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-08-10",
+        "lng": 144.8617,
+        "lat": 13.65,
+        "note": "Reached the northern cliffs at Ritidian Point on 10 August as organised Japanese resistance ended across Guam.",
+        "source": "Crowl (CMH, 1960); Shaw et al. (1966)",
+        "place": "Ritidian Point, northern tip of Guam",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "us-1st-cav-div",
+    "name": "1st Cavalry Division (US Army)",
+    "abbr": "1 Cav Div",
+    "nation": "United States",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "us-xiv-corps-manila",
+    "theater": "pacific",
+    "source": "Robert Ross Smith, Triumph in the Philippines (US Army CMH, 1963); NARA (RG 407, 1st Cavalry Division Operations Report, Luzon 1945)",
+    "track": [
+      {
+        "date": "1945-01-27",
+        "lng": 120.3833,
+        "lat": 16.1667,
+        "note": "Major General Verne Mudge's 1st Cavalry Division landed at Lingayen Gulf and assembled at Guimba under General MacArthur's personal order to race 100 miles to Manila.",
+        "source": "Smith (CMH, 1963)",
+        "place": "Lingayen Gulf — White Beach, Luzon",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1945-02-01",
+        "lng": 120.9667,
+        "lat": 15.4833,
+        "note": "Brigadier General William Chase's motorised 'flying column' (8th Cavalry & 44th Tank Battalion) jumped off at midnight, bypassing Japanese pockets with Marine SBD Dauntless air cover.",
+        "source": "Smith (CMH, 1963)",
+        "place": "Guimba – Cabanatuan Highway, Central Luzon",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1945-02-03",
+        "lng": 120.9894,
+        "lat": 14.6094,
+        "note": "Broke through the northern Manila suburbs and crashed through the gates of Santo Tomas University at 21:00, liberating nearly 3,800 Allied civilian internees.",
+        "source": "Smith (CMH, 1963); NARA RG 407",
+        "place": "Santo Tomas University Internment Camp, Manila",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1945-02-05",
+        "lng": 120.9942,
+        "lat": 14.5936,
+        "note": "Secured Malacañang Palace on the north bank of the Pasig River and captured Novaliches Dam intact, preserving Manila's primary water supply.",
+        "source": "Smith (CMH, 1963)",
+        "place": "Malacañang Palace & Novaliches Dam",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1945-02-12",
+        "lng": 120.9883,
+        "lat": 14.555,
+        "note": "Crossed the Pasig east of the city, seized Neilson Field, and drove west to Manila Bay, completing the encirclement of Admiral Iwabuchi's garrison.",
+        "source": "Smith (CMH, 1963)",
+        "place": "Manila Bay — Dewey Boulevard & Neilson Field",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1945-02-23",
+        "lng": 120.9925,
+        "lat": 14.5636,
+        "note": "Fought brutal room-by-room battles to clear Rizal Stadium and the reinforced concrete Agriculture Building, ending organised Japanese resistance south of Intramuros by 3 March.",
+        "source": "Smith (CMH, 1963)",
+        "place": "Rizal Memorial Stadium & Agriculture Building, Ermita",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "cdn-winnipeg-grenadiers",
+    "name": "1st Battalion, The Winnipeg Grenadiers",
+    "abbr": "WG",
+    "nation": "Canada",
+    "side": "allied",
+    "echelon": "battalion",
+    "parent": "cdn-c-force-hk",
+    "theater": "pacific",
+    "source": "Library and Archives Canada (RG 24, C Force / Winnipeg Grenadiers Reports); C. P. Stacey, Six Years of War (1955); Tony Banham (2003)",
+    "track": [
+      {
+        "date": "1941-10-27",
+        "lng": -123.1207,
+        "lat": 49.2827,
+        "note": "Embarked aboard HMT Awatea as part of Brigadier John K. Lawson's Canadian 'C Force' (1,975 all ranks) bound for Hong Kong.",
+        "source": "Stacey (1955)",
+        "place": "Vancouver, British Columbia, Canada (embarkation)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1941-11-16",
+        "lng": 114.1622,
+        "lat": 22.3307,
+        "note": "Disembarked in Kowloon; D Company was briefly sent across the harbour on 11 Dec to cover the mainland evacuation before the battalion concentrated on Hong Kong Island.",
+        "source": "Stacey (1955); Banham (2003)",
+        "place": "Sham Shui Po Barracks, Kowloon, Hong Kong",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1941-12-19",
+        "lng": 114.1922,
+        "lat": 22.2578,
+        "note": "After the Japanese night landing, A Company fought to the death at Mount Butler and Jardine's Lookout; CSM John Robert Osborn threw himself on a Japanese grenade to save his men, earning a posthumous Victoria Cross.",
+        "source": "London Gazette (2 Apr 1946); Stacey (1955)",
+        "place": "Wong Nei Chong Gap & Mount Butler, Hong Kong Island",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1941-12-21",
+        "lng": 114.1731,
+        "lat": 22.2636,
+        "note": "Held the central ridge overlooking Victoria City against relentless 38th Division artillery and infantry assaults.",
+        "source": "Banham (2003)",
+        "place": "Mount Cameron & Wan Chai Gap, Hong Kong Island",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1941-12-23",
+        "lng": 114.1667,
+        "lat": 22.2564,
+        "note": "Reduced to fewer than 200 effectives, repelled repeated attacks overlooking Aberdeen before being forced back towards Wan Chai Gap.",
+        "source": "Stacey (1955)",
+        "place": "Mount Bennet & Bennet's Hill",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1941-12-25",
+        "lng": 114.1694,
+        "lat": 22.2683,
+        "note": "Laid down arms following Governor Sir Mark Young's Christmas Day surrender; survivors endured 44 months of brutal captivity in Hong Kong and Japan.",
+        "source": "Stacey (1955); LAC RG 24",
+        "place": "Wan Chai Gap / Victoria, Hong Kong (capitulation)",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "nl-knil-java-defence",
+    "name": "Royal Netherlands East Indies Army (KNIL — Java Defence)",
+    "abbr": "KNIL Java",
+    "nation": "Netherlands",
+    "side": "allied",
+    "echelon": "corps",
+    "parent": "Parent formation not stated in the sourced pack",
+    "theater": "pacific",
+    "source": "Netherlands Institute of Military History (NIMH — KNIL Java Operations, 1942); Tom Womack, The Allied Defense of the Malay Barrier (2015); S. Woodburn Kirby (1957)",
+    "track": [
+      {
+        "date": "1942-01-11",
+        "lng": 117.6333,
+        "lat": 3.3,
+        "note": "KNIL garrisons demolished oilfields and fought delaying actions against Japanese Sakaguchi Detachment landings on Borneo.",
+        "source": "Womack (2015)",
+        "place": "Tarakan & Balikpapan, Dutch Borneo",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-02-14",
+        "lng": 104.7754,
+        "lat": -2.9761,
+        "note": "KNIL garrison and British AA troops counterattacked Japanese 1st Raiding Group paratroops at Pangkalan Benteng airfield and Plaju refinery before evacuating to Java.",
+        "source": "Kirby (1957); Womack (2015)",
+        "place": "Palembang, South Sumatra",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-03-01",
+        "lng": 106,
+        "lat": -5.93,
+        "note": "Lieutenant-General Hein ter Poorten committed 1st KNIL Division and Mobile Unit against Japanese 16th Army's overnight landings across northern Java.",
+        "source": "NIMH; Womack (2015)",
+        "place": "Bantam Bay (Merak) & Eretan Wetan, West Java",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-03-02",
+        "lng": 107.66,
+        "lat": -6.54,
+        "note": "KNIL armoured cars and infantry launched a determined counterattack to retake Kalijati airfield from Colonel Shōji's detachment, inflicting sharp losses before Japanese air strikes halted the drive.",
+        "source": "Womack (2015)",
+        "place": "Subang & Kalijati Airfield, West Java",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-03-05",
+        "lng": 107.64,
+        "lat": -6.73,
+        "note": "Declared Batavia an open city and fell back to the mountain redoubt at Ciater Pass guarding Bandung, where Japanese infantry breached the pass on 7 March.",
+        "source": "Kirby (1957); Womack (2015)",
+        "place": "Batavia & Ciater Pass (Tangkuban Perahu), West Java",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-03-09",
+        "lng": 107.6191,
+        "lat": -6.9175,
+        "note": "With Bandung encircled and under threat of aerial bombardment, Governor-General Tjarda van Starkenborgh Stachouwer and Lt-Gen ter Poorten capitulated at Kalijati.",
+        "source": "NIMH; Kirby (1957)",
+        "place": "Kalijati / Bandung, Java (capitulation)",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "us-37th-inf-div",
+    "name": "37th Infantry Division 'Buckeye' (US Army)",
+    "abbr": "37th ID",
+    "nation": "United States",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "us-xiv-corps-bougainville",
+    "theater": "pacific",
+    "source": "NARA RG 407 (37th Infantry Division Operations Reports, Nov 1943–Dec 1944); John Miller Jr., Cartwheel: The Reduction of Rabaul (1959)",
+    "track": [
+      {
+        "date": "1943-08-05",
+        "lng": 157.2667,
+        "lat": -8.3278,
+        "note": "Major General Robert S. Beightler's Ohio National Guard division captured Munda Airfield alongside 43rd Infantry Division before staging on Guadalcanal.",
+        "source": "Miller (1959)",
+        "place": "Munda Point, New Georgia, Solomon Islands",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1943-11-08",
+        "lng": 155.0419,
+        "lat": -6.245,
+        "note": "Landed to expand the 3rd Marine Division's beachhead, assuming responsibility for the western half of the Torokina perimeter.",
+        "source": "NARA RG 407; Miller (1959)",
+        "place": "Cape Torokina, Empress Augusta Bay, Bougainville",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1943-12-15",
+        "lng": 155.08,
+        "lat": -6.21,
+        "note": "Completed interlocking jungle pillboxes, barbed wire, and pre-registered artillery fire zones around the new Piva bomber strips.",
+        "source": "Miller (1959)",
+        "place": "Laruma River & Torokina Airfield perimeter, Bougainville",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-03-08",
+        "lng": 155.115,
+        "lat": -6.185,
+        "note": "Absorbed the main shock of Japanese 17th Army's all-out counteroffensive; 145th Infantry Regiment retook Hill 700 in close hand-to-hand combat by 12 March.",
+        "source": "NARA RG 407; Miller (1959)",
+        "place": "Hill 700 & Cannon Hill, Bougainville",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-03-23",
+        "lng": 155.06,
+        "lat": -6.19,
+        "note": "Shattered the final Japanese 6th Division banzai assaults using concentrated 155mm artillery, flame-throwers, and M4 Sherman tanks, killing over 5,000 Japanese troops across the March battle.",
+        "source": "Miller (1959)",
+        "place": "East-West Trail / 129th Infantry sector, Bougainville",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-12-12",
+        "lng": 155.0419,
+        "lat": -6.245,
+        "note": "Relieved by Australian II Corps and embarked for the January 1945 invasion of Luzon and the liberation of Manila.",
+        "source": "NARA RG 407; Robert Ross Smith (1963)",
+        "place": "Bougainville embarkation for Lingayen Gulf (Luzon)",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "us-24th-inf-div",
+    "name": "24th Infantry Division 'Victory' (US Army)",
+    "abbr": "24th ID",
+    "nation": "United States",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "us-x-corps-leyte",
+    "theater": "pacific",
+    "source": "NARA RG 407 (24th Infantry Division Leyte Operations Report, Oct–Dec 1944); M. Hamlin Cannon, Leyte: The Return to the Philippines (1954)",
+    "track": [
+      {
+        "date": "1944-10-13",
+        "lng": 140.7181,
+        "lat": -2.5337,
+        "note": "Major General Frederick A. Irving's 24th Infantry Division embarked with X Corps convoy bound for the liberation of the Philippines.",
+        "source": "Cannon (1954)",
+        "place": "Hollandia (Humboldt Bay), Dutch New Guinea",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-10-20",
+        "lng": 125.0083,
+        "lat": 11.1583,
+        "note": "Assaulted Red Beach on A-Day under heavy mortar and machine-gun fire from Hill 522, securing the beachhead where General Douglas MacArthur waded ashore.",
+        "source": "NARA RG 407; Cannon (1954)",
+        "place": "Red Beach, Palo, Leyte, Philippines",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-10-25",
+        "lng": 124.7833,
+        "lat": 11.1833,
+        "note": "Drove rapidly inland through monsoon mud across Leyte Valley, overwhelming Japanese 16th Division blocking positions at Pawing and Jaro.",
+        "source": "Cannon (1954)",
+        "place": "Pastrana & Jaro, Leyte Valley",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-11-02",
+        "lng": 124.6881,
+        "lat": 11.3008,
+        "note": "Entered Carigara alongside 1st Cavalry Division, completing the capture of Leyte Valley before pivoting south into the rugged Ormoc Corridor.",
+        "source": "Cannon (1954)",
+        "place": "Carigara, Northern Leyte",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-11-05",
+        "lng": 124.635,
+        "lat": 11.245,
+        "note": "21st Infantry Regiment collided with the newly landed veteran Japanese 1st Infantry Division in monsoon rains and typhoon winds, fighting an agonising 10-day ridge-by-ridge battle.",
+        "source": "NARA RG 407; Cannon (1954)",
+        "place": "Breakneck Ridge (Highway 2 north of Limon), Leyte",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-11-15",
+        "lng": 124.6233,
+        "lat": 11.2133,
+        "note": "34th Infantry Regiment's 1st Battalion executed a bold flanking climb onto Kilay Ridge behind Japanese lines, breaking the deadlock on Breakneck Ridge before 32nd Infantry Division relieved the exhausted division.",
+        "source": "Cannon (1954); NARA RG 407",
+        "place": "Kilay Ridge & Limon, Ormoc Corridor",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "su-1st-army-group-khalkhin-gol",
+    "name": "Soviet 1st Army Group (Khalkhin Gol)",
+    "abbr": "1st Army Group",
+    "nation": "Soviet Union",
+    "side": "soviet",
+    "echelon": "army-group",
+    "parent": "Parent formation not stated in the sourced pack",
+    "theater": "pacific",
+    "source": "Alvin D. Coox, Nomonhan: Japan Against Russia, 1939 (1985); Stuart D. Goldman, Nomonhan, 1939 (2012)",
+    "track": [
+      {
+        "date": "1939-09-16",
+        "lng": 118.72,
+        "lat": 47.73,
+        "note": "Ceasefire took effect following the Molotov–Tōgō agreement in Moscow, securing the Mongolian border and launching Zhukov's rise to Chief of the General Staff.",
+        "source": "Goldman (2012)",
+        "place": "Khalkhin Gol Ceasefire Line, Mongolia",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "us-1st-marine-defense-bn",
+    "name": "US 1st Marine Defense Battalion Detachment (Wake Island)",
+    "abbr": "1st Mar Def Bn (Wake)",
+    "nation": "United States",
+    "side": "allied",
+    "echelon": "battalion",
+    "parent": "us-wake-garrison",
+    "theater": "pacific",
+    "source": "Robert D. Heinl Jr., The Defense of Wake, USMC Historical Monograph (1947); Gregory J. W. Urwin, Facing Fearful Odds (1997)",
+    "track": [
+      {
+        "date": "1941-10-15",
+        "lng": 166.647,
+        "lat": 19.2796,
+        "note": "Major James P. S. Devereux assumed command of the Wake detachment, emplacing six 5-inch coastal guns and twelve 3-inch anti-aircraft guns.",
+        "source": "Heinl, USMC (1947)",
+        "place": "Wake Atoll (Peacock Point & Wilkes Islet), Central Pacific",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1941-12-08",
+        "lng": 166.6361,
+        "lat": 19.2822,
+        "note": "Struck by 36 Japanese G3M 'Nell' bombers from Kwajalein hours after Pearl Harbor; seven of VMF-211's twelve Wildcats were destroyed on the ground.",
+        "source": "Heinl, USMC (1947)",
+        "place": "Wake Airfield & Camp 1, Wake Island",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1941-12-11",
+        "lng": 166.6525,
+        "lat": 19.2711,
+        "note": "Held fire until Rear-Admiral Kajioka's invasion fleet closed to 4,500 yards, sinking destroyer Hayate and driving off the cruisers while VMF-211 sank Kisaragi.",
+        "source": "Heinl, USMC (1947); Morison (1948)",
+        "place": "Peacock Point & Kuku Point Batteries, Wake Atoll",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1941-12-21",
+        "lng": 166.615,
+        "lat": 19.313,
+        "note": "Endured heavy dive-bombing from Japanese fleet carriers Sōryū and Hiryū, leaving only two flyable Wildcats by the following evening.",
+        "source": "Urwin (1997)",
+        "place": "Peale Islet & Wake Lagoon, Wake Atoll",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1941-12-23",
+        "lng": 166.628,
+        "lat": 19.288,
+        "note": "Fought fierce pre-dawn close-quarters battles after Japanese patrol boats beached SNLF troops; Marines cleared Wilkes Islet before Commander Cunningham ordered surrender at 07:30.",
+        "source": "Heinl, USMC (1947); Urwin (1997)",
+        "place": "Wilkes Islet & Southern Beaches, Wake Island",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1942-01-12",
+        "lng": 166.647,
+        "lat": 19.2796,
+        "note": "Surviving Marines and sailors were embarked aboard the Japanese transport Nitta Maru for captivity in China and Japan.",
+        "source": "Urwin (1997)",
+        "place": "Wake Lagoon Embarkation (en route to Woosung POW Camp, Shanghai)",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "us-7th-inf-div-pacific",
+    "name": "US 7th Infantry Division ('Hourglass Division')",
+    "abbr": "7th Inf Div",
+    "nation": "United States",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "us-norpac-force",
+    "theater": "pacific",
+    "source": "Stetson Conn et al., Guarding the United States and Its Outposts (1964); Philip A. Crowl & Edmund G. Love, Seizure of the Gilberts and Marshalls (1955)",
+    "track": [
+      {
+        "date": "1943-05-11",
+        "lng": 173.1833,
+        "lat": 52.8833,
+        "note": "Conducted amphibious landings in dense Aleutian fog to retake Attu Island from Colonel Yasuyo Yamasaki's Japanese garrison.",
+        "source": "Conn et al., US Army CMH (1964)",
+        "place": "Holtz Bay & Massacre Bay, Attu Island, Alaska",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1943-05-29",
+        "lng": 173.2417,
+        "lat": 52.9275,
+        "note": "Repelled Yamasaki's final night-time banzai charge in brutal hand-to-hand fighting, securing Attu after nineteen days in sub-Arctic tundra.",
+        "source": "Conn et al. (1964)",
+        "place": "Engineer Hill & Chichagof Harbor, Attu Island, Alaska",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1943-09-15",
+        "lng": -158.0631,
+        "lat": 21.4958,
+        "note": "Redeployed from Alaska to Hawaii to retrain under Major-General Charles H. Corlett for Central Pacific coral-atoll amphibious warfare.",
+        "source": "Crowl & Love, US Army CMH (1955)",
+        "place": "Schofield Barracks, Oahu, Hawaii",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-01-31",
+        "lng": 167.685,
+        "lat": 8.758,
+        "note": "Seized adjacent islets on D-Day and emplaced five battalions of 105 mm and 155 mm howitzers to pound Kwajalein Island overnight.",
+        "source": "Crowl & Love (1955)",
+        "place": "Carlson (Enubuj) & Carlos Islets, Kwajalein Atoll",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-02-01",
+        "lng": 167.731,
+        "lat": 8.7167,
+        "note": "184th and 32nd Infantry Regiments landed behind massive naval gunfire and artillery barrages, driving methodically down the island with tank-infantry teams.",
+        "source": "Crowl & Love (1955)",
+        "place": "Red Beaches 1 & 2, Kwajalein Island, Marshall Islands",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-02-04",
+        "lng": 167.7381,
+        "lat": 8.7794,
+        "note": "Declared Kwajalein and neighbouring Ebeye secured at a cost of 177 killed while destroying a 5,000-man Japanese garrison.",
+        "source": "Crowl & Love (1955)",
+        "place": "Kwajalein & Ebeye Islands, Marshall Islands",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "ijn-op81-convoy",
+    "name": "IJN Operation 81 Convoy (Rabaul to Lae)",
+    "abbr": "Op 81 Convoy",
+    "nation": "Japan",
+    "side": "japanese",
+    "echelon": "brigade",
+    "parent": "Parent formation not stated in the sourced pack",
+    "theater": "pacific",
+    "source": "George Odgers, Air War Against Japan 1943–1945 (Australia in the War of 1939–1945, 1957); Lex McAulay, Battle of the Bismarck Sea (1991); Wesley F. Craven & James L. Cate, The Army Air Forces in WWII, Vol. IV (1950)",
+    "track": [
+      {
+        "date": "1943-02-28",
+        "lng": 152.1681,
+        "lat": -4.1963,
+        "note": "Eight destroyers and eight transports carrying about 6,900 troops, including the main body of IJA 51st Division, sailed from Rabaul for Lae under Rear-Admiral Masatomi Kimura, taking a route along the north coast of New Britain.",
+        "source": "George Odgers, Air War Against Japan 1943–1945 (Australia in the War of 1939–1945, 1957); Lex McAulay, Battle of the Bismarck Sea (1991)",
+        "place": "Simpson Harbour, Rabaul, New Britain",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1943-03-01",
+        "lng": 150.5,
+        "lat": -3.6,
+        "note": "Screened by tropical storms, the convoy was sighted at about 15:00 by a patrolling B-24 Liberator; eight B-17s sent to attack failed to find it.",
+        "source": "George Odgers, Air War Against Japan 1943–1945 (Australia in the War of 1939–1945, 1957) (position approximate: convoy route)",
+        "place": "Bismarck Sea, north of New Britain",
+        "confidence": "medium",
+        "theater": "pacific"
+      },
+      {
+        "date": "1943-03-02",
+        "lng": 148.9,
+        "lat": -4.6,
+        "note": "B-17s attacked from about 5,000 ft; the transport Kyokusei Maru was sunk and Teiyo Maru and Nojima Maru were damaged, and destroyers Yukikaze and Asagumo carried survivors on to Lae.",
+        "source": "George Odgers, Air War Against Japan 1943–1945 (Australia in the War of 1939–1945, 1957); Lex McAulay, Battle of the Bismarck Sea (1991) (position approximate: convoy route)",
+        "place": "Bismarck Sea, north-west of New Britain",
+        "confidence": "medium",
+        "theater": "pacific"
+      },
+      {
+        "date": "1943-03-03",
+        "lng": 148.5,
+        "lat": -7.2,
+        "note": "After rounding the Huon Peninsula the convoy was struck by coordinated attacks: RAAF Beaufighters of No. 30 Squadron strafed at mast height, followed by skip-bombing B-25s. All remaining transports and the destroyers Shirayuki, Tokitsukaze and Arashio were sunk or sinking.",
+        "source": "George Odgers, Air War Against Japan 1943–1945 (Australia in the War of 1939–1945, 1957); Lex McAulay, Battle of the Bismarck Sea (1991) (position approximate)",
+        "place": "Bismarck Sea, about 100 km south-east of Finschhafen",
+        "confidence": "medium",
+        "theater": "pacific"
+      },
+      {
+        "date": "1943-03-04",
+        "lng": 147.3,
+        "lat": -6.9,
+        "note": "Allied PT boats and aircraft attacked lifeboats and rafts; the four surviving destroyers had rescued what survivors they could and retired to Rabaul. Only about 1,200 of the 6,900 troops reached Lae.",
+        "source": "George Odgers, Air War Against Japan 1943–1945 (Australia in the War of 1939–1945, 1957); Lex McAulay, Battle of the Bismarck Sea (1991) (position approximate)",
+        "place": "Huon Gulf & Bismarck Sea, off Lae, New Guinea",
+        "confidence": "medium",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "us-4th-marine-div",
+    "name": "US 4th Marine Division ('Fighting Fourth')",
+    "abbr": "4th Mar Div",
+    "nation": "United States",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "us-v-amphib-corps-tinian",
+    "theater": "pacific",
+    "source": "Robert D. Heinl & John A. Crown, The Marshalls (1954); Carl W. Hoffman, The Seizure of Tinian, USMC (1951)",
+    "track": [
+      {
+        "date": "1944-01-13",
+        "lng": -117.1611,
+        "lat": 32.7157,
+        "note": "Sailed directly into combat from Camp Pendleton—the first US division to go straight from the continental United States into an amphibious assault.",
+        "source": "Heinl & Crown, USMC (1954)",
+        "place": "San Diego, California, United States",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-02-01",
+        "lng": 167.4708,
+        "lat": 9.3967,
+        "note": "23rd and 24th Marines assaulted Roi and Namur Islands under Major-General Harry Schmidt, securing both islands in 26 hours of intense bunker clearing.",
+        "source": "Heinl & Crown, USMC (1954)",
+        "place": "Roi-Namur, Northern Kwajalein Atoll, Marshall Islands",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-06-15",
+        "lng": 145.702,
+        "lat": 15.145,
+        "note": "Landed on the southern beaches of Saipan under Major-General Clifton Cates, capturing Aslito Airfield and fighting to Marpi Point by 9 July.",
+        "source": "Crowl, US Army CMH (1960)",
+        "place": "Blue & Yellow Beaches, Saipan, Mariana Islands",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-07-24",
+        "lng": 145.6122,
+        "lat": 15.0764,
+        "note": "Executed a surprise amphibious landing across two tiny northern coves just 60 and 160 yards wide, catching Colonel Ogata's defenders off balance.",
+        "source": "Hoffman, USMC (1951)",
+        "place": "White Beaches 1 & 2, Northern Tinian, Mariana Islands",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-07-25",
+        "lng": 145.6394,
+        "lat": 15.0742,
+        "note": "Shattered a fierce pre-dawn Japanese counterattack (killing ~1,240 attackers) and swept across Ushi Point Airfield.",
+        "source": "Hoffman, USMC (1951)",
+        "place": "Ushi Point Airfield, Tinian, Mariana Islands",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1944-08-01",
+        "lng": 145.635,
+        "lat": 14.938,
+        "note": "Completed the conquest of Tinian alongside 2nd Marine Division in nine days, clearing the site for the B-29 North Field airbases.",
+        "source": "Hoffman, USMC (1951)",
+        "place": "Southern Plateau & Lalo Point, Tinian, Mariana Islands",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  }
+]

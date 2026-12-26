@@ -331,9 +331,9 @@ export const CONTROL_OUTLINE_COLOR_EXPR = [
   CONTROL_OUTLINE_COLOR.axis,
 ] as const;
 
-export const FRONT_WIDTH_CASING = ["interpolate", ["linear"], ["zoom"], 4, 7, 9, 14] as const;
-export const FRONT_WIDTH_FILL = ["interpolate", ["linear"], ["zoom"], 4, 4, 9, 9] as const;
-export const FRONT_WIDTH_GLOW = ["interpolate", ["linear"], ["zoom"], 4, 10, 9, 15] as const;
+export const FRONT_WIDTH_CASING = ["interpolate", ["linear"], ["zoom"], 4, 2.4, 9, 3.4] as const;
+export const FRONT_WIDTH_FILL = ["interpolate", ["linear"], ["zoom"], 4, 1.5, 9, 2.2] as const;
+export const FRONT_WIDTH_GLOW = ["interpolate", ["linear"], ["zoom"], 4, 3.2, 9, 4.6] as const;
 
 export const FRONT_COLOR_EXPR = [
   "match",

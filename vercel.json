@@ -1,5 +1,18 @@
 {
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }]
+    },
+    {
+      "source": "/robots.txt",
+      "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }]
+    }
+  ],
   "rewrites": [
-    { "source": "/((?!assets/|data/|cesium/|favicon.svg).*)", "destination": "/index.html" }
+    { "source": "/embed", "destination": "/index.html" },
+    { "source": "/embed/", "destination": "/index.html" },
+    { "source": "/snippet", "destination": "/index.html" },
+    { "source": "/snippet/", "destination": "/index.html" }
   ]
 }

@@ -4,15 +4,14 @@ import { MapPanel } from "./components/MapPanel.tsx";
 import { SearchPanel } from "./components/SearchPanel.tsx";
 import { Timeline } from "./components/Timeline.tsx";
 import { CAMPAIGNS } from "./data/campaigns.ts";
-import { CAMPAIGN_PRESETS } from "./data/presets.ts";
 import { hubIdForMap, isFeaturedUnit, mapIdForHub } from "./data/catalog.ts";
-import { PLACEHOLDER_SOURCE } from "./data/sample.ts";
 import { theaterById, theaterCameraZoom } from "./data/theaters.ts";
 import { SAMPLE_END, SAMPLE_START, WAR_DAYS, dateFromIndex, dayIndex, formatDisplay } from "./lib/dates.ts";
 import { lastReportedHolds, placeUnit, type Placement } from "./lib/position.ts";
 import { occupationById, occupationWatch, paintOccupation } from "./lib/occupation.ts";
 import { paintFront, postUnitsOnFronts } from "./lib/contact.ts";
 import {
+  battlesForDate,
   battlesForTheater,
   filterUnits,
   frontForDate,
@@ -117,13 +116,13 @@ export default function App({ embed = false }: { embed?: boolean }) {
   const battleAllowKey = Array.isArray(embedOptions.battles) ? embedOptions.battles.join(",") : "";
   const { state, data } = situation;
   const wide = useWide();
-  const [leftOpen, setLeftOpen] = useState(true);
+  const [leftOpen, setLeftOpen] = useState(false);
   const [rightOpen, setRightOpen] = useState(() => Boolean(readUrl(window.location.search).unitId) && !hideChrome);
   const [mapOpen, setMapOpen] = useState(false);
   const [fullMap, setFullMap] = useState(false);
-  const [showCampaigns, setShowCampaigns] = useState(true);
-  const [showPresets, setShowPresets] = useState(true);
-  const [showTicks, setShowTicks] = useState(true);
+  const [showCampaigns, setShowCampaigns] = useState(false);
+  const [showPresets, setShowPresets] = useState(false);
+  const [showTicks, setShowTicks] = useState(false);
   const fullMapRef = useRef(false);
   const mapOpenRef = useRef(false);
   const hideChromeRef = useRef(hideChrome);
@@ -170,6 +169,14 @@ export default function App({ embed = false }: { embed?: boolean }) {
     const allow = new Set(battleAllowKey.split(","));
     return rows.filter((battle) => allow.has(battle.id));
   }, [data.battles, state.theater, battleAllowKey]);
+  const mapBattles = useMemo(
+    () => battlesForDate(theaterBattles, state.theater, state.date, state.battleId),
+    [theaterBattles, state.theater, state.date, state.battleId],
+  );
+  const compareBattles = useMemo(
+    () => (state.compareDate ? battlesForDate(theaterBattles, state.theater, state.compareDate, state.battleId) : mapBattles),
+    [theaterBattles, state.theater, state.compareDate, state.battleId, mapBattles],
+  );
   const theaterLabels = useMemo(() => labelsForTheater(data.labels, state.theater), [data.labels, state.theater]);
   const order = useMemo(() => {
     const allied: typeof data.units = [];
@@ -183,8 +190,6 @@ export default function App({ embed = false }: { embed?: boolean }) {
     }
     return { allied, german };
   }, [data.units, state.date, state.theater]);
-  const datePreset = CAMPAIGN_PRESETS.find((item) => state.theater === "normandy" && item.date === state.date && !item.battleId);
-  const campaign = CAMPAIGNS.find((item) => item.id === state.campaignId) ?? null;
   const comingSoon = data.status !== "loading" && data.modules[state.theater].empty;
   const leftVisible = !fullMap && leftOpen;
   const rightVisible = !hideChrome && !fullMap && rightOpen;
@@ -580,7 +585,7 @@ export default function App({ embed = false }: { embed?: boolean }) {
             status: item.placement.status,
             selected: item.selected,
           }))}
-          battles={theaterBattles}
+          battles={mapBattles}
           labels={theaterLabels}
           selectedBattleId={state.battleId}
           showUnits={state.layers.units}
@@ -659,7 +664,7 @@ export default function App({ embed = false }: { embed?: boolean }) {
                 status: item.placement.status,
                 selected: item.selected,
               }))}
-              battles={theaterBattles}
+              battles={compareBattles}
               labels={theaterLabels}
               selectedBattleId={state.battleId}
               showUnits={state.layers.units}
@@ -726,7 +731,7 @@ export default function App({ embed = false }: { embed?: boolean }) {
                   status: item.placement.status,
                   selected: item.selected,
                 }))}
-                battles={theaterBattles}
+                battles={mapBattles}
                 labels={theaterLabels}
                 selectedBattleId={state.battleId}
                 showUnits={state.layers.units}
@@ -801,7 +806,7 @@ export default function App({ embed = false }: { embed?: boolean }) {
         ) : null}
         {fullMap || hideChrome ? null : (
         <div className="map-caption">
-          <p>{state.layers.fronts ? frontMessage : "Positions are approximate and sourced."}</p>
+          <p>{state.layers.fronts ? frontMessage : "Sourced positions."}</p>
           {approximateControl ? <p>Approximate control.</p> : null}
           {offFront ? <p>Not yet on the Normandy front.</p> : null}
           {selectedUnit && selectedPost && !selectedPost.onFront && !offFront ? (
@@ -810,13 +815,9 @@ export default function App({ embed = false }: { embed?: boolean }) {
           {opponentUnit ? <p>In contact with {opponentUnit.name}.</p> : null}
           {state.unitId && hubRef && !selectedUnit ? (
             <p>
-              {hubRef.name} is referenced from WW2Hub. No sourced pin on this date. Occupation shows who held the country.
-              Battle dates in the inspector jump the war.
+              {hubRef.name} is referenced from WW2Hub. No sourced pin on this date.
             </p>
           ) : null}
-          {datePreset ? <p>{datePreset.note}</p> : null}
-          {campaign ? <p>{campaign.note}</p> : null}
-          <p>Source: {selectedUnit?.source ?? front?.source ?? PLACEHOLDER_SOURCE}</p>
         </div>
         )}
         {data.status !== "ready" ? (

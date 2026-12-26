@@ -1,1 +1,1430 @@
-[]
+[
+  {
+    "id": "in-17th-div",
+    "name": "17th Indian Infantry Division",
+    "abbr": "17 IND",
+    "nation": "India",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "IV Corps / Fourteenth Army",
+    "theater": "burma",
+    "source": "S. W. Kirby, The War Against Japan, Vols II–IV (HMSO); Giffard's Despatch, London Gazette Suppl. 39187 (30 Mar 1951); TNA WO 172/4299.",
+    "track": [
+      {
+        "date": "1942-01-22",
+        "lng": 98.24,
+        "lat": 16.5556,
+        "note": "16th Indian Brigade of 17th Division engaged the Japanese 55th Division's advance over the Kawkareik Pass into Tenasserim before withdrawing towards Moulmein.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. II (HMSO, 1958), ch. II.",
+        "place": "Kawkareik",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-01-30",
+        "lng": 97.6283,
+        "lat": 16.4905,
+        "note": "2nd Burma Brigade defended Moulmein against Japanese 55th Division assaults before evacuating across the Salween estuary to Martaban on 31 January.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. II (HMSO, 1958), ch. II.",
+        "place": "Moulmein",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-02-15",
+        "lng": 97.2333,
+        "lat": 17.2167,
+        "note": "17th Division, reinforced by 48th Indian Brigade, fought a four-day delaying action along the Bilin River against Japanese 33rd and 55th Divisions.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. II (HMSO, 1958), ch. III.",
+        "place": "Bilin River",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-02-23",
+        "lng": 96.8819,
+        "lat": 17.4439,
+        "note": "At 05:30 Maj-Gen J. G. Smyth VC ordered the Sittang railway bridge demolished to prevent Japanese capture, stranding two-thirds of the division on the east bank.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. II (HMSO, 1958), ch. IV.",
+        "place": "Sittang Bridge",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-03-06",
+        "lng": 96.4814,
+        "lat": 17.3352,
+        "note": "Reorganised under Maj-Gen D. T. Cowan, 17th Division fought around Pegu and broke through the Taukkyan roadblock on 7 March during the evacuation of Rangoon.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. II (HMSO, 1958), ch. V.",
+        "place": "Pegu",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-03-30",
+        "lng": 95.2167,
+        "lat": 18.7,
+        "note": "48th Indian Brigade and 7th Armoured Brigade fought a sharp breakout action at Shwedaung south of Prome against Japanese 33rd Division.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. II (HMSO, 1958), ch. VIII.",
+        "place": "Shwedaung",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-05-10",
+        "lng": 94.3,
+        "lat": 23.1967,
+        "note": "Division fought off a Japanese encircling thrust at Shwegyin basin and crossed the Chindwin at Kalewa during the final retreat into Assam.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. II (HMSO, 1958), ch. XIII; W. Slim, Defeat into Victory (1956).",
+        "place": "Shwegyin & Kalewa",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-03-08",
+        "lng": 93.655,
+        "lat": 23.3742,
+        "note": "As 17th Indian Light Division (48th and 63rd Brigades), held the Tiddim area in the Chin Hills when Japanese 33rd Division launched Operation U-Go.",
+        "source": "Giffard's Despatch, London Gazette Suppl. 39187 (30 Mar 1951), p. 1719; TNA WO 172/4299.",
+        "place": "Tiddim",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-03-14",
+        "lng": 93.75,
+        "lat": 23.62,
+        "note": "Began fighting withdrawal up the Tiddim Road, clearing Japanese roadblocks at Tongzang and Milestone 109 with assistance from 23rd Indian Division.",
+        "source": "Giffard's Despatch, London Gazette Suppl. 39187 (30 Mar 1951); Kirby, Vol. III (1961), ch. XII.",
+        "place": "Milestone 109 (Tiddim Road)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-04-04",
+        "lng": 93.9384,
+        "lat": 24.8074,
+        "note": "Completed its 160-mile fighting withdrawal into the Imphal plain, bringing out most of its transport, artillery, and wounded.",
+        "source": "Giffard's Despatch, London Gazette Suppl. 39187 (30 Mar 1951); Kirby, Vol. III (1961), ch. XIV.",
+        "place": "Imphal",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-05-18",
+        "lng": 93.7769,
+        "lat": 24.6281,
+        "note": "Held the Bishenpur sector south-west of Imphal against fierce assaults by Japanese 33rd Division while 48th Brigade cut the Tiddim Road behind them.",
+        "source": "Giffard's Despatch, London Gazette Suppl. 39187 (30 Mar 1951); Kirby, Vol. III (1961), ch. XIX.",
+        "place": "Bishenpur",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-06-06",
+        "lng": 93.7636,
+        "lat": 24.5736,
+        "note": "Intense close-quarters fighting at Ningthoukhong and Bishenpur (6–26 June), where four Victoria Crosses were won (Turner, Ganju Lama, Netrabahadur Thapa, Agansing Rai).",
+        "source": "London Gazette Suppl. 36658, 36690, 36730, 36741 (1944); Kirby, Vol. III (1961), ch. XX.",
+        "place": "Ningthoukhong",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-02-17",
+        "lng": 94.9061,
+        "lat": 21.1981,
+        "note": "Reorganised as a motorised/air-portable division, crossed the Irrawaddy via 7th Indian Division's Nyaungu bridgehead with 255th Indian Tank Brigade to strike at Meiktila.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. IV (HMSO, 1965), ch. XVII; Slim, Defeat into Victory.",
+        "place": "Nyaungu (Irrawaddy)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-02-21",
+        "lng": 95.3667,
+        "lat": 21.2833,
+        "note": "Broke out eastwards across Burma's dry belt at high speed, sweeping past scattered Japanese outposts towards Taungtha.",
+        "source": "TNA WO 172/6983 (17th Ind Div War Diary, 21 Feb 1945); Kirby Vol. IV (1965)",
+        "place": "Oyin – Taungtha Approach",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-02-24",
+        "lng": 95.4469,
+        "lat": 21.2786,
+        "note": "48th Indian Brigade stormed Taungtha, severing the main Japanese Myingyan–Meiktila road and railway.",
+        "source": "TNA WO 172/6983 (17th Ind Div War Diary, 24 Feb 1945); Kirby Vol. IV (1965)",
+        "place": "Taungtha, Central Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-02-26",
+        "lng": 95.635,
+        "lat": 21.088,
+        "note": "Captured Thabutkon airstrip 15 miles north-west of Meiktila; RAF/USAAF Dakotas immediately flew in 99th Indian Brigade as the division prepared its all-round assault.",
+        "source": "TNA WO 172/6983 (17th Ind Div War Diary, 26 Feb 1945); Kirby Vol. IV (1965)",
+        "place": "Thabutkon Airfield (Near Mahlaing)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-02-28",
+        "lng": 95.8585,
+        "lat": 20.8778,
+        "note": "Launched concentric armoured and infantry attacks on Meiktila from north, west and east, cutting off Burma Area Army's chief supply and airfield complex.",
+        "source": "TNA WO 172/6983 (17th Ind Div War Diary, 28 Feb 1945); Kirby Vol. IV (1965)",
+        "place": "Meiktila (Assault Begins)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-03-03",
+        "lng": 95.8586,
+        "lat": 20.8778,
+        "note": "Seized the vital Japanese road-rail and airfield hub of Meiktila after four days of street fighting, then held it against sustained Japanese counter-attacks throughout March.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. IV (HMSO, 1965), ch. XVIII–XX.",
+        "place": "Meiktila",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-03-28",
+        "lng": 95.8585,
+        "lat": 20.8778,
+        "note": "After three weeks of bitter Japanese 18th and 49th Division counter-attacks around Meiktila airfield, 17th Division and 255th Tank Brigade broke the Japanese 33rd Army's offensive and reopened the road to Mandalay.",
+        "source": "TNA WO 172/6983 (17th Ind Div War Diary, 28 Mar 1945); Kirby Vol. IV (1965)",
+        "place": "Meiktila Perimeter (Siege Broken)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-04-10",
+        "lng": 96.0497,
+        "lat": 20.5978,
+        "note": "Smashed the Japanese 33rd Army blocking position at Pyawbwe, opening the Rangoon trunk road for IV Corps' armoured dash south.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. IV (HMSO, 1965), ch. XXII.",
+        "place": "Pyawbwe",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-04-30",
+        "lng": 96.4814,
+        "lat": 17.3352,
+        "note": "Reached Pegu after a 300-mile advance in three weeks, battling monsoon floods and Japanese rearguards just days before Operation Dracula took Rangoon.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. IV (HMSO, 1965), ch. XXIII.",
+        "place": "Pegu",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-07-20",
+        "lng": 96.76,
+        "lat": 17.92,
+        "note": "Blocked Japanese 28th Army's breakout across the Sittang River during the Battle of the Sittang Bend (July–August 1945).",
+        "source": "S. W. Kirby, The War Against Japan, Vol. V (HMSO, 1969), ch. IV.",
+        "place": "Sittang Bend",
+        "confidence": "high",
+        "theater": "burma"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "in-20th-div",
+    "name": "20th Indian Infantry Division",
+    "abbr": "20 IND",
+    "nation": "India",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "IV Corps / XXXIII Corps",
+    "theater": "burma",
+    "source": "S. W. Kirby, The War Against Japan, Vols III–V (HMSO); Giffard's Despatch, London Gazette Suppl. 39187 (30 Mar 1951); TNA WO 172/4318–4319.",
+    "track": [
+      {
+        "date": "1942-04-01",
+        "lng": 77.5946,
+        "lat": 12.9716,
+        "note": "Formed at Bangalore under Maj-Gen D. D. Gracey; subsequently rebuilt with 32nd, 80th, and 100th Indian Infantry Brigades.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. III (HMSO, 1961); TNA WO 172/4318.",
+        "place": "Bangalore",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1943-07-15",
+        "lng": 93.9384,
+        "lat": 24.8074,
+        "note": "Transferred from XV Corps in Bihar to IV Corps at Imphal, deploying forward into the Kabaw Valley towards Tamu.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. III (HMSO, 1961), ch. IV.",
+        "place": "Imphal",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-03-08",
+        "lng": 94.31,
+        "lat": 24.2167,
+        "note": "Held the Tamu road and Kabaw Valley when the Japanese U-Go offensive opened; conducted a disciplined phased withdrawal to Moreh and Shenam.",
+        "source": "Giffard's Despatch, London Gazette Suppl. 39187 (30 Mar 1951), p. 1719.",
+        "place": "Tamu (Kabaw Valley)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-03-29",
+        "lng": 94.1319,
+        "lat": 24.3853,
+        "note": "Occupied fortified positions on the Shenam Saddle astride the Palel–Tamu road, halting Yamamoto Force's armoured and infantry assaults throughout April.",
+        "source": "Giffard's Despatch, London Gazette Suppl. 39187 (30 Mar 1951); Kirby, Vol. III (1961), ch. XV.",
+        "place": "Shenam Saddle",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-05-15",
+        "lng": 94.02,
+        "lat": 24.86,
+        "note": "Relieved on the Shenam Saddle by 23rd Indian Division and moved north-east of Imphal to advance in two columns towards Ukhrul.",
+        "source": "Giffard's Despatch, London Gazette Suppl. 39187 (30 Mar 1951).",
+        "place": "Imphal (East Sector)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-07-08",
+        "lng": 94.3617,
+        "lat": 25.0968,
+        "note": "Transferred to XXXIII Corps and cleared the Japanese logistical hub at Ukhrul with 7th Indian Division, destroying remnants of Japanese 15th and 31st Divisions.",
+        "source": "Giffard's Despatch, London Gazette Suppl. 39195 (6 Apr 1951); Kirby, Vol. III (1961), ch. XXI.",
+        "place": "Ukhrul",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-12-04",
+        "lng": 94.3,
+        "lat": 23.1967,
+        "note": "Crossed the Chindwin at Kalewa and drove south down the east bank to clear Japanese rearguards from Budalin and Monywa.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. IV (HMSO, 1965), ch. XI.",
+        "place": "Kalewa (Chindwin)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-01-22",
+        "lng": 95.1358,
+        "lat": 22.1086,
+        "note": "Captured Monywa on the lower Chindwin after hard fighting, securing XXXIII Corps' southern flank before the Irrawaddy crossing.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. IV (HMSO, 1965), ch. XV.",
+        "place": "Monywa",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-02-12",
+        "lng": 95.5819,
+        "lat": 21.9333,
+        "note": "100th Brigade forced a night crossing of the Irrawaddy west of Myinmu on 12/13 February and held the bridgehead against a week of fierce Japanese counter-attacks.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. IV (HMSO, 1965), ch. XVII; TNA WO 172/4319.",
+        "place": "Myinmu (Irrawaddy)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-03-13",
+        "lng": 96.135,
+        "lat": 21.6056,
+        "note": "Broke out of the Myinmu bridgehead against Japanese 31st Division; 'Claudecol' raided deep into the Japanese rear and the division captured Kyaukse on 30 March.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. IV (HMSO, 1965), ch. XX.",
+        "place": "Kyaukse",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-04-19",
+        "lng": 94.9456,
+        "lat": 20.1496,
+        "note": "Drove south down the Irrawaddy axis as XXXIII Corps' spearhead, capturing Magwe and Allanmyo.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. IV (HMSO, 1965), ch. XXIII.",
+        "place": "Magwe",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-05-02",
+        "lng": 95.2222,
+        "lat": 18.8246,
+        "note": "Captured Prome on the Irrawaddy and linked up north of Rangoon, cutting off Japanese 28th Army in the Arakan Yomas.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. IV (HMSO, 1965), ch. XXIII.",
+        "place": "Prome",
+        "confidence": "high",
+        "theater": "burma"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "in-23rd-div",
+    "name": "23rd Indian Infantry Division",
+    "abbr": "23 IND",
+    "nation": "India",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "IV Corps / Fourteenth Army",
+    "theater": "burma",
+    "source": "S. W. Kirby, The War Against Japan, Vols II–V (HMSO); Giffard's Despatch, London Gazette Suppl. 39187 (30 Mar 1951); TNA WO 172/4338.",
+    "track": [
+      {
+        "date": "1942-01-01",
+        "lng": 78.5685,
+        "lat": 25.4484,
+        "note": "Raised at Jhansi under Maj-Gen R. A. Savory with 1st, 37th, and 49th Indian Infantry Brigades.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. II (HMSO, 1958); TNA WO 172/4338.",
+        "place": "Jhansi",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-05-15",
+        "lng": 93.9384,
+        "lat": 24.8074,
+        "note": "Deployed to Imphal during the 1942 monsoon to cover the retreat of Burma Corps and defend Manipur against Japanese pursuit.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. II (HMSO, 1958), ch. XIII.",
+        "place": "Imphal",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-03-08",
+        "lng": 94.3617,
+        "lat": 25.0968,
+        "note": "Serving as IV Corps' sole reserve under Maj-Gen O. L. Roberts; 49th Brigade initially covered the Ukhrul sector before being recalled to rescue 17th Division.",
+        "source": "Giffard's Despatch, London Gazette Suppl. 39187 (30 Mar 1951), p. 1719.",
+        "place": "Ukhrul",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-03-19",
+        "lng": 93.74,
+        "lat": 23.75,
+        "note": "37th and 49th Brigades pushed south down the Tiddim Road to clear Japanese roadblocks and extricate 17th Indian Division into the Imphal plain.",
+        "source": "Giffard's Despatch, London Gazette Suppl. 39187 (30 Mar 1951); Kirby, Vol. III (1961), ch. XII.",
+        "place": "Milestone 100 (Tiddim Road)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-04-12",
+        "lng": 93.9167,
+        "lat": 24.9833,
+        "note": "1st Brigade fought north and north-east of Imphal around Kanglatongbi and Nungshigum to contain Japanese 15th Division's encirclement.",
+        "source": "Giffard's Despatch, London Gazette Suppl. 39187 (30 Mar 1951); Kirby, Vol. III (1961), ch. XV.",
+        "place": "Kanglatongbi",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-05-16",
+        "lng": 94.1319,
+        "lat": 24.3853,
+        "note": "Relieved 20th Indian Division on the Palel–Tamu road and beat back relentless Japanese attacks on Scraggy, Gibraltar, and Malta hills through May and June.",
+        "source": "Giffard's Despatch, London Gazette Suppl. 39187 (30 Mar 1951); Kirby, Vol. III (1961), ch. XIX.",
+        "place": "Shenam Saddle",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-07-26",
+        "lng": 94.31,
+        "lat": 24.2167,
+        "note": "Drove Yamamoto Force off the Shenam Saddle and advanced through Tamu to the Chindwin River before being withdrawn to India for rest.",
+        "source": "Giffard's Despatch, London Gazette Suppl. 39195 (6 Apr 1951); Kirby, Vol. III (1961), ch. XXI.",
+        "place": "Tamu",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-09-01",
+        "lng": 91.8933,
+        "lat": 25.5788,
+        "note": "Withdrawn to Shillong and later southern India to rest, refit, and train for amphibious operations in Malaya.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. IV (HMSO, 1965).",
+        "place": "Shillong",
+        "confidence": "high",
+        "theater": "burma"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "uk-77th-bde",
+    "name": "77th Indian Infantry Brigade (Chindits)",
+    "abbr": "77 IND",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "brigade",
+    "parent": "3rd Indian Infantry Division (Special Force)",
+    "theater": "burma",
+    "source": "S. W. Kirby, The War Against Japan, Vols II–III (HMSO); Giffard's Despatch, London Gazette Suppl. 39187; TNA WO 172/4437.",
+    "track": [
+      {
+        "date": "1943-02-16",
+        "lng": 94.7167,
+        "lat": 24.4833,
+        "note": "Operation Longcloth: Brig O. C. Wingate's 77th Indian Infantry Brigade crossed the Chindwin River in two groups to raid Japanese communications behind the front.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. II (HMSO, 1958), ch. XIX.",
+        "place": "Tonhe (Chindwin)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1943-03-06",
+        "lng": 95.8833,
+        "lat": 23.95,
+        "note": "Maj Michael Calvert's No. 3 Column and Maj Bernard Fergusson's No. 5 Column demolished bridges and rock cuttings along the Mandalay–Myitkyina railway.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. II (HMSO, 1958), ch. XIX.",
+        "place": "Bonchaung Gorge",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1943-03-18",
+        "lng": 96.15,
+        "lat": 23.7667,
+        "note": "Crossed the Irrawaddy eastwards before Japanese encirclement forced Wingate to order dispersal back to Assam on 24 March; roughly two-thirds returned.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. II (HMSO, 1958), ch. XX.",
+        "place": "Tigyaing (Irrawaddy)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-03-05",
+        "lng": 92.5833,
+        "lat": 24.5333,
+        "note": "Operation Thursday: Brig Michael Calvert's 77th Brigade launched by USAAF 1st Air Commando gliders into northern Burma behind Japanese 18th Division.",
+        "source": "Giffard's Despatch, London Gazette Suppl. 39187 (30 Mar 1951); Kirby, Vol. III (1961), ch. XI.",
+        "place": "Lalaghat Airfield (Assam)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-03-06",
+        "lng": 96.9,
+        "lat": 24.75,
+        "note": "Secured 'Broadway' landing ground 50 miles north-east of Indaw; engineers built a Dakota strip within 24 hours to fly in the rest of 77th and 111th Brigades.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. III (HMSO, 1961), ch. XI.",
+        "place": "Broadway Stronghold (Kauhlaing)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-03-16",
+        "lng": 96.2667,
+        "lat": 24.7833,
+        "note": "Established the 'White City' fortified block across the Mandalay–Myitkyina railway near Mawlu, repelling heavy Japanese 24th Independent Mixed Brigade attacks until evacuated on 9 May.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. III (HMSO, 1961), ch. XIII & XXI.",
+        "place": "White City (Mawlu)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-05-15",
+        "lng": 96.6,
+        "lat": 25.0333,
+        "note": "Moved north towards Mogaung after 111th Brigade established 'Blackpool' block near Hopin; placed under Gen Stilwell's NCAC command.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. III (HMSO, 1961), ch. XXII.",
+        "place": "Blackpool (Namkwin)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-06-26",
+        "lng": 96.9333,
+        "lat": 25.3,
+        "note": "Stormed and captured the strategic railway town of Mogaung (aided by Chinese 114th Regiment), winning two VCs (Allmand and Tul Bahadur Pun) before being flown out exhausted in July.",
+        "source": "S. W. Kirby, The War Against Japan, Vol. III (HMSO, 1961), ch. XXII; London Gazette Suppl. 36764 & 36785 (1944).",
+        "place": "Mogaung",
+        "confidence": "high",
+        "theater": "burma"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "in-17th-inf",
+    "name": "17th Indian Infantry Division ('Black Cats')",
+    "abbr": "17 IND DIV",
+    "nation": "British India",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "IV Corps, Fourteenth Army",
+    "theater": "burma",
+    "source": "TNA WO 172 (17th Indian Division War Diaries, 1942–1945); S. Woodburn Kirby, The War Against Japan (HMSO); Field Marshal Viscount Slim, Defeat into Victory",
+    "track": [
+      {
+        "date": "1942-02-23",
+        "lng": 96.8856,
+        "lat": 17.4489,
+        "note": "With Japanese forces threatening to rush the only bridge over the Sittang, the span was blown at 05:30 while two brigades of 17th Division remained on the east bank; survivors swam the wide river under fire, losing almost all heavy equipment.",
+        "source": "TNA WO 172/443 (17th Indian Div War Diary, Feb 1942); Kirby, The War Against Japan, Vol. II",
+        "place": "Sittang Bridge, River Sittang, Lower Burma (Myanmar)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-03-07",
+        "lng": 96.1292,
+        "lat": 17.0439,
+        "note": "Reorganised with reinforcements, 17th Division and 7th Armoured Brigade fought through the Taukkyan roadblock to escape encirclement as Rangoon was evacuated.",
+        "source": "TNA WO 172/443 (17th Indian Div War Diary, Mar 1942); Kirby, The War Against Japan, Vol. II",
+        "place": "Taukkyan Roadblock, north of Rangoon, Burma (Myanmar)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-03-30",
+        "lng": 95.2139,
+        "lat": 18.7056,
+        "note": "Fought a fierce two-day action to clear a Japanese ambush at Shwedaung blocking the Irrawaddy valley withdrawal route, losing ten Stuart tanks but breaking north to Prome.",
+        "source": "TNA WO 172/443 (17th Indian Div War Diary, Mar 1942); Slim, Defeat into Victory",
+        "place": "Shwedaung, south of Prome, Burma (Myanmar)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-05-10",
+        "lng": 94.3333,
+        "lat": 23.1667,
+        "note": "Held the Shwegyin cliffs against Japanese pursuit while Burma Corps ferried troops across the Chindwin toward Kalewa, abandoning remaining vehicles before marching over the mountain tracks into India.",
+        "source": "TNA WO 172/443 (17th Indian Div War Diary, May 1942); Kirby, The War Against Japan, Vol. II",
+        "place": "Shwegyin Basin, River Chindwin, Upper Burma (Myanmar)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-05-20",
+        "lng": 93.9368,
+        "lat": 24.817,
+        "note": "Completed the nearly 1,000-mile retreat from Lower Burma into the Imphal plain just as the monsoon broke; immediately began retraining for jungle warfare under Maj-Gen Cowan.",
+        "source": "TNA WO 172/443 (17th Indian Div War Diary, May 1942); Slim, Defeat into Victory",
+        "place": "Imphal, Manipur, India",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-03-14",
+        "lng": 93.65,
+        "lat": 23.3667,
+        "note": "When Japanese 33rd Division launched Operation U-Go and cut the Tiddim Road behind them, 17th Division evacuated Tiddim and fought a textbook 160-mile withdrawal north, smashing Japanese roadblocks at Tuitum and Milestone 109.",
+        "source": "TNA WO 172/4245 (17th Indian Div War Diary, Mar 1944); Kirby, The War Against Japan, Vol. III",
+        "place": "Tiddim and Milestone 109 (Tiddim Road), Chin Hills, Burma (Myanmar)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-04-05",
+        "lng": 93.7764,
+        "lat": 24.6292,
+        "note": "Reached the Imphal plain intact with its guns and transport after linking up with 23rd Indian Division; deployed immediately to defend the southern Bishenpur–Silchar Track sector.",
+        "source": "TNA WO 172/4245 (17th Indian Div War Diary, Apr 1944); Slim, Defeat into Victory",
+        "place": "Imphal Plain (Bishenpur approaches), Manipur, India",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-05-20",
+        "lng": 93.7639,
+        "lat": 24.5681,
+        "note": "Fought brutal close-quarters monsoon battles around Bishenpur, Potsangbam and Ningthoukhong against Japanese 33rd Division assaults while 48th Brigade cut the Japanese supply line at Torbung.",
+        "source": "TNA WO 172/4245 (17th Indian Div War Diary, May 1944); Kirby, The War Against Japan, Vol. III",
+        "place": "Potsangbam and Ningthoukhong, south of Bishenpur, Manipur, India",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-06-26",
+        "lng": 93.7333,
+        "lat": 24.625,
+        "note": "2/5th Royal Gurkha Rifles held key hilltop pickets above the Silchar Track (Subadar Netrabahadur Thapa VC) as the siege of Imphal was broken and Japanese 33rd Division collapsed southwards.",
+        "source": "TNA WO 172/4245 (17th Indian Div War Diary, Jun 1944); London Gazette VC Citation (12 Oct 1944)",
+        "place": "Mortar Bluff and Silchar Track, Bishenpur, Manipur, India",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-02-19",
+        "lng": 94.9167,
+        "lat": 21.2,
+        "note": "Crossed the Irrawaddy into 7th Indian Division's Nyaungu bridgehead as a newly mechanised strike division with 255th Indian Tank Brigade (Shermans), ready for Operation Extended Capital.",
+        "source": "TNA WO 172/6983 (17th Indian Div War Diary, Feb 1945); Kirby, The War Against Japan, Vol. IV",
+        "place": "Nyaungu bridgehead, River Irrawaddy, central Burma (Myanmar)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-02-28",
+        "lng": 95.8583,
+        "lat": 20.8778,
+        "note": "After an 80-mile armoured dash via Taungtha and Mahlaing, launched a coordinated multi-brigade assault on Meiktila, seizing the main eastern airstrip so 99th Brigade could be flown in by C-47s.",
+        "source": "TNA WO 172/6983 (17th Indian Div War Diary, Feb–Mar 1945); Slim, Defeat into Victory",
+        "place": "Meiktila (airfields and lakeside defences), central Burma (Myanmar)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-03-03",
+        "lng": 95.8589,
+        "lat": 20.8753,
+        "note": "Cleared the last Japanese defenders from Meiktila and then held the town in a fiercely contested three-week defensive box against massive Japanese counterattacks until late March, shattering Kimura's Burma Area Army.",
+        "source": "TNA WO 172/6983 (17th Indian Div War Diary, Mar 1945); Kirby, The War Against Japan, Vol. IV",
+        "place": "Meiktila town, central Burma (Myanmar)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-04-10",
+        "lng": 96.0583,
+        "lat": 20.5944,
+        "note": "Enveloped and destroyed the remnants of Japanese Thirty-Third Army at Pyawbwe in a rapid armoured pincer, opening the 300-mile race down the trunk road toward Pegu and Rangoon.",
+        "source": "TNA WO 172/6983 (17th Indian Div War Diary, Apr 1945); Kirby, The War Against Japan, Vol. IV",
+        "place": "Pyawbwe, Mandalay–Rangoon trunk road, Burma (Myanmar)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-05-01",
+        "lng": 96.4814,
+        "lat": 17.3353,
+        "note": "Fought through flooded bridges and monsoon squalls to clear Pegu 50 miles north of Rangoon, cutting off Japanese forces retreating from the Arakan before mopping up the Sittang Bend breakout in July 1945.",
+        "source": "TNA WO 172/6983 (17th Indian Div War Diary, May 1945); Kirby, The War Against Japan, Vol. IV",
+        "place": "Pegu, Lower Burma (Myanmar)",
+        "confidence": "high",
+        "theater": "burma"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "uk-chindits-77-bde",
+    "name": "77th Indian Infantry Brigade (\"The Chindits\")",
+    "abbr": "77 IND BDE",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "brigade",
+    "parent": "Special Force (3rd Indian Infantry Division)",
+    "theater": "burma",
+    "source": "TNA WO 172/1895 (77th Indian Infantry Brigade War Diary, 1943) & TNA WO 172/4379 (Operation Thursday, 1944); S. Woodburn Kirby, The War Against Japan, Vols. II & III",
+    "track": [
+      {
+        "date": "1943-02-13",
+        "lng": 94.3106,
+        "lat": 24.2167,
+        "note": "Operation Longcloth commences as Brig Orde Wingate leads 77th Indian Infantry Brigade (~3,000 men in seven columns with mules and RAF air-liaison teams) east across the Burmese border.",
+        "source": "TNA WO 172/1895 (77th Indian Infantry Brigade War Diary, Feb 1943); Woodburn Kirby, Vol. II",
+        "place": "Imphal to Tamu jump-off, Manipur/Burma border",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1943-02-16",
+        "lng": 94.6833,
+        "lat": 24.1667,
+        "note": "Northern Group columns cross the 600-yard-wide Chindwin River by night using canvas boats, rafts and swimming mules while Southern Group creates a diversion downstream at Auktaung.",
+        "source": "TNA WO 172/1895 (77th Indian Infantry Brigade War Diary, Feb 1943)",
+        "place": "Tonhe, Chindwin River crossing, Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1943-03-04",
+        "lng": 95.6667,
+        "lat": 23.7333,
+        "note": "Maj Mike Calvert's Column 3 demolishes over 70 sections of track and bridges near Nankan while Column 1 cuts the railway at Kyaikthin, disrupting Japanese supply traffic to northern Burma.",
+        "source": "TNA WO 172/1895 (77th Indian Infantry Brigade War Diary, Mar 1943); Woodburn Kirby, Vol. II",
+        "place": "Nankan and Kyaikthin, Mandalay–Myitkyina railway, Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1943-03-06",
+        "lng": 95.8833,
+        "lat": 23.95,
+        "note": "Maj Bernard Fergusson's Column 5 blows the steel railway bridge at Bonchaung and dynamites the overhanging cliff face, burying the track under tons of rock.",
+        "source": "TNA WO 172/1895 (77th Indian Infantry Brigade War Diary, Mar 1943); Bernard Fergusson, Beyond the Chindwin",
+        "place": "Bonchaung Gorge, Sagaing Division, Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1943-03-14",
+        "lng": 96.15,
+        "lat": 23.7667,
+        "note": "Wingate pushes the brigade east across the Irrawaddy into the dry Shweli river bend; converging Japanese regiments and water shortages force a dispersal and withdrawal order on 24 March.",
+        "source": "TNA WO 172/1895 (77th Indian Infantry Brigade War Diary, Mar 1943); Woodburn Kirby, Vol. II",
+        "place": "Irrawaddy River crossing near Tigyaing and Inywa, Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1943-04-29",
+        "lng": 93.9368,
+        "lat": 24.817,
+        "note": "Exhausted dispersal parties trickle back across the Chindwin into India after marching over 1,000 miles; 2,182 of roughly 3,000 men return, validating air-supplied deep penetration.",
+        "source": "TNA WO 172/1895 (77th Indian Infantry Brigade War Diary, Apr 1943); Woodburn Kirby, Vol. II",
+        "place": "Imphal, Manipur, India (Longcloth withdrawal complete)",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-03-05",
+        "lng": 92.5833,
+        "lat": 24.6667,
+        "note": "Operation Thursday launches at dusk: USAAF 1st Air Commando C-47 Dakotas tow Waco CG-4A gliders carrying Brig Mike Calvert's 77th Brigade 150 miles behind Japanese lines.",
+        "source": "TNA WO 172/4379 (77th Indian Infantry Brigade War Diary, Mar 1944); Woodburn Kirby, Vol. III",
+        "place": "Lalaghat Airfield, Assam, India",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-03-06",
+        "lng": 96.65,
+        "lat": 24.75,
+        "note": "After heavy initial glider crashes in hidden teak-logging ruts (30 killed), US aviation engineers grade a Dakota runway within 24 hours; over 9,000 Chindits and 1,300 mules fly into Broadway over six nights.",
+        "source": "TNA WO 172/4379 (77th Indian Infantry Brigade War Diary, Mar 1944); Woodburn Kirby, Vol. III",
+        "place": "\"Broadway\" landing strip, Kaukkwe Valley, northern Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-03-16",
+        "lng": 96.3667,
+        "lat": 24.7833,
+        "note": "Calvert's 77th Brigade seizes the railway and road at Mawlu and builds the fortified 'White City' block—named for white supply parachutes draping the jungle canopy—cutting the Japanese 18th Division's main supply line.",
+        "source": "TNA WO 172/4379 (77th Indian Infantry Brigade War Diary, Mar 1944); Mike Calvert, Prisoners of Hope",
+        "place": "\"White City\" stronghold (Mawlu), Mandalay–Myitkyina railway, Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-04-06",
+        "lng": 96.3667,
+        "lat": 24.7833,
+        "note": "Backed by 25-pounder field guns and Bofors anti-aircraft guns flown into the perimeter, 77th Brigade repels major night assaults by Japanese 24th Independent Mixed Brigade supported by tanks and heavy artillery.",
+        "source": "TNA WO 172/4379 (77th Indian Infantry Brigade War Diary, Apr 1944); Woodburn Kirby, Vol. III",
+        "place": "\"White City\" stronghold defence, Mawlu, Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-05-15",
+        "lng": 96.5167,
+        "lat": 24.9833,
+        "note": "Following the evacuation of White City, 77th Brigade marches north through the early monsoon past 111th Brigade's heavily shelled 'Blackpool' block under orders from Gen Joseph Stilwell to take Mogaung.",
+        "source": "TNA WO 172/4379 (77th Indian Infantry Brigade War Diary, May 1944); Woodburn Kirby, Vol. III",
+        "place": "\"Blackpool\" approaches (Namkwin / Hopin sector), Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-06-11",
+        "lng": 96.9333,
+        "lat": 25.2833,
+        "note": "3/6th Gurkha Rifles and 1st Lancashire Fusiliers fight through flooded paddy and waist-deep swamps to storm Pin Hmi Bridge across the Wetthauk Chaung; Capt Michael Allmand leads the charge that initiates his posthumous VC citation.",
+        "source": "TNA WO 172/4379 (77th Indian Infantry Brigade War Diary, Jun 1944); London Gazette, 26 Oct 1944",
+        "place": "Pin Hmi Bridge, Mogaung approaches, Kachin State, Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-06-26",
+        "lng": 96.9417,
+        "lat": 25.3028,
+        "note": "After three weeks of brutal monsoon bunker-clearing (during which Rfn Tulbahadur Pun wins the VC on 23 June), 77th Brigade and the Chinese 114th Regiment capture Mogaung; down to fewer than 800 fit men, the brigade is flown out to India.",
+        "source": "TNA WO 172/4379 (77th Indian Infantry Brigade War Diary, Jun 1944); Woodburn Kirby, Vol. III",
+        "place": "Mogaung, Kachin State, Burma",
+        "confidence": "high",
+        "theater": "burma"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "in-2-5-gurkhas",
+    "name": "2nd Battalion, 5th Royal Gurkha Rifles (Frontier Force)",
+    "abbr": "2/5 RGR",
+    "nation": "British India",
+    "side": "allied",
+    "echelon": "battalion",
+    "parent": "48th Indian Infantry Brigade, 17th Indian Infantry Division (IV Corps / Fourteenth Army)",
+    "theater": "burma",
+    "source": "TNA WO 172/928, WO 172/2625, WO 172/5009 & WO 172/7766 (2/5th Royal Gurkha Rifles War Diaries, 1942–1945); London Gazette VC Citations (1943–1944); S. W. Kirby, The War Against Japan, Vols. II–IV",
+    "track": [
+      {
+        "date": "1942-02-18",
+        "lng": 97.2328,
+        "lat": 17.2167,
+        "note": "Engages the advancing Japanese 33rd Division in fierce close-quarter jungle delaying actions along the Bilin River while covering 17th Indian Division's withdrawal toward the Sittang.",
+        "source": "TNA WO 172/928 (2/5 RGR War Diary, Feb 1942); S. W. Kirby, The War Against Japan, Vol. II",
+        "place": "Bilin River, Lower Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-02-23",
+        "lng": 96.885,
+        "lat": 17.4439,
+        "note": "Trapped on the eastern bank when the railway bridge is demolished at 05:30 to prevent Japanese capture; battalion survivors swim the wide tidal river under fire, losing heavy equipment and transport.",
+        "source": "TNA WO 172/928 (2/5 RGR War Diary, Feb 1942)",
+        "place": "Sittang Bridge, Lower Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-03-08",
+        "lng": 96.135,
+        "lat": 17.0439,
+        "note": "Escapes the Japanese encirclement north of Rangoon alongside 48th Indian Brigade and begins the gruelling 900-mile fighting retreat north up the Irrawaddy valley to Imphal.",
+        "source": "TNA WO 172/928 (2/5 RGR War Diary, Mar 1942)",
+        "place": "Taukkyan Roadblock and Pegu, Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1943-05-27",
+        "lng": 93.66,
+        "lat": 23.37,
+        "note": "During intense ridge fighting in the Chin Hills, Havildar Gaje Ghale leads a platoon of young riflemen up the steep Basha East crest under grenade and machine-gun fire despite multiple wounds, winning the battalion's first VC of the war.",
+        "source": "TNA WO 172/2625 (2/5 RGR War Diary, May 1943); London Gazette 30 Sep 1943",
+        "place": "Basha East, Tiddim Road, Chin Hills, Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-03-14",
+        "lng": 93.68,
+        "lat": 23.75,
+        "note": "Cut off by the opening of Japan's Operation U-Go offensive; 2/5th RGR fights its way north through Japanese roadblocks along the 160-mile mountain road back into the Imphal plain.",
+        "source": "TNA WO 172/5009 (2/5 RGR War Diary, Mar 1944); S. W. Kirby, The War Against Japan, Vol. III",
+        "place": "Tiddim Road (Milestone 109), Chin Hills, Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-05-20",
+        "lng": 93.77,
+        "lat": 24.55,
+        "note": "Deploys into monsoon-soaked defensive boxes around Bishenpur to block the Japanese 33rd Division's main thrust toward Imphal airfield.",
+        "source": "TNA WO 172/5009 (2/5 RGR War Diary, May 1944)",
+        "place": "Torbung and Bishenpur–Silchar Track, Manipur, India",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-06-25",
+        "lng": 93.7611,
+        "lat": 24.6278,
+        "note": "Subadar Netrabahadur Thapa holds the isolated hill outpost of Mortar Bluff through the night against overwhelming Japanese assaults, fighting hand-to-hand with kukri and grenades until killed at dawn; awarded a posthumous Victoria Cross.",
+        "source": "TNA WO 172/5009 (2/5 RGR War Diary, Jun 1944); London Gazette 12 Oct 1944",
+        "place": "Mortar Bluff, Bishenpur, Manipur, India",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-06-26",
+        "lng": 93.765,
+        "lat": 24.631,
+        "note": "In the counter-attack the following morning, Naik Agansing Rai charges across open fire-swept ground to knock out a Japanese 37mm anti-tank gun and machine-gun bunker, retaking Mortar Bluff and winning the battalion's third VC.",
+        "source": "TNA WO 172/5009 (2/5 RGR War Diary, Jun 1944); London Gazette 5 Oct 1944",
+        "place": "Water Piquet and Mortar Bluff, Bishenpur, Manipur, India",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-07-18",
+        "lng": 93.7689,
+        "lat": 24.5681,
+        "note": "Pursuing the shattered Japanese 33rd Division south down the Tiddim Road in torrential monsoon rain as the siege of Imphal is definitively broken.",
+        "source": "TNA WO 172/5009 (2/5 RGR War Diary, Jul 1944)",
+        "place": "Ningthoukhong, Manipur, India",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-02-21",
+        "lng": 94.9167,
+        "lat": 21.2,
+        "note": "Crosses the Irrawaddy into 7th Indian Division's bridgehead with mechanised 17th Indian Division to launch Gen Slim's surprise armoured thrust deep into central Burma.",
+        "source": "TNA WO 172/7766 (2/5 RGR War Diary, Feb 1945); S. W. Kirby, The War Against Japan, Vol. IV",
+        "place": "Nyaungu, Irrawaddy River, Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-03-01",
+        "lng": 95.8583,
+        "lat": 20.8778,
+        "note": "Storms the vital Japanese logistics, rail, and airfield hub of Meiktila alongside 255th Indian Tank Brigade, then holds the perimeter through three weeks of desperate Japanese counter-attacks.",
+        "source": "TNA WO 172/7766 (2/5 RGR War Diary, Mar 1945)",
+        "place": "Meiktila, Central Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-04-10",
+        "lng": 96.05,
+        "lat": 20.5944,
+        "note": "Breaks the final organised Japanese defensive line north of the Sittang valley in a coordinated tank-infantry assault, opening the highway southward to Rangoon.",
+        "source": "TNA WO 172/7766 (2/5 RGR War Diary, Apr 1945)",
+        "place": "Pyawbwe, Central Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-07-22",
+        "lng": 96.8167,
+        "lat": 17.85,
+        "note": "Ambushes columns of the Japanese Twenty-Eighth Army attempting to break out across the flooded Sittang River in the closing weeks of the Burma campaign.",
+        "source": "TNA WO 172/7766 (2/5 RGR War Diary, Jul 1945)",
+        "place": "Sittang Bend (Pegu Yomas), Lower Burma",
+        "confidence": "high",
+        "theater": "burma"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "in-5th-indian-div",
+    "name": "5th Indian Infantry Division ('Ball of Fire')",
+    "abbr": "5 Ind Div",
+    "nation": "British India",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "Sudan Force / Eighth Army / XV Corps & IV Corps, Fourteenth Army",
+    "theater": "burma",
+    "source": "TNA WO 169/3300–3310 & WO 172/4220–4235 (5th Indian Division War Diaries, 1940–1945); A. Brett-James, Ball of Fire: The Fifth Indian Division in the Second World War (1951); S. Woodburn Kirby, The War Against Japan (HMSO)",
+    "track": [
+      {
+        "date": "1940-09-12",
+        "lng": 35.3833,
+        "lat": 14.0333,
+        "note": "5th Indian Infantry Division arrives from India under Maj-Gen Lewis Heath and concentrates at Gedaref to defend Sudan against Italian forces in Eritrea and Abyssinia.",
+        "source": "TNA WO 169/3300 (5th Indian Division War Diary, Sep 1940)",
+        "place": "Port Sudan and Gedaref, Sudan",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1940-11-06",
+        "lng": 36.1525,
+        "lat": 12.9589,
+        "note": "10th Indian Brigade under Brig William Slim attacks the Italian border fort of Gallabat, gaining valuable combat experience before the main offensive into Eritrea.",
+        "source": "TNA WO 169/3301 (5th Indian Division War Diary, Nov 1940)",
+        "place": "Gallabat and Metemma, Sudan–Ethiopia Border",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-03-15",
+        "lng": 38.4511,
+        "lat": 15.7778,
+        "note": "In ferocious mountain fighting, 2nd West Yorkshires and 3/5th Mahratta Light Infantry storm Fort Dologorodoc, breaking the Italian Keren position which falls on 27 March.",
+        "source": "TNA WO 169/3303 (5th Indian Division War Diary, Mar 1941)",
+        "place": "Keren (Fort Dologorodoc), Eritrea",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-05-19",
+        "lng": 39.5553,
+        "lat": 12.9906,
+        "note": "Scaling 10,000-foot peaks around Amba Alagi, 5th Indian Division forces the surrender of the Duke of Aosta and the main Italian field army in East Africa.",
+        "source": "TNA WO 169/3304 (5th Indian Division War Diary, May 1941)",
+        "place": "Amba Alagi, Tigray, Ethiopia",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-06-05",
+        "lng": 23.4333,
+        "lat": 31.8333,
+        "note": "Committed to the Battle of Gazala under Maj-Gen Harold Briggs, 9th and 10th Indian Brigades attack Rommel's Cauldron position in Operation Aberdeen and suffer heavy losses.",
+        "source": "TNA WO 169/7542 (5th Indian Division War Diary, Jun 1942)",
+        "place": "The Cauldron (Gazala), Cyrenaica, Libya",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-07-02",
+        "lng": 28.9553,
+        "lat": 30.7667,
+        "note": "During the First Battle of El Alamein, 5th Indian Division holds the vital central sector along Ruweisat Ridge, launching counter-attacks that help halt Panzerarmee Afrika.",
+        "source": "TNA WO 169/7543 (5th Indian Division War Diary, Jul 1942)",
+        "place": "Ruweisat Ridge, El Alamein, Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1943-12-01",
+        "lng": 92.3653,
+        "lat": 20.8186,
+        "note": "Retrained in jungle warfare, the division enters the Arakan coastal plain under XV Corps, clearing Maungdaw (9 January 1944) and probing the Mayu Range tunnels.",
+        "source": "TNA WO 172/4220 (5th Indian Division War Diary, Dec 1943 – Jan 1944)",
+        "place": "Maungdaw–Buthidaung Front, Arakan, Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-02-07",
+        "lng": 92.4639,
+        "lat": 20.9583,
+        "note": "When Japanese 55th Division infiltrates behind XV Corps in Operation Ha-Go, 5th Indian Division clears the Ngakyedauk Pass from the west to relieve the besieged Admin Box by 24 February.",
+        "source": "TNA WO 172/4221 (5th Indian Division War Diary, Feb 1944)",
+        "place": "Ngakyedauk Pass and Sinzweya (Admin Box), Arakan, Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-03-22",
+        "lng": 93.9368,
+        "lat": 24.817,
+        "note": "In an emergency airlift of over 750 Dakota sorties directly from the Arakan, 5th Indian Division flies into Imphal with its guns and jeeps to reinforce besieged IV Corps.",
+        "source": "TNA WO 172/4222 (5th Indian Division War Diary, Mar 1944); WO 203/1751",
+        "place": "Imphal, Manipur, India",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-06-22",
+        "lng": 93.9167,
+        "lat": 25.0333,
+        "note": "Pushing north from Imphal, 123rd Brigade clears the final Japanese roadblocks and links up with 2nd British Division at Milestone 109, lifting the siege of Imphal.",
+        "source": "TNA WO 172/4225 (5th Indian Division War Diary, Jun 1944)",
+        "place": "Milestone 109 (Kanglatongbi–Kohima Road), Manipur, India",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-10-17",
+        "lng": 93.65,
+        "lat": 23.3667,
+        "note": "Pursuing Japanese 33rd Division through monsoon rains down the precipitous Tiddim Road, 5th Indian Division captures Tiddim and storms Kennedy Peak (2,700 m) en route to Kalemyo.",
+        "source": "TNA WO 172/4229 (5th Indian Division War Diary, Oct–Nov 1944)",
+        "place": "Tiddim and Kennedy Peak, Chin Hills, Burma",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1945-04-10",
+        "lng": 96.05,
+        "lat": 20.595,
+        "note": "Motorised and spearheading IV Corps south from Meiktila, the division smashes Japanese rearguards at Pyawbwe (10 April) and races down the Rangoon trunk road to capture Toungoo airfields (22 April).",
+        "source": "TNA WO 172/7014 (5th Indian Division War Diary, Apr 1945)",
+        "place": "Pyawbwe and Toungoo, Central Burma",
+        "confidence": "high",
+        "theater": "burma"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "uk-4-rwk",
+    "name": "4th Battalion, Queen’s Own Royal West Kent Regiment (Kohima Garrison)",
+    "abbr": "4th Battalion, Que",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "battalion",
+    "parent": "Parent formation not stated in the sourced pack",
+    "theater": "burma",
+    "source": "TNA WO 172/4917 (4th Bn Queen’s Own Royal West Kent Regiment War Diary, April 1944)",
+    "track": [
+      {
+        "date": "1944-04-04",
+        "lng": 94.1053,
+        "lat": 25.667,
+        "note": "Rushed forward by truck from 161st Indian Brigade as Japanese 31st Division closed on Kohima; arrived on Kohima Ridge at dusk, becoming the sole regular British infantry battalion inside the garrison.",
+        "source": "TNA WO 172/4917 (4th Bn QORWK War Diary, Apr 1944) — The National Archives (Kew) — WO 172 SEAC & Far East War Diaries (https://discovery.nationalarchives.gov.uk/details/r/C14387)",
+        "place": "Dimapur to Kohima Ridge, Nagaland, India",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-04-06",
+        "lng": 94.1039,
+        "lat": 25.665,
+        "note": "Japanese 58th Infantry Regiment cut the Dimapur road behind Kohima, completely encircling the 1,500-man garrison and severing the main water supply pipe.",
+        "source": "TNA WO 172/4917 — The National Archives (Kew) — WO 172 SEAC & Far East War Diaries (https://discovery.nationalarchives.gov.uk/details/r/C14387)",
+        "place": "Jail Hill, DIS Ridge & Summerhouse Hill (Garrison Hill), Kohima",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-04-10",
+        "lng": 94.1036,
+        "lat": 25.6683,
+        "note": "B and D Companies fought hand-to-hand grenade battles across the asphalt surface of the Deputy Commissioner’s Tennis Court; RAF Dakotas began precarious low-level supply drops over the shrinking perimeter.",
+        "source": "TNA WO 172/4917 — The National Archives (Kew) — WO 172 SEAC & Far East War Diaries (https://discovery.nationalarchives.gov.uk/details/r/C14387)",
+        "place": "Deputy Commissioner’s Bungalow & Tennis Court, Kohima Ridge",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-04-14",
+        "lng": 94.1028,
+        "lat": 25.6664,
+        "note": "With the perimeter compressed to 350 yards square and hospital trenches full of wounded, the battalion repulsed repeated night assaults supported by 24th Indian Mountain Regiment firing from Jotsoma.",
+        "source": "TNA WO 172/4917 — The National Archives (Kew) — WO 172 SEAC & Far East War Diaries (https://discovery.nationalarchives.gov.uk/details/r/C14387)",
+        "place": "Garrison Hill & Kuki Piquet, Kohima",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1944-04-18",
+        "lng": 94.1028,
+        "lat": 25.6664,
+        "note": "1st/1st Punjab Regiment (161st Brigade) and British 2nd Division broke through the Japanese roadblock to relieve Kohima; 4th Royal West Kents were relieved on 20 April after 16 days of siege.",
+        "source": "TNA WO 172/4917 — The National Archives (Kew) — WO 172 SEAC & Far East War Diaries (https://discovery.nationalarchives.gov.uk/details/r/C14387)",
+        "place": "Garrison Hill, Kohima Ridge",
+        "confidence": "high",
+        "theater": "burma"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "uk-1st-burma-div",
+    "name": "1st Burma Division (British Indian Army)",
+    "abbr": "1 Burma Div",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "uk-burcorps",
+    "theater": "burma",
+    "source": "S. Woodburn Kirby, The War Against Japan, Vol. II (HMSO, 1958); Field Marshal Viscount Slim, Defeat into Victory (1956)",
+    "track": [
+      {
+        "date": "1942-02-26",
+        "lng": 96.7236,
+        "lat": 17.9536,
+        "note": "Major General James Bruce Scott's 1st Burma Division moved south from the Shan States to cover the Sittang railway corridor after the destruction of the Sittang Bridge.",
+        "source": "Kirby (HMSO, 1958)",
+        "place": "Nyaunglebin – Sittang Valley",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-03-19",
+        "lng": 96.4514,
+        "lat": 18.9429,
+        "note": "Handed over the Toungoo sector to the Chinese 200th Division and shifted westwards across the Pegu Yomas to join Lieutenant General William Slim's Burma Corps on the Irrawaddy.",
+        "source": "Kirby (HMSO, 1958); Slim (1956)",
+        "place": "Toungoo, Sittang River",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-04-17",
+        "lng": 94.8667,
+        "lat": 20.4667,
+        "note": "Cut off around the blazing demolished oilfields by the Japanese 33rd Division; broke out north across the Pin Chaung on 19 April with crucial help from Sun Li-jen's Chinese New 38th Division.",
+        "source": "Slim (1956); Kirby (1958)",
+        "place": "Yenangyaung Oilfields, Magway",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-04-30",
+        "lng": 95.9833,
+        "lat": 21.8667,
+        "note": "Crossed the Irrawaddy River over the Ava Bridge before British engineers demolished two spans late on 30 April to delay the Japanese pursuit.",
+        "source": "Kirby (HMSO, 1958)",
+        "place": "Ava Bridge, south of Mandalay",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-05-05",
+        "lng": 95.1333,
+        "lat": 22.1167,
+        "note": "Fought sharp rearguard actions north of Monywa to keep the narrow jungle track to Shwegyin and Kalewa open for Burcorps's withdrawal.",
+        "source": "Slim (1956)",
+        "place": "Monywa – Ye-U road, Chindwin Valley",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-05-15",
+        "lng": 94.3167,
+        "lat": 24.2167,
+        "note": "Crossed the Chindwin River at Kalewa and marched through the malarial Kabaw Valley into Manipur, reaching Imphal exhausted but intact as a fighting formation.",
+        "source": "Kirby (HMSO, 1958); Slim (1956)",
+        "place": "Tamu – Imphal Road, Assam border",
+        "confidence": "high",
+        "theater": "burma"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "in-11th-inf-div",
+    "name": "11th Indian Infantry Division",
+    "abbr": "11th Ind Div",
+    "nation": "India",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "in-iii-corps-malaya",
+    "theater": "burma",
+    "source": "TNA WO 172/44 (11th Indian Division War Diary, Dec 1941–Jan 1942); S. Woodburn Kirby, The War Against Japan, Vol. I (1957)",
+    "track": [
+      {
+        "date": "1941-12-11",
+        "lng": 100.4217,
+        "lat": 6.2681,
+        "note": "Struck in torrential rain by Japanese 5th Division's tank-infantry Saeki Detachment along the trunk road; forced to abandon Jitra after 36 hours of chaotic fighting.",
+        "source": "Kirby (1957); TNA WO 172/44",
+        "place": "Jitra defensive line, Kedah, Northern Malaya",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1941-12-15",
+        "lng": 100.4733,
+        "lat": 5.8167,
+        "note": "Attempted to stabilise the front south of Kedah Peak before a night infiltration overran 6th Indian Brigade HQ, compelling withdrawal behind the Perak River.",
+        "source": "Kirby (1957)",
+        "place": "Gurun & Sungai Petani, Kedah",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1941-12-30",
+        "lng": 101.1536,
+        "lat": 4.3086,
+        "note": "Fought the best-conducted British defensive battle of the Malayan Campaign (30 Dec–2 Jan), with the 1st/2nd Leicesters & East Surreys ('British Battalion') and Indian battalions inflicting heavy losses on Japanese 5th Division before coastal outflanking forced retreat.",
+        "source": "Kirby (1957); Warren (2002)",
+        "place": "Kampar Ridge, Perak",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-01-07",
+        "lng": 101.4044,
+        "lat": 3.8292,
+        "note": "Japanese Type 97 and Type 95 tanks of the Shimada Detachment drove straight down the trunk road in pre-dawn darkness, smashing 12th and 28th Indian Brigades and capturing the Slim River bridge intact.",
+        "source": "Kirby (1957); TNA WO 172/44",
+        "place": "Trolak & Slim River, Perak",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-01-21",
+        "lng": 102.9325,
+        "lat": 1.8548,
+        "note": "Rebuilt around 53rd British and 15th Indian Brigades, fought bitter rearguard actions along the west coast road until cut off at Senggarang and partially evacuated by Royal Navy gunboats.",
+        "source": "Kirby (1957)",
+        "place": "Batu Pahat & Senggarang, Johore",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-01-31",
+        "lng": 103.7694,
+        "lat": 1.4525,
+        "note": "Crossed the Causeway onto Singapore Island alongside the 2nd Argyll and Sutherland Highlanders just before engineers blew the 70-foot breach at 08:15.",
+        "source": "Kirby (1957); TNA WO 172/44",
+        "place": "Johore Causeway to Singapore Island",
+        "confidence": "high",
+        "theater": "burma"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "jp-5th-div-malaya",
+    "name": "5th Infantry Division (Imperial Japanese Army — Malaya)",
+    "abbr": "5th Div (IJA)",
+    "nation": "Japan",
+    "side": "japanese",
+    "echelon": "division",
+    "parent": "jp-25th-army-malaya",
+    "theater": "burma",
+    "source": "Senshi Sōsho Vol. 1 (Malay Operations); S. Woodburn Kirby, The War Against Japan, Vol. I (1957); Alan Warren (2002)",
+    "track": [
+      {
+        "date": "1941-12-08",
+        "lng": 100.5951,
+        "lat": 7.1897,
+        "note": "Lieutenant General Takurō Matsui's veteran 5th Division landed at Singora and Patani, swiftly crossing the Malayan border via Haadyai with attached light tanks.",
+        "source": "Senshi Sōsho Vol. 1; Kirby (1957)",
+        "place": "Singora (Songkhla) & Patani, Southern Thailand",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1941-12-12",
+        "lng": 100.3685,
+        "lat": 6.1248,
+        "note": "Shattered 11th Indian Division's prepared line at Jitra and captured Alor Star airfield intact with fuel and bombs for the 3rd Air Group.",
+        "source": "Kirby (1957)",
+        "place": "Jitra & Alor Star, Kedah",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1941-12-28",
+        "lng": 101.0901,
+        "lat": 4.5975,
+        "note": "Occupied Ipoh and assaulted Kampar; checked frontally by British and Indian defenders, Matsui launched coastal landing barges down the Strait of Malacca to outflank the position at Telok Anson.",
+        "source": "Senshi Sōsho Vol. 1; Kirby (1957)",
+        "place": "Ipoh & Kampar, Perak",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-01-07",
+        "lng": 101.4044,
+        "lat": 3.8292,
+        "note": "42nd Infantry Regiment and attached tanks of 3rd Tank Group achieved a decisive 19-mile nocturnal armoured breakthrough, opening the road to Kuala Lumpur.",
+        "source": "Kirby (1957)",
+        "place": "Slim River, Perak",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-01-11",
+        "lng": 101.6869,
+        "lat": 3.139,
+        "note": "Entered the Malayan capital unopposed, seizing huge stockpiles of Commonwealth supplies before pushing south into Negri Sembilan and Johore.",
+        "source": "Warren (2002)",
+        "place": "Kuala Lumpur, Selangor",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1942-01-31",
+        "lng": 103.7414,
+        "lat": 1.4927,
+        "note": "Reached the Straits of Johore after a 600-mile advance in 54 days and began staging assault boats for the 8 February crossing to Singapore.",
+        "source": "Senshi Sōsho Vol. 1; Kirby (1957)",
+        "place": "Johore Bahru (facing Singapore)",
+        "confidence": "high",
+        "theater": "burma"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  }
+]

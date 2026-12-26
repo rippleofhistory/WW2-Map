@@ -226,5 +226,104 @@
     "summary": "27 February 1943, Rjukan. Overview of the named-place fight. Not a unit pin.",
     "source": "Published location, Rjukan. Wikipedia Norwegian heavy water sabotage. Confirm against campaign records.",
     "confidence": "medium"
+  },
+  {
+    "id": "bruneval-1942",
+    "name": "Bruneval Raid (Operation Biting)",
+    "theater": "nw-europe",
+    "date": "1942-02-27",
+    "lng": 0.1636,
+    "lat": 49.6561,
+    "zoom": 12,
+    "summary": "Night of 27/28 February 1942, Bruneval (12 miles north of Le Havre). C Company, 2nd Parachute Battalion under Maj. John Frost dropped from 12 RAF 51 Squadron Whitleys, seized a German Würzburg radar installation, dismantled key components with Flt Sgt Charles Cox, and evacuated by Royal Navy landing craft to HMS Prince Albert. Awarded the Parachute Regiment's first battle honour.",
+    "source": "Airborne Assault Museum / Paradata (https://paradata.org.uk/content/4634938); TNA WO 218 & AIR 27; Combined Operations HQ report; cross-referenced with James Holland, Stealing the Invisible.",
+    "confidence": "high",
+    "endDate": "1942-02-28",
+    "units": [
+      "uk-1st-airborne",
+      "uk-2-para"
+    ]
+  },
+  {
+    "id": "operation-chastise",
+    "name": "Operation Chastise (Dams Raid)",
+    "theater": "nw-europe",
+    "date": "1943-05-16",
+    "lng": 8.0583,
+    "lat": 51.4889,
+    "zoom": 9,
+    "summary": "Night of 16/17 May 1943, Ruhr & Hesse dams. 19 Avro Lancasters of No. 617 Squadron RAF under Wg Cdr Guy Gibson attacked the Möhne, Eder, and Sorpe dams with Barnes Wallis's 'Upkeep' bouncing bomb. Möhne and Eder breached; Sorpe damaged. 8 Lancasters lost (53 aircrew killed, 3 captured); at least 1,650 killed on the ground, including 1,026 foreign POWs and forced labourers below the Möhne.",
+    "source": "TNA AIR 27/2128 (No. 617 Squadron ORB, May 1943) & AIR 14/595 (Operations against Dams); Webster & Frankland (HMSO); WW2Hub pilotCampaigns.js & dossier raf-617-squadron; cross-referenced with James Holland, Dam Busters.",
+    "confidence": "high",
+    "endDate": "1943-05-17",
+    "units": [
+      "raf-617-squadron"
+    ]
+  },
+  {
+    "id": "tirpitz-raids",
+    "name": "RAF Tallboy Attacks on Tirpitz (Paravane, Obviate, Catechism)",
+    "theater": "nw-europe",
+    "date": "1944-09-15",
+    "lng": 18.8078,
+    "lat": 69.6469,
+    "zoom": 9,
+    "summary": "15 September – 12 November 1944, Kåfjord and Tromsø, Norway. Nos. 617 and IX Squadrons RAF attacked the German battleship Tirpitz with 12,000 lb Tallboy bombs. Operation Paravane (15 Sept, from Yagodnik, USSR) crippled her forecastle; Operation Catechism (12 Nov, from RAF Lossiemouth) scored direct hits causing a magazine explosion and capsize off Håkøya, Tromsø.",
+    "source": "TNA AIR 27/2128 (No. 617 Squadron ORB, Sept–Nov 1944); Roskill, The War at Sea, vol. III (HMSO); WW2Hub pilotCampaigns.js.",
+    "confidence": "high",
+    "endDate": "1944-11-12",
+    "units": [
+      "raf-617-squadron"
+    ]
+  },
+  {
+    "id": "brest-1944",
+    "name": "Battle for Brest",
+    "theater": "nw-europe",
+    "date": "1944-08-07",
+    "lng": -4.486,
+    "lat": 48.3904,
+    "zoom": 11,
+    "summary": "7 August – 19 September 1944, Brest, Brittany. US VIII Corps (2nd, 8th, and 29th Infantry Divisions) besieged the heavily fortified Atlantic port defended by Gen. Hermann-Bernhard Ramcke's 2nd Fallschirmjäger Division and garrison troops. Brest surrendered on 18–19 September with its harbour thoroughly demolished.",
+    "source": "Blumenson, Breakout and Pursuit (US Army CMH); US Army CMH Divisional Combat Chronicle (29th Infantry Division); WW2Hub pilotCampaigns.js.",
+    "confidence": "high",
+    "endDate": "1944-09-19",
+    "units": [
+      "us-29th-infantry",
+      "us-2nd-infantry"
+    ]
+  },
+  {
+    "id": "scheldt",
+    "name": "Battle of the Scheldt",
+    "theater": "nw-europe",
+    "date": "1944-10-02",
+    "lng": 3.6139,
+    "lat": 51.4989,
+    "zoom": 9,
+    "summary": "2 October – 8 November 1944, Scheldt Estuary (Belgium & Netherlands). First Canadian Army (with British, Polish, and Allied formations) cleared the Breskens Pocket, South Beveland, and Walcheren Island in flooded polder terrain to open the sea approaches to the port of Antwerp.",
+    "source": "C. P. Stacey, The Victory Campaign (Canadian Official History, vol. III); Ellis, Victory in the West, vol. II (HMSO); WW2Hub extraCampaigns.js.",
+    "confidence": "high",
+    "endDate": "1944-11-08",
+    "units": [
+      "canadian-3rd-division",
+      "pl-1st-armoured"
+    ]
+  },
+  {
+    "id": "operation-grenade",
+    "name": "Operation Grenade (Roer Crossing)",
+    "theater": "nw-europe",
+    "date": "1945-02-23",
+    "lng": 6.3631,
+    "lat": 50.9222,
+    "zoom": 9,
+    "summary": "23 February – 10 March 1945, Roer River to the Rhine (Jülich–Mönchengladbach–Neuss). US Ninth Army crossed the flooded Roer River as the southern pincer to First Canadian Army's Operation Veritable, clearing the Rhineland west of the Rhine.",
+    "source": "MacDonald, The Last Offensive (US Army CMH); US Army CMH Divisional Combat Chronicle (29th Infantry Division); WW2Hub pilotCampaigns.js.",
+    "confidence": "high",
+    "endDate": "1945-03-10",
+    "units": [
+      "us-29th-infantry"
+    ]
   }
 ]

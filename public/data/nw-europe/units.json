@@ -1,1 +1,2997 @@
-[]
+[
+  {
+    "id": "raf-617-squadron",
+    "name": "No. 617 Squadron RAF ('Dam Busters')",
+    "abbr": "617 Sqn",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "battalion",
+    "parent": "No. 5 Group, RAF Bomber Command",
+    "theater": "nw-europe",
+    "source": "TNA AIR 27/2128 & AIR 27/2129 (No. 617 Squadron ORB, Apr 1943–May 1945); TNA AIR 14/595 (Operations against Dams); Webster & Frankland, The Strategic Air Offensive Against Germany (HMSO); WW2Hub dossier raf-617-squadron; cross-referenced with James Holland, Dam Busters (2012).",
+    "track": [
+      {
+        "date": "1943-03-21",
+        "lng": -0.5508,
+        "lat": 53.3078,
+        "note": "21 March 1943, RAF Scampton. Formed as 'Squadron X' under Wg Cdr Guy Gibson on Avro Lancasters specially modified to carry Barnes Wallis's 'Upkeep' bouncing bomb.",
+        "source": "TNA AIR 27/2128 (No. 617 Squadron ORB, March–April 1943).",
+        "place": "RAF Scampton, Lincolnshire",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-05-16",
+        "lng": 8.0583,
+        "lat": 51.4889,
+        "note": "Night of 16/17 May 1943, Möhne Dam (Operation Chastise). 19 Lancasters launched in three waves from Scampton; Möhne breached by Flt Lt Mick Martin / Flt Lt David Maltby's wave at 00:56.",
+        "source": "TNA AIR 14/595 & AIR 27/2128 (No. 617 Squadron ORB, May 1943).",
+        "place": "Möhne Dam, Ruhr",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-05-17",
+        "lng": 9.0586,
+        "lat": 51.1836,
+        "note": "17 May 1943 (01:52), Eder Dam. Breached by Plt Off Les Knight's Upkeep mine; Sorpe Dam damaged but not breached. 8 of 19 Lancasters lost (53 aircrew killed, 3 POW); at least 1,650 killed on the ground.",
+        "source": "TNA AIR 14/595 & AIR 27/2128; Ralf Blank ground-casualty study cited in WW2Hub dossier.",
+        "place": "Eder Dam, Hesse",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-07-15",
+        "lng": 10.4222,
+        "lat": 44.6261,
+        "note": "15–25 July 1943, Northern Italy & Blida (Algeria). 12 Lancasters targeted power stations at San Polo d'Enza and Arquata Scrivia, flew on to North Africa, and bombed Leghorn (Livorno) docks on the return leg.",
+        "source": "TNA AIR 27/2128 (No. 617 Squadron ORB, July 1943).",
+        "place": "San Polo d'Enza / Northern Italy (Shuttle Raid)",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1943-09-15",
+        "lng": 7.7378,
+        "lat": 52.1386,
+        "note": "Night of 15/16 September 1943, Dortmund–Ems Canal (Operation Garlic). Low-level raid from RAF Coningsby in fog; heavy losses including CO Wg Cdr George Holden.",
+        "source": "TNA AIR 27/2128 (No. 617 Squadron ORB, Sept 1943).",
+        "place": "Ladbergen (Dortmund–Ems Canal, Op Garlic)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-01-09",
+        "lng": -0.1939,
+        "lat": 53.1322,
+        "note": "January 1944, RAF Woodhall Spa. Moved to its main base for precision low-level marking under Wg Cdr Leonard Cheshire VC and subsequent Tallboy / Grand Slam operations.",
+        "source": "TNA AIR 27/2128 (No. 617 Squadron ORB, Jan 1944).",
+        "place": "RAF Woodhall Spa, Lincolnshire",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-02-08",
+        "lng": 1.2611,
+        "lat": 45.8336,
+        "note": "Under Wg Cdr Leonard Cheshire's new low-level marking method, twelve Lancasters obliterated the German-run aero-engine plant with 12,000 lb HC bombs without a single French civilian fatality.",
+        "source": "TNA AIR 27/2128 (617 Sqn ORB, Feb 1944; https://discovery.nationalarchives.gov.uk/details/r/C2504768)",
+        "place": "Gnome-Rhône aero-engine factory, Limoges, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-06-05",
+        "lng": 0.165,
+        "lat": 49.6836,
+        "note": "Night of 5/6 June 1944, off Cap d'Antifer. Flew exact race-track orbits dropping 'Window' radar chaff to simulate a phantom invasion fleet approaching the Pas-de-Calais.",
+        "source": "TNA AIR 27/2128 (No. 617 Squadron ORB, June 1944).",
+        "place": "Cap d'Antifer (Operation Taxable)",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-06-08",
+        "lng": -0.0789,
+        "lat": 47.2597,
+        "note": "Night of 8/9 June 1944, Saumur. First operational use of Barnes Wallis's 12,000 lb Tallboy earthquake bomb, collapsing the Loire railway tunnel and delaying 2nd SS Panzer Division.",
+        "source": "TNA AIR 27/2128 (No. 617 Squadron ORB, June 1944); Webster & Frankland (HMSO).",
+        "place": "Saumur Railway Tunnel",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-06-14",
+        "lng": 0.1079,
+        "lat": 49.4944,
+        "note": "First daylight Bomber Command raid since 1943; 617 Squadron dropped Tallboys directly onto the reinforced-concrete E-boat pens at Le Havre, piercing the roof and sinking numerous German torpedo boats.",
+        "source": "TNA AIR 27/2128 (617 Sqn ORB, 14 June 1944; https://discovery.nationalarchives.gov.uk/details/r/C2504768)",
+        "place": "Le Havre E-boat pens, Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-07-06",
+        "lng": 2.2439,
+        "lat": 50.7056,
+        "note": "Struck the massive reinforced concrete V-2 rocket dome at Wizernes with Tallboy bombs, undermining its foundations and forcing the Germans to abandon the site.",
+        "source": "TNA AIR 27/2128 (617 Sqn ORB, July 1944; https://discovery.nationalarchives.gov.uk/details/r/C2504768)",
+        "place": "Wizernes (La Coupole) V-2 bunker, Pas-de-Calais, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-08-27",
+        "lng": -4.4861,
+        "lat": 48.3833,
+        "note": "Dropped Tallboy bombs through the thick reinforced concrete roof of the Brest U-boat pens during the Allied siege of the port.",
+        "source": "TNA AIR 27/2128 (617 Sqn ORB, Aug 1944; https://discovery.nationalarchives.gov.uk/details/r/C2504768)",
+        "place": "Brest U-boat pens, Brittany, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-15",
+        "lng": 23.0289,
+        "lat": 69.9367,
+        "note": "15 September 1944, Kåfjord, Norway. Staging from Yagodnik near Archangel (USSR) with No. IX Squadron, scored a Tallboy hit on Tirpitz's forecastle, rendering her unseaworthy.",
+        "source": "TNA AIR 27/2128 (No. 617 Squadron ORB, Sept 1944).",
+        "place": "Kåfjord, Alta (Operation Paravane)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-23",
+        "lng": 7.7378,
+        "lat": 52.1386,
+        "note": "Night of 23/24 September 1944, Ladbergen. Tallboy bombs breached the Dortmund–Ems Canal embankments, draining six miles of canal.",
+        "source": "TNA AIR 27/2128 (No. 617 Squadron ORB, Sept 1944).",
+        "place": "Ladbergen (Dortmund–Ems Canal Breach)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-11-12",
+        "lng": 18.8078,
+        "lat": 69.6469,
+        "note": "12 November 1944, off Tromsø. Operating from RAF Lossiemouth with No. IX Squadron under Wg Cdr J. B. 'Willie' Tait, hit Tirpitz with Tallboys; she suffered a magazine explosion and capsized.",
+        "source": "TNA AIR 27/2128 (No. 617 Squadron ORB, Nov 1944); Roskill, The War at Sea, vol. III.",
+        "place": "Håkøya, Tromsø (Operation Catechism)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-03-14",
+        "lng": 8.5453,
+        "lat": 52.0631,
+        "note": "14 March 1945, Bielefeld viaduct. First operational drop of the 22,000 lb Grand Slam bomb (by Sqn Ldr C. C. Calder), collapsing over 100 yards of the railway viaduct.",
+        "source": "TNA AIR 27/2128 (No. 617 Squadron ORB, March 1945); Webster & Frankland (HMSO).",
+        "place": "Bielefeld (Schildesche Viaduct)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-25",
+        "lng": 13.0419,
+        "lat": 47.6331,
+        "note": "25 April 1945, Berchtesgaden. Final wartime operational sortie of No. 617 Squadron, bombing the Berghof complex and SS barracks.",
+        "source": "TNA AIR 27/2128 (No. 617 Squadron ORB, April 1945).",
+        "place": "Obersalzberg (Berchtesgaden)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "us-100th-bg",
+    "name": "100th Bombardment Group USAAF (\"Bloody Hundredth\")",
+    "abbr": "100 BG",
+    "nation": "United States",
+    "side": "allied",
+    "echelon": "regiment",
+    "parent": "13th Combat Bombardment Wing, 3rd Air Division, US Eighth Air Force",
+    "theater": "nw-europe",
+    "source": "AFHRA Microfilm Roll B0203–B0207 (100th Bombardment Group Heavy Histories & Mission Reports, 1943–1945); 100th Bomb Group Foundation Archive; Donald L. Miller, Masters of the Air",
+    "track": [
+      {
+        "date": "1943-06-09",
+        "lng": 1.2139,
+        "lat": 52.3711,
+        "note": "100th Bombardment Group (Heavy) arrives at its permanent East Anglian airfield with B-17F Flying Fortresses of the 349th, 350th, 351st and 418th Bomb Squadrons.",
+        "source": "AFHRA Roll B0203 (100th BG History, Jun 1943); 100th Bomb Group Foundation",
+        "place": "RAF Thorpe Abbotts (Station 139), Norfolk, United Kingdom",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-06-25",
+        "lng": 8.8017,
+        "lat": 53.0793,
+        "note": "Flies its debut combat mission targeting U-boat yards at Bremen; three B-17Fs are lost to Luftwaffe fighters and flak on the group's first sortie.",
+        "source": "AFHRA Roll B0203 (100th BG Mission #1 Report, 25 Jun 1943)",
+        "place": "Bremen, Germany (First combat mission)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-08-17",
+        "lng": 12.1016,
+        "lat": 49.0134,
+        "note": "Flies the famed Schweinfurt–Regensburg double strike, bombing the Messerschmitt factory at Regensburg before crossing the Alps to Telergma, Algeria; nine of 21 100th BG aircraft are shot down, earning the group's first Distinguished Unit Citation.",
+        "source": "AFHRA Roll B0203 (100th BG Mission Report, 17 Aug 1943); Craven & Cate, Vol. II",
+        "place": "Regensburg (Messerschmitt Bf 109 works) & North Africa shuttle, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-09-03",
+        "lng": 2.2389,
+        "lat": 48.8333,
+        "note": "Strikes industrial and airfield targets near Paris under heavy Luftwaffe interception, followed three days later by another costly mission to Stuttgart.",
+        "source": "AFHRA Roll B0204 (100th BG Mission Reports, Sep 1943)",
+        "place": "Paris (Renault works) and Romilly-sur-Seine, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-10-08",
+        "lng": 8.8017,
+        "lat": 53.0793,
+        "note": "Loses seven B-17s—including Maj Gale 'Buck' Cleven's aircraft—during intense Luftwaffe rocket and cannon attacks over Bremen at the start of 'Black Week'.",
+        "source": "AFHRA Roll B0204 (100th BG Mission Report, 8 Oct 1943); 100th Bomb Group Foundation",
+        "place": "Bremen (Second major raid), Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-10-10",
+        "lng": 7.6261,
+        "lat": 51.9607,
+        "note": "The group's darkest day: of 13 B-17s that cross the enemy coast to bomb Münster, 12 are shot down (including Maj John 'Bucky' Egan); only Lt Robert 'Rosie' Rosenthal's crippled B-17 Royal Flush makes it back to Thorpe Abbotts.",
+        "source": "AFHRA Roll B0204 (100th BG Mission Report, 10 Oct 1943); Craven & Cate, Vol. II",
+        "place": "Münster marshalling yards, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-03-04",
+        "lng": 13.405,
+        "lat": 52.52,
+        "note": "Despite severe weather that turns back the rest of Eighth Air Force, the 13th Combat Wing led by the 100th BG presses through to bomb Berlin, earning a second Distinguished Unit Citation.",
+        "source": "AFHRA Roll B0205 (100th BG Mission Report, 4 Mar 1944); Craven & Cate, Vol. III",
+        "place": "Berlin (First USAAF daylight raid on the German capital), Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-03-06",
+        "lng": 13.405,
+        "lat": 52.52,
+        "note": "Suffers its single heaviest loss of the war—15 B-17s shot down in a single mission—during the first full-scale Eighth Air Force daylight assault on Berlin.",
+        "source": "AFHRA Roll B0205 (100th BG Mission Report, 6 Mar 1944); Craven & Cate, Vol. III",
+        "place": "Berlin (Erkner and industrial districts), Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-06-06",
+        "lng": -0.37,
+        "lat": 49.3,
+        "note": "Flies multiple tactical support sorties bombing German coastal fortifications and transport junctions behind the D-Day invasion beaches.",
+        "source": "AFHRA Roll B0205 (100th BG Mission Reports, 6 Jun 1944)",
+        "place": "Normandy coastal defences (Operation Overlord), France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-06-21",
+        "lng": 13.8667,
+        "lat": 51.45,
+        "note": "Bombs the Ruhland synthetic fuel plant south of Berlin and continues east to Soviet bases at Poltava, where a German night raid destroys dozens of parked American B-17s on the ground.",
+        "source": "AFHRA Roll B0205 (100th BG Mission Report, 21 Jun 1944); Craven & Cate, Vol. III",
+        "place": "Ruhland synthetic oil plant & Poltava shuttle (Operation Frantic), Germany/Ukraine",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-09-11",
+        "lng": 11.9928,
+        "lat": 51.3547,
+        "note": "During the autumn Oil Plan campaign into Germany's heaviest flak concentrations around Merseburg and Ruhland, the 100th BG loses 11 B-17s on 11 September (Ruhland) and endures relentless 88mm and 128mm flak.",
+        "source": "AFHRA Roll B0206 (100th BG Mission Reports, Sep–Nov 1944); Craven & Cate, Vol. III",
+        "place": "Merseburg / Ruhland synthetic oil offensive, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-02-03",
+        "lng": 13.405,
+        "lat": 52.52,
+        "note": "Lt-Col Robert Rosenthal leads the 3rd Air Division over Berlin; his B-17 is fatally hit by flak over the target and he bails out into Soviet-held territory before returning to England.",
+        "source": "AFHRA Roll B0207 (100th BG Mission Report, 3 Feb 1945); 100th Bomb Group Foundation",
+        "place": "Berlin (1,000-bomber raid on railway & government district), Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-20",
+        "lng": 13.2369,
+        "lat": 52.7544,
+        "note": "Flies its 306th and final combat mission of the Second World War from Thorpe Abbotts, finishing with 19,257 tons of bombs dropped and 177 B-17s lost in combat.",
+        "source": "AFHRA Roll B0207 (100th BG Mission #306 Report, 20 Apr 1945); 100th Bomb Group Foundation",
+        "place": "Oranienburg and Brandenburg marshalling yards (Final combat mission), Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "uk-no4-commando",
+    "name": "No. 4 Commando",
+    "abbr": "4 CDO",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "battalion",
+    "parent": "Special Service Brigade / 1st Special Service Brigade / 4th Special Service Brigade",
+    "theater": "nw-europe",
+    "source": "TNA DEFE 2/10–17 & DEFE 2/546 (Combined Operations HQ & No. 4 Commando War Diaries, 1941–1945); TNA WO 218/74–78; J. Durnford-Slater, Commando (1953)",
+    "track": [
+      {
+        "date": "1940-07-17",
+        "lng": -2.4544,
+        "lat": 50.6144,
+        "note": "No. 4 Commando is formally raised from volunteers of Southern Command under Lt-Col Charles Vaughan, beginning intensive cliff-assault, nocturnal navigation, and amphibious training.",
+        "source": "TNA WO 218/74 (No. 4 Commando War Diary, Jul 1940); TNA DEFE 2/10",
+        "place": "Weymouth, Dorset, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-03-04",
+        "lng": 14.5683,
+        "lat": 68.2342,
+        "note": "In Operation Claymore, No. 4 Commando lands with No. 3 Commando and Norwegian guides, destroying fish-oil factories, burning 800,000 gallons of oil, sinking merchant vessels, and capturing 216 German prisoners and Enigma cipher material.",
+        "source": "TNA DEFE 2/143 (Operation Claymore Report, Mar 1941); TNA WO 218/74",
+        "place": "Svolvær, Lofoten Islands, Norway",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1942-04-22",
+        "lng": 1.5736,
+        "lat": 50.6317,
+        "note": "Conducts Operation Abercrombie, a two-hour night reconnaissance raid onto the Pas-de-Calais coast alongside Canadian troops to test German beach defences and patrol discipline.",
+        "source": "TNA DEFE 2/106 (Operation Abercrombie Report, Apr 1942)",
+        "place": "Hardelot, Pas-de-Calais, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1942-08-19",
+        "lng": 0.9925,
+        "lat": 49.9056,
+        "note": "During Operation Jubilee, Lt-Col Lord Lovat's two assault groups outflank and destroy all six 150mm guns of Coastal Battery 813 in a textbook bayonet charge; Capt Patrick Porteous earns the Victoria Cross.",
+        "source": "TNA DEFE 2/331 (Operation Jubilee — No. 4 Commando Report, Aug 1942); London Gazette 2 Oct 1942",
+        "place": "Varengeville-sur-Mer ('Hess' Battery), Dieppe, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-06-06",
+        "lng": -0.2586,
+        "lat": 49.2819,
+        "note": "Lands on Queen Red sector with 177 Free French commandos of 1er BFMC; fights through street strongpoints to clear the fortified Ouistreham Casino and German coastal battery before marching inland to the Orne bridges.",
+        "source": "TNA WO 218/76 (No. 4 Commando War Diary, Jun 1944); L. F. Ellis, Victory in the West, Vol. I",
+        "place": "Sword Beach (La Brèche d'Hermanville) and Ouistreham, Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-06-07",
+        "lng": -0.2336,
+        "lat": 49.2519,
+        "note": "Moves east of the River Orne to bolster the 6th Airborne Division's eastern perimeter, digging slit trenches in orchards under relentless German mortar and 21st Panzer Division counter-attacks.",
+        "source": "TNA WO 218/76 (No. 4 Commando War Diary, Jun 1944)",
+        "place": "Hauger and Amfreville, Orne Bridgehead, Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-06-10",
+        "lng": -0.2258,
+        "lat": 49.2406,
+        "note": "Repels heavy German infantry and armoured thrusts aimed at breaking into Ranville and cutting the Pegasus Bridge lifeline, holding the ridge line despite mounting casualties.",
+        "source": "TNA WO 218/76 (No. 4 Commando War Diary, Jun 1944); L. F. Ellis, Victory in the West, Vol. I",
+        "place": "Bréville-les-Monts Ridge, Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-08-19",
+        "lng": -0.0444,
+        "lat": 49.2319,
+        "note": "Breaks out of the Orne bridgehead in Operation Paddle, advancing rapidly across flooded Dives marshes and German minefields toward the Pays d'Auge.",
+        "source": "TNA WO 218/76 (No. 4 Commando War Diary, Aug 1944)",
+        "place": "Dozulé and the River Dives, Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-08-25",
+        "lng": 0.5139,
+        "lat": 49.3544,
+        "note": "Completes an eighty-three-day Normandy campaign by reaching the River Risle approaches to the Seine before rotating back to the coast to prepare for amphibious operations in the Scheldt.",
+        "source": "TNA WO 218/76 (No. 4 Commando War Diary, Aug 1944)",
+        "place": "Pont-Audemer and the River Risle, Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-11-01",
+        "lng": 3.5736,
+        "lat": 51.4425,
+        "note": "Launches Operation Infatuate I across the Scheldt from Breskens in Assault Landing Craft, seizing Uncle Beach and the Oranjemolen windmill under intense coastal fire before pushing into the harbour streets.",
+        "source": "TNA DEFE 2/546 & WO 218/77 (Operation Infatuate Report, Nov 1944); L. F. Ellis, Victory in the West, Vol. II",
+        "place": "Vlissingen (Flushing, Uncle Beach), Walcheren Island, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-11-03",
+        "lng": 3.5681,
+        "lat": 51.4461,
+        "note": "Supports 4th King's Own Scottish Borderers and clears the seafront strongpoints, forcing the surrender of German garrison commander Oberst Reinhardt at the Hotel Britannia and opening the Scheldt estuary to Allied shipping.",
+        "source": "TNA WO 218/77 (No. 4 Commando War Diary, Nov 1944)",
+        "place": "Hotel Britannia, Vlissingen, Walcheren Island, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-01-16",
+        "lng": 3.77,
+        "lat": 51.575,
+        "note": "Conducts nocturnal canoe and boat patrols along the ice-fringed islands of Zeeland and the Lower Maas, pinning down German marine garrisons on Schouwen-Duiveland.",
+        "source": "TNA WO 218/78 (No. 4 Commando War Diary, Jan 1945)",
+        "place": "North Beveland and the River Maas, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-05-08",
+        "lng": 10.6866,
+        "lat": 53.8655,
+        "note": "Enters northern Germany for VE Day occupation duties, disarming surrendered German naval and coastal formations across Schleswig-Holstein before disbandment in late 1945.",
+        "source": "TNA WO 218/78 (No. 4 Commando War Diary, May 1945)",
+        "place": "Lübeck and Schleswig-Holstein, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "uk-1-sas",
+    "name": "1st Special Air Service Regiment (SAS)",
+    "abbr": "1 SAS",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "regiment",
+    "parent": "Middle East Command / Special Air Service Brigade (1st Airborne Corps)",
+    "theater": "nw-europe",
+    "source": "TNA WO 218/174–198 (L Detachment, 1 SAS & Special Raiding Squadron War Diaries, 1941–1945); TNA HS 6 & WO 201/722; M. Mortimer, The SAS in World War II",
+    "track": [
+      {
+        "date": "1941-07-24",
+        "lng": 32.4958,
+        "lat": 30.2647,
+        "note": "L Detachment, Special Air Service Brigade establishes its desert training camp beside the Suez Canal, drilling volunteers in night marches, demolition, and improvised parachute jumping.",
+        "source": "TNA WO 218/174 (L Detachment SAS War Diary, Jul 1941)",
+        "place": "Kabrit, Great Bitter Lake, Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-11-16",
+        "lng": 23.3067,
+        "lat": 32.1603,
+        "note": "First operational parachute drop ahead of Operation Crusader is scattered by gale-force winds and sandstorms; heavy losses prompt Stirling to adopt Long Range Desert Group overland insertion.",
+        "source": "TNA WO 201/722 (Operation Squatter Report, Nov 1941)",
+        "place": "Gazala and Tmimi Airfields, Cyrenaica, Libya",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-12-14",
+        "lng": 16.05,
+        "lat": 31.1833,
+        "note": "Lt Paddy Mayne's patrol slips onto the Axis airfield on foot after dark, placing Lewes bombs on dispersed aircraft and destroying 24 enemy planes and a fuel dump without losing a man.",
+        "source": "TNA WO 218/174 (SAS Operations Log, Dec 1941)",
+        "place": "Wadi Tamet Airfield, Tripolitania, Libya",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-12-21",
+        "lng": 20.2263,
+        "lat": 30.7554,
+        "note": "A second LRDG-inserted SAS raid strikes Agedabia landing ground, destroying 37 parked Axis aircraft in a single night and demonstrating the strategic leverage of small raiding detachments.",
+        "source": "TNA WO 218/174 (SAS Operations Log, Dec 1941)",
+        "place": "Agedabia Airfield, Cyrenaica, Libya",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-07-26",
+        "lng": 27.6467,
+        "lat": 31.1833,
+        "note": "Eighteen stripped-down SAS jeeps mounting twin Vickers K machine guns charge straight down the runway at night in V-formation, destroying or damaging around 37 Luftwaffe aircraft including Ju 52 transports.",
+        "source": "TNA WO 201/722 & WO 218/175 (Sidi Haneish Raid Report, Jul 1942)",
+        "place": "Sidi Haneish Airfield (LG-12), Western Desert, Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1943-01-24",
+        "lng": 10.0982,
+        "lat": 33.8815,
+        "note": "Conducts deep desert reconnaissance behind Rommel's Mareth Line to link Eighth Army with US forces in Tunisia; Lt-Col David Stirling is captured by German special anti-SAS units on 27 January.",
+        "source": "TNA WO 218/176 (1 SAS War Diary, Jan 1943)",
+        "place": "Gabès Gap (Wadi el-Akarit), Tunisia",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1943-07-10",
+        "lng": 15.335,
+        "lat": 37.0017,
+        "note": "Reorganised as the Special Raiding Squadron under Maj Paddy Mayne, assaults the coastal battery on the Maddalena peninsula in Operation Husky, silencing Italian heavy guns before dawn.",
+        "source": "TNA WO 218/177 (Special Raiding Squadron War Diary, Jul 1943)",
+        "place": "Capo Murro di Porco, Syracuse, Sicily, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1943-10-03",
+        "lng": 14.9969,
+        "lat": 42.0025,
+        "note": "Lands amphibiously behind German lines alongside No. 3 Commando to capture Termoli port, then fights a desperate three-day defensive action against 16th Panzer Division counter-attacks.",
+        "source": "TNA WO 218/177 (Special Raiding Squadron War Diary, Oct 1943)",
+        "place": "Termoli, Molise, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-06-06",
+        "lng": 3.9333,
+        "lat": 47.065,
+        "note": "A Squadron, 1 SAS parachutes into central France on Operation Houndsworth to organise Maquis resistance, cut rail links between Lyon and Paris, and ambush German reinforcements bound for Normandy.",
+        "source": "TNA WO 218/189 (Operation Houndsworth Report, Jun–Sep 1944)",
+        "place": "Morvan Hills (Château-Chinon), Burgundy, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-07-28",
+        "lng": 4.8706,
+        "lat": 46.6425,
+        "note": "Air-dropped armoured jeeps enable Houndsworth patrols to range widely across Burgundy, attacking German road convoys along the Saône valley and directing Allied fighter-bomber strikes.",
+        "source": "TNA WO 218/189 (Operation Houndsworth Report, Jul 1944)",
+        "place": "Sennecey-le-Grand and Dijon approaches, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-08-29",
+        "lng": 7.0333,
+        "lat": 48.4333,
+        "note": "Operation Loyton drops into the forested Vosges behind German lines; facing heavy German troop concentrations and winter-like rain, patrols endure severe losses and SS executions of captured SAS prisoners.",
+        "source": "TNA WO 218/191 (Operation Loyton Report, Aug–Oct 1944)",
+        "place": "Vosges Mountains (Moussey), France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-03-25",
+        "lng": 6.5014,
+        "lat": 51.6819,
+        "note": "In Operation Archway, composite 1 and 2 SAS armoured jeep squadrons cross the Rhine in the wake of Operation Plunder to screen ahead of British armoured divisions advancing across Westphalia.",
+        "source": "TNA WO 218/196 (Operation Archway War Diary, Mar–May 1945)",
+        "place": "Bislich and the Lower Rhine, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-15",
+        "lng": 9.9078,
+        "lat": 52.7589,
+        "note": "SAS jeep patrols operating ahead of British 11th Armoured Division enter the Bergen-Belsen area as the camp is uncovered, before pushing north-east across the Elbe toward the Baltic.",
+        "source": "TNA WO 218/196 (Operation Archway War Diary, Apr 1945); IWM Archives",
+        "place": "Bergen-Belsen and the Aller River, Lower Saxony, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "raf-303-squadron",
+    "name": "No. 303 (Kościuszko) Polish Fighter Squadron RAF",
+    "abbr": "303 SQN",
+    "nation": "Poland",
+    "side": "allied",
+    "echelon": "regiment",
+    "parent": "No. 11 Group / No. 12 Group / No. 133 Wing, RAF Fighter Command & 2nd Tactical Air Force",
+    "theater": "nw-europe",
+    "source": "TNA AIR 27/1663–1668 (No. 303 Squadron Operations Record Book, 1940–1945); Polish Institute and Sikorski Museum (PISM) Air Force Archives; J. Cynk, The Polish Air Force at War",
+    "track": [
+      {
+        "date": "1940-08-02",
+        "lng": -0.4183,
+        "lat": 51.553,
+        "note": "No. 303 (Kościuszko) Polish Fighter Squadron is officially formed at RAF Northolt within No. 11 Group, equipping with Hawker Hurricane Mk I fighters.",
+        "source": "TNA AIR 27/1663 (No. 303 Squadron ORB, Aug 1940)",
+        "place": "RAF Northolt, Middlesex, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-08-30",
+        "lng": -0.336,
+        "lat": 51.752,
+        "note": "During a training interception exercise, F/O Ludwik Paszkiewicz breaks formation to engage a German raid and shoots down a Messerschmitt Bf 110; Fighter Command declares 303 Squadron operational the next morning.",
+        "source": "TNA AIR 27/1663 (No. 303 Squadron ORB, 30 Aug 1940); TNA AIR 50/115",
+        "place": "St Albans / Northolt Sector, Hertfordshire, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-08-31",
+        "lng": 0.0328,
+        "lat": 51.3308,
+        "note": "First operational scramble from Northolt; squadron engaged Bf 109s escorting Do 17 bombers over Kent, claiming four Bf 109s destroyed without loss.",
+        "source": "TNA AIR 27/1663 (No. 303 Sqn ORB, 31 Aug 1940)",
+        "place": "Biggin Hill – Maidstone sector, Kent",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-09-07",
+        "lng": 0.2833,
+        "lat": 51.495,
+        "note": "On 'Black Saturday', as the Luftwaffe switches to mass daylight raids on London, 303 Squadron tears into incoming Do 17 and Bf 109 formations, claiming 14 enemy aircraft destroyed in a single afternoon.",
+        "source": "TNA AIR 27/1663 (No. 303 Squadron ORB, 7 Sep 1940)",
+        "place": "Thames Estuary and East London, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-09-15",
+        "lng": 0.0328,
+        "lat": 51.3308,
+        "note": "On Battle of Britain Day, flies intensive defensive sorties over Kent and southern London, claiming 15 victories; by 11 October the squadron leads all Fighter Command units with 126 claimed kills.",
+        "source": "TNA AIR 27/1663 (No. 303 Squadron ORB, 15 Sep 1940)",
+        "place": "Biggin Hill and Kent Approaches, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-10-11",
+        "lng": -0.4333,
+        "lat": 53.8786,
+        "note": "Withdrawn north to No. 12 Group for rest, pilot replacement, and coastal convoy patrols after six exhausting weeks of continuous combat over south-east England.",
+        "source": "TNA AIR 27/1663 (No. 303 Squadron ORB, Oct 1940)",
+        "place": "RAF Leconfield, East Riding of Yorkshire, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-01-22",
+        "lng": -0.4183,
+        "lat": 51.553,
+        "note": "Returns to No. 11 Group and converts to Supermarine Spitfire Mk IIAs, launching offensive Rhubarb and Circus sweeps over occupied northern France.",
+        "source": "TNA AIR 27/1664 (No. 303 Squadron ORB, Jan–Apr 1941)",
+        "place": "RAF Northolt (Circus Fighter Sweeps), England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-06-22",
+        "lng": 2.2522,
+        "lat": 50.7501,
+        "note": "Operating as part of the 1st Polish Fighter Wing, escorts RAF Blenheim bombers against Luftwaffe airfields around Saint-Omer and engages JG 26 Focke-Wulf and Messerschmitt interceptors.",
+        "source": "TNA AIR 27/1664 (No. 303 Squadron ORB, Jun 1941)",
+        "place": "Saint-Omer and Pas-de-Calais, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1942-08-19",
+        "lng": 1.0775,
+        "lat": 49.9229,
+        "note": "Flying Spitfire Mk Vbs under Sqn Ldr Jan Zumbach during Operation Jubilee, flies four intense air-cover sorties over the landing beaches, claiming 9 Luftwaffe aircraft for the loss of one pilot.",
+        "source": "TNA AIR 27/1665 (No. 303 Squadron ORB, 19 Aug 1942)",
+        "place": "Dieppe, Seine-Inférieure, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-06-06",
+        "lng": -0.4,
+        "lat": 49.35,
+        "note": "Flies continuous low-level air-superiority patrols over the D-Day assault anchorages and beachheads in Spitfire Mk Vbs as part of Air Defence of Great Britain.",
+        "source": "TNA AIR 27/1667 (No. 303 Squadron ORB, Jun 1944)",
+        "place": "Normandy Beachhead (from RAF Horne, Surrey), France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-07-19",
+        "lng": -0.7592,
+        "lat": 50.8594,
+        "note": "Re-equips with high-performance Spitfire Mk IXs and deploys to the south coast on Anti-Diver patrols to intercept V-1 flying bombs crossing the English Channel.",
+        "source": "TNA AIR 27/1667 (No. 303 Squadron ORB, Jul 1944)",
+        "place": "RAF Westhampnett (Anti-Diver V-1 Patrols), Sussex, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-08-10",
+        "lng": 1.3575,
+        "lat": 52.7553,
+        "note": "Moves to East Anglia for long-range daylight bomber escorts, armed reconnaissance over the Netherlands, and attacks on German V-2 rocket launch areas.",
+        "source": "TNA AIR 27/1667 (No. 303 Squadron ORB, Aug–Dec 1944)",
+        "place": "RAF Coltishall, Norfolk, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-03",
+        "lng": 0.4494,
+        "lat": 51.895,
+        "note": "Converts to North American Mustang Mk IV (P-51D) long-range escort fighters, joining No. 133 Wing for deep-penetration missions across Germany.",
+        "source": "TNA AIR 27/1668 (No. 303 Squadron ORB, Apr 1945)",
+        "place": "RAF Andrews Field, Essex, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-25",
+        "lng": 13.0044,
+        "lat": 47.6303,
+        "note": "Flies the squadron's final operational sortie of the Second World War, escorting 255 RAF Bomber Command Lancasters on the daylight raid against the Obersalzberg complex.",
+        "source": "TNA AIR 27/1668 (No. 303 Squadron ORB, 25 Apr 1945)",
+        "place": "Berchtesgaden Escort Mission (from Andrews Field), Bavaria, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "uk-no10-commando",
+    "name": "No. 10 (Inter-Allied) Commando",
+    "abbr": "10 (IA) CDO",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "battalion",
+    "parent": "Special Service Brigade / 4th Special Service Brigade",
+    "theater": "nw-europe",
+    "source": "TNA DEFE 2/39–46 & WO 218/79–84 (No. 10 (Inter-Allied) Commando War Diaries, 1942–1945); I. Dear, Ten Commando (1987); N. van der Bijl, No. 10 (Inter-Allied) Commando 1942–45 (2006)",
+    "track": [
+      {
+        "date": "1942-07-02",
+        "lng": -4.1089,
+        "lat": 52.8601,
+        "note": "No. 10 (Inter-Allied) Commando is formally raised under Lt-Col Dudley Lister, drawing together French, Dutch, Belgian, Norwegian, Polish, and anti-Nazi German-speaking volunteers.",
+        "source": "TNA WO 218/79 (No. 10 (IA) Commando War Diary, Jul 1942); TNA DEFE 2/39",
+        "place": "Harlech and Criccieth, Gwynedd, Wales",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1942-08-19",
+        "lng": 1.0775,
+        "lat": 49.9229,
+        "note": "Men of No. 3 Troop ('X Troop') and Free French volunteers go ashore during Operation Jubilee to seize German intelligence files and interrogate prisoners under heavy coastal fire.",
+        "source": "TNA DEFE 2/328 (Operation Jubilee Reports); TNA WO 218/79",
+        "place": "Dieppe and Varengeville-sur-Mer, Normandy, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-05-15",
+        "lng": 0.2905,
+        "lat": 50.7684,
+        "note": "Unit headquarters and European troops redeploy to Eastbourne on the Sussex coast for intensive cliff-scaling, street-fighting, and small-boat cross-Channel raiding rehearsals.",
+        "source": "TNA WO 218/80 (No. 10 (IA) Commando War Diary, May 1943)",
+        "place": "Eastbourne, East Sussex, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-11-28",
+        "lng": 14.4333,
+        "lat": 42.1667,
+        "note": "No. 4 (Belgian) Troop and No. 6 (Polish) Troop deploy to the Eighth Army front in Italy, conducting aggressive night patrols and seizing Pescopennataro in mountain winter conditions.",
+        "source": "TNA WO 218/81 (No. 10 (IA) Commando Italy Detachment Reports, Nov–Dec 1943)",
+        "place": "Sangro River Sector, Abruzzo, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1943-12-25",
+        "lng": -2.3617,
+        "lat": 49.4333,
+        "note": "French and X Troop detachments execute nocturnal Operation Hardtack reconnaissance raids on the Channel Islands and northern French coast to inspect beach obstacles and defences.",
+        "source": "TNA DEFE 2/46 (Operation Hardtack Reports, Dec 1943)",
+        "place": "Sark and French Channel Coast (Operation Hardtack)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-06-06",
+        "lng": -0.2583,
+        "lat": 49.2861,
+        "note": "Troops 1 and 8 (Free French) storm Ouistreham alongside No. 4 Commando while X Troop detachments land across Sword, Juno, and Gold to capture German orders and interrogate prisoners.",
+        "source": "TNA WO 218/82 (No. 10 (IA) Commando War Diary, Jun 1944); TNA DEFE 2/431",
+        "place": "Sword Beach and Ouistreham, Calvados, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-06-12",
+        "lng": -0.2333,
+        "lat": 49.2486,
+        "note": "French and X Troop elements hold the eastern shoulder of the Orne bridgehead under sustained mortar and sniper fire, using German-speaking scouts to probe enemy lines at night.",
+        "source": "TNA WO 218/82 (No. 10 (IA) Commando War Diary, Jun 1944)",
+        "place": "Amfreville and Bréville-les-Monts, Orne Bridgehead, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-08-21",
+        "lng": -0.0444,
+        "lat": 49.2331,
+        "note": "Following the Normandy breakout, Belgian, French, and X Troop detachments push eastwards with 1st and 4th Special Service Brigades towards the Seine estuary.",
+        "source": "TNA WO 218/82 (No. 10 (IA) Commando War Diary, Aug 1944)",
+        "place": "Dozulé and Pont-l'Évêque, Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-11-01",
+        "lng": 3.4408,
+        "lat": 51.5289,
+        "note": "In Operation Infatuate II, No. 4 (Belgian), No. 5 (Norwegian), and X Troop land through the flooded dyke gap at Westkapelle, storming coastal batteries and clearing Domburg in fierce fighting.",
+        "source": "TNA WO 218/83 (No. 10 (IA) Commando War Diary, Nov 1944); TNA DEFE 2/548",
+        "place": "Westkapelle, Walcheren Island, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-11-08",
+        "lng": 3.6114,
+        "lat": 51.5794,
+        "note": "Inter-Allied troops complete the clearance of northern Walcheren, accepting the surrender of the last German coastal garrisons and securing the Scheldt approaches to Antwerp.",
+        "source": "TNA WO 218/83 (No. 10 (IA) Commando War Diary, Nov 1944)",
+        "place": "Vrouwenpolder, Walcheren Island, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-01-13",
+        "lng": 4.9481,
+        "lat": 51.7164,
+        "note": "No. 5 (Norwegian) Troop and attached French commandos assault the heavily fortified German bridgehead on the south bank of the Bergsche Maas in freezing snow and mud.",
+        "source": "TNA WO 218/84 (No. 10 (IA) Commando War Diary, Jan 1945)",
+        "place": "Kapelsche Veer, North Brabant, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-03-24",
+        "lng": 6.6172,
+        "lat": 51.6586,
+        "note": "X Troop and attached Inter-Allied specialists cross the Rhine with 1st Commando Brigade during Operation Plunder, capturing Wesel and screening the advance into Westphalia.",
+        "source": "TNA WO 218/84 (No. 10 (IA) Commando War Diary, Mar 1945)",
+        "place": "Wesel, North Rhine-Westphalia, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-06",
+        "lng": 8.0472,
+        "lat": 52.2799,
+        "note": "Detached X Troop and Norwegian teams fight across the Weser and Aller rivers, exploiting their language skills to unearth German intelligence archives and locate Nazi officials before VE Day.",
+        "source": "TNA WO 218/84 (No. 10 (IA) Commando War Diary, Apr 1945)",
+        "place": "Osnabrück and the Aller River, Lower Saxony, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "ca-2nd-canadian-div",
+    "name": "2nd Canadian Infantry Division",
+    "abbr": "2 CDN DIV",
+    "nation": "Canada",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "II Canadian Corps / First Canadian Army",
+    "theater": "nw-europe",
+    "source": "LAC RG 24, Vols. 13734–13748 (2nd Canadian Infantry Division HQ War Diaries, 1939–1945); C. P. Stacey, Official History of the Canadian Army in the Second World War, Vol. I & III (Queen's Printer, 1955–1960)",
+    "track": [
+      {
+        "date": "1939-09-01",
+        "lng": -75.6972,
+        "lat": 45.4215,
+        "note": "The 2nd Canadian Infantry Division is authorised for active service, drawing its 4th, 5th, and 6th Infantry Brigades from militia regiments across Canada.",
+        "source": "LAC RG 24, Vol. 13734 (2nd Canadian Division Mobilisation Files, Sep 1939)",
+        "place": "Ottawa and Regional Mobilisation Centres, Canada",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-08-01",
+        "lng": -0.7611,
+        "lat": 51.2484,
+        "note": "Following transatlantic convoys from Halifax, the division concentrates in Aldershot to join Canadian Corps home-defence duties and intensive field training.",
+        "source": "LAC RG 24, Vol. 13735 (2nd Canadian Division War Diary, Aug 1940)",
+        "place": "Aldershot, Hampshire, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1942-08-19",
+        "lng": 1.0775,
+        "lat": 49.9229,
+        "note": "In Operation Jubilee, 4th and 6th Brigades suffer devastating casualties against cliffs and seawall fortifications; Lt-Col Charles Merritt and Capt John Foote earn Victoria Crosses.",
+        "source": "LAC RG 24, Vol. 13738 (2nd Canadian Division Operation Jubilee Report, Aug 1942)",
+        "place": "Dieppe, Puys, and Pourville, Seine-Maritime, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-07-07",
+        "lng": -0.4578,
+        "lat": 49.3333,
+        "note": "Fully rebuilt, 2nd Canadian Infantry Division crosses to Normandy and concentrates north-west of Caen under II Canadian Corps.",
+        "source": "LAC RG 24, Vol. 13742 (2nd Canadian Division War Diary, Jul 1944)",
+        "place": "Courseulles-sur-Mer (Juno Sector), Calvados, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-07-18",
+        "lng": -0.36,
+        "lat": 49.17,
+        "note": "Launching Operation Atlantic across the River Orne, the division clears the southern industrial suburbs of Caen and pushes south towards Verrières Ridge.",
+        "source": "LAC RG 24, Vol. 13742 (2nd Canadian Division War Diary, Jul 1944)",
+        "place": "Vaucelles and Louvigny, Caen, Calvados, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-07-25",
+        "lng": -0.3667,
+        "lat": 49.1167,
+        "note": "In Operation Spring, the division launches costly attacks against deeply entrenched 1st SS and 9th SS Panzer positions; the Black Watch suffers catastrophic losses on the open ridge.",
+        "source": "LAC RG 24, Vol. 13742 (2nd Canadian Division War Diary, Jul 1944)",
+        "place": "Verrières Ridge and Saint-Martin-de-Fontenay, Calvados, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-08-08",
+        "lng": -0.3219,
+        "lat": 49.0933,
+        "note": "Using night-time armoured Kangaroo personnel carriers in Operation Totalize, 2nd Canadian Division breaks through the Verrières–Cramesnil barrier and drives south towards Falaise.",
+        "source": "LAC RG 24, Vol. 13743 (2nd Canadian Division War Diary, Aug 1944)",
+        "place": "Rocquancourt and the Caen–Falaise Road, Calvados, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-08-27",
+        "lng": 1.0056,
+        "lat": 49.3167,
+        "note": "Following the closure of the Falaise Pocket, the division fights a bloody three-day woodland battle in the Forêt de la Londe to clear the approaches to Rouen and the Seine.",
+        "source": "LAC RG 24, Vol. 13743 (2nd Canadian Division War Diary, Aug 1944)",
+        "place": "Forêt de la Londe and Elbeuf, Seine-Maritime, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-09-01",
+        "lng": 1.0775,
+        "lat": 49.9229,
+        "note": "The 2nd Canadian Division liberates Dieppe unopposed just over two years after the 1942 raid, holding a solemn memorial parade at the Canadian cemetery.",
+        "source": "LAC RG 24, Vol. 13744 (2nd Canadian Division War Diary, Sep 1944)",
+        "place": "Dieppe, Seine-Maritime, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-10-16",
+        "lng": 4.3044,
+        "lat": 51.43,
+        "note": "In the pivotal battle of the Scheldt, the division seals off the South Beveland isthmus at Woensdrecht against fierce German paratroop counter-attacks across flooded polders.",
+        "source": "LAC RG 24, Vol. 13745 (2nd Canadian Division War Diary, Oct 1944)",
+        "place": "Woensdrecht, North Brabant, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-10-31",
+        "lng": 3.6944,
+        "lat": 51.4917,
+        "note": "The Black Watch, Calgary Highlanders, and Régiment de Maisonneuve fight their way across the exposed 1,200-yard causeway onto Walcheren Island under murderous shell and mortar fire.",
+        "source": "LAC RG 24, Vol. 13745 (2nd Canadian Division War Diary, Oct–Nov 1944)",
+        "place": "Walcheren Causeway (Sloe Channel), Zeeland, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-02-26",
+        "lng": 6.2925,
+        "lat": 51.7397,
+        "note": "Launching Operation Blockbuster during the Rhineland offensive, the division battles through mud, mines, and German parachute counter-attacks towards Xanten and the Rhine.",
+        "source": "LAC RG 24, Vol. 13747 (2nd Canadian Division War Diary, Feb–Mar 1945)",
+        "place": "Calcar Ridge and Hochwald Gap, North Rhine-Westphalia, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-16",
+        "lng": 6.5665,
+        "lat": 53.2194,
+        "note": "Without heavy artillery bombardment to spare the historic city, 2nd Canadian Division clears Groningen in four days of sharp street fighting before advancing into north-west Germany.",
+        "source": "LAC RG 24, Vol. 13748 (2nd Canadian Division War Diary, Apr 1945)",
+        "place": "Groningen, Groningen Province, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "rn-hms-belfast",
+    "name": "HMS Belfast (C35)",
+    "abbr": "HMS BELFAST",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "regiment",
+    "parent": "10th Cruiser Squadron, Home Fleet / Bombardment Force E / British Pacific Fleet",
+    "theater": "nw-europe",
+    "source": "TNA ADM 53/113340–124912 (HMS Belfast Ship's Logs, 1939–1945); TNA ADM 199/1416 (Battle of North Cape & Operation Neptune Reports); R. Watton, The Cruiser Belfast (1985); IWM HMS Belfast Archive",
+    "track": [
+      {
+        "date": "1939-10-09",
+        "lng": -4.5,
+        "lat": 61.2,
+        "note": "Enforcing the naval blockade on the Northern Patrol, Belfast intercepts and captures the 13,615-ton German liner SS Cap Norte disguised as a neutral Swedish vessel.",
+        "source": "TNA ADM 53/113342 (HMS Belfast Ship's Log, Oct 1939)",
+        "place": "Faroe–Shetland Passage (Northern Patrol), North Atlantic",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1939-11-21",
+        "lng": -3.0833,
+        "lat": 56.0333,
+        "note": "Departing Rosyth, Belfast strikes a German magnetic mine laid by U-21; the blast breaks her keel, injures 46 crewmen, and sends her to Devonport for a three-year rebuild.",
+        "source": "TNA ADM 53/113343 (HMS Belfast Ship's Log, 21 Nov 1939); TNA ADM 199",
+        "place": "Firth of Forth, Scotland",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1942-11-03",
+        "lng": -4.1833,
+        "lat": 50.3833,
+        "note": "Rebuilt with widened hull bulges, upgraded anti-aircraft armament, and modern radar fire control, Belfast recommissions under Capt Frederick Parham as 10th Cruiser Squadron flagship.",
+        "source": "TNA ADM 53/117521 (HMS Belfast Ship's Log, Nov 1942)",
+        "place": "HM Dockyard Devonport, Plymouth, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-02-27",
+        "lng": 33.45,
+        "lat": 69.25,
+        "note": "Escorting Arctic Convoy JW 53 through hurricane-force gales and icing, Belfast delivers vital Lend-Lease merchant ships safely to the Kola Inlet before covering return Convoy RA 53.",
+        "source": "TNA ADM 53/117524 (HMS Belfast Ship's Log, Feb–Mar 1943)",
+        "place": "Kola Inlet (Murmansk), Barents Sea, USSR",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-10-04",
+        "lng": 13.5,
+        "lat": 67.3,
+        "note": "In Operation Leader, Belfast screens the US carrier USS Ranger during combined Anglo-American air strikes against German coastal shipping off northern Norway.",
+        "source": "TNA ADM 53/117532 (HMS Belfast Ship's Log, Oct 1943)",
+        "place": "Off Bodø, Norwegian Sea, Norway",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-12-26",
+        "lng": 27.5,
+        "lat": 72.2667,
+        "note": "At the Battle of North Cape, Belfast uses radar to shadow the German battlecruiser Scharnhorst in polar darkness, illuminates her with star-shell for HMS Duke of York, and closes in to fire torpedoes.",
+        "source": "TNA ADM 199/1416 (Battle of North Cape Despatch); TNA ADM 53/117534",
+        "place": "Off North Cape, Barents Sea, Norway",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-04-03",
+        "lng": 21.5,
+        "lat": 70.6,
+        "note": "During Operation Tungsten, Belfast provides cruiser cover for Fleet Air Arm Barracuda strikes that score fourteen bomb hits on the German battleship Tirpitz in Kåfjord.",
+        "source": "TNA ADM 53/119822 (HMS Belfast Ship's Log, Apr 1944)",
+        "place": "Off Altafjord, Norwegian Sea, Norway",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-06-06",
+        "lng": -0.5333,
+        "lat": 49.4,
+        "note": "As flagship of Bombardment Force E on D-Day, HMS Belfast opens fire at 05:27 on the German coastal battery at Ver-sur-Mer and supports British and Canadian landings throughout the day.",
+        "source": "TNA ADM 199/1618 (Operation Neptune Bombardment Reports); TNA ADM 53/119824",
+        "place": "Off Ver-sur-Mer (Gold & Juno Beaches), Bay of the Seine, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-07-08",
+        "lng": -0.45,
+        "lat": 49.4167,
+        "note": "Concluding 33 days off Normandy, Belfast fires her final European salvoes in support of Operation Charnwood around Caen, having expended over 4,000 rounds of 6-inch shell.",
+        "source": "TNA ADM 53/119825 (HMS Belfast Ship's Log, Jul 1944)",
+        "place": "Off Courseulles-sur-Mer (Operation Charnwood), Bay of the Seine, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-08-20",
+        "lng": -1.45,
+        "lat": 54.99,
+        "note": "Belfast enters an extensive refit on the Tyne to fit tropical ventilation, upgraded 40mm Bofors anti-aircraft guns, and modern radar for service against Japan.",
+        "source": "TNA ADM 53/119826 (HMS Belfast Ship's Log, Aug 1944 – Apr 1945)",
+        "place": "River Tyne (Newcastle), Tyne and Wear, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-08-07",
+        "lng": 151.225,
+        "lat": -33.8568,
+        "note": "Reaching Sydney to join the 2nd Cruiser Squadron of the British Pacific Fleet, Belfast prepares for Operation Downfall days before Japan's surrender ends hostilities.",
+        "source": "TNA ADM 53/124910 (HMS Belfast Ship's Log, Aug 1945)",
+        "place": "Sydney Harbour, New South Wales, Australia",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "pl-1st-para-bde",
+    "name": "1st Polish Independent Parachute Brigade",
+    "abbr": "1 SBS (PL)",
+    "nation": "Poland",
+    "side": "allied",
+    "echelon": "brigade",
+    "parent": "First Allied Airborne Army / Polish Armed Forces in the West",
+    "theater": "nw-europe",
+    "source": "PISM (Polish Institute and Sikorski Museum) C.I.A. & A.XII.1/85 (1 SBS War Diaries & Market Garden Reports, 1941–1945); TNA WO 171/597 & AIR 37/1212; G. Cholewczynski, Poles Apart: The Polish Airborne at the Battle of Arnhem (1993)",
+    "track": [
+      {
+        "date": "1941-09-23",
+        "lng": -2.9436,
+        "lat": 56.2194,
+        "note": "Following a parachute demonstration attended by General Władysław Sikorski, the 4th Cadre Rifle Brigade is formally designated the 1st Polish Independent Parachute Brigade under Col Stanisław Sosabowski.",
+        "source": "PISM A.XII.1/85 (1 SBS Foundation Order, Sep 1941)",
+        "place": "Largo House, Leven, Fife, Scotland",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1942-05-15",
+        "lng": -2.275,
+        "lat": 53.3537,
+        "note": "Brigade battalions rotate through RAF Ringway to qualify in parachute descents from Whitley and Dakota aircraft, complementing physical training at the 'Monkey Grove' in Fife.",
+        "source": "TNA AIR 29/517 (No. 1 PTS Ringway Operations Record Book, 1942); PISM C.I.A.",
+        "place": "RAF Ringway (No. 1 Parachute Training School), Manchester, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-06-06",
+        "lng": -0.4784,
+        "lat": 52.6525,
+        "note": "Placed under First Allied Airborne Army operational control, the brigade redeploys from Scotland to billets around Stamford and nearby USAAF troop-carrier airfields in Lincolnshire.",
+        "source": "PISM C.I.A. (1 SBS Movement Orders, Jun 1944); TNA WO 171/597",
+        "place": "Stamford and Grantham, Lincolnshire, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-18",
+        "lng": 5.7928,
+        "lat": 52.0044,
+        "note": "First Polish glider lift carrying anti-tank guns and headquarters personnel lands north of the Neder Rijn alongside British 4th Parachute Brigade elements.",
+        "source": "TNA WO 171/597; PISM A.XII.1/85 (1 SBS Market Garden Report)",
+        "place": "Wolfheze and Johannahoeve (LZ-X / LZ-S), Gelderland, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-19",
+        "lng": 5.8167,
+        "lat": 52.0089,
+        "note": "Second Polish glider lift (35 Horsa gliders carrying anti-tank battery and engineers) lands under devastating German flak and small-arms fire on LZ-L, suffering severe casualties.",
+        "source": "PISM A.XII.1/85; TNA WO 171/393 (1st Airborne Division War Diary, Sep 1944)",
+        "place": "Johannahoeve (LZ-L), near Oosterbeek, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-21",
+        "lng": 5.8147,
+        "lat": 51.9611,
+        "note": "After two days of weather delays in England, Sosabowski and approximately 1,000 paratroopers of the 2nd and 3rd Battalions drop under fire at Driel south of the Neder Rijn.",
+        "source": "TNA AIR 37/1212; PISM A.XII.1/85 (1 SBS Drop Report, 21 Sep 1944)",
+        "place": "Driel, Gelderland, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-22",
+        "lng": 5.8228,
+        "lat": 51.9764,
+        "note": "With the Heveadorp ferry destroyed and German troops holding the Westerbouwing heights, armoured cars of the Household Cavalry reach Driel; Capt Zwolański leads the first night crossing in rubber dinghies.",
+        "source": "PISM A.XII.1/85; TNA WO 171/597 (Sep 1944)",
+        "place": "Driel Ferry Site, Neder Rijn, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-23",
+        "lng": 5.7867,
+        "lat": 51.7631,
+        "note": "Elements of the 1st Parachute Battalion recalled by fog on 21 September drop near Grave and are rushed north by truck toward Nijmegen and the Driel sector.",
+        "source": "TNA AIR 37/1212; PISM A.XII.1/85",
+        "place": "Overasselt and Grave (DZ-O), North Brabant, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-24",
+        "lng": 5.8333,
+        "lat": 51.985,
+        "note": "Over 150 more Polish paratroopers of the 3rd Battalion cross the Neder Rijn in assault boats under heavy mortar and machine-gun fire, bolstering the south-western corner of the Oosterbeek perimeter.",
+        "source": "TNA WO 171/393; PISM A.XII.1/85 (Crossing Log, 23–24 Sep 1944)",
+        "place": "Oosterbeek Perimeter, Gelderland, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-26",
+        "lng": 5.7892,
+        "lat": 51.9114,
+        "note": "During Operation Berlin, Polish paratroopers hold covering positions along the south bank and within Oosterbeek as 2,163 British and Polish survivors are evacuated across the Neder Rijn.",
+        "source": "TNA WO 171/597; PISM A.XII.1/85",
+        "place": "Driel and Valburg, Betuwe, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-10-02",
+        "lng": 5.6503,
+        "lat": 51.7967,
+        "note": "Withdrawn from the Betuwe, the depleted brigade holds defensive positions and guards airfields along the Maas River around Neerloon before embarking for England.",
+        "source": "PISM C.I.A. (1 SBS War Diary, Oct 1944)",
+        "place": "Neerloon and Ravenstein, Maas Sector, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-12-09",
+        "lng": -0.4784,
+        "lat": 52.6525,
+        "note": "Rebuilding in England after suffering 378 casualties in Market Garden, Maj-Gen Sosabowski is relieved of command following British political pressure; Lt-Col Antoni Rawicz-Szczerbo assumes command.",
+        "source": "PISM A.XII.1/85 (Command Handover, Dec 1944)",
+        "place": "Stamford, Lincolnshire, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-05-15",
+        "lng": 7.9469,
+        "lat": 52.5553,
+        "note": "Following the German surrender, the brigade deploys to northern Germany for occupation duties in the Bersenbrück and Oldenburg sector alongside the 1st Polish Armoured Division.",
+        "source": "PISM C.I.A. (1 SBS Occupation War Diary, May 1945)",
+        "place": "Bersenbrück, Lower Saxony, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "uk-3rd-inf-div",
+    "name": "3rd British Infantry Division",
+    "abbr": "3 Brit Inf Div",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "II Corps (BEF, 1939–1940) / I Corps & VIII Corps, Second Army (1944–1945)",
+    "theater": "nw-europe",
+    "source": "TNA WO 167/206–215 (3rd Division BEF War Diaries, 1939–1940) & WO 171/409–419 (NW Europe War Diaries, 1944–1945); N. Scarfe, Assault Division: A History of the 3rd Division (1947); L. F. Ellis, Victory in the West (HMSO, 1962–1968)",
+    "track": [
+      {
+        "date": "1939-10-03",
+        "lng": 3.1746,
+        "lat": 50.6927,
+        "note": "3rd British Infantry Division crosses to France with BEF II Corps under Maj-Gen Bernard Montgomery, digging winter defences along the Franco-Belgian frontier.",
+        "source": "TNA WO 167/206 (3rd Division War Diary, Oct 1939)",
+        "place": "Roubaix and Lille Sector, Nord, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-05-14",
+        "lng": 4.7005,
+        "lat": 50.8798,
+        "note": "Advancing into Belgium under Plan D, the division holds the River Dyle at Louvain against repeated German infantry assaults before ordered to withdraw to the Escaut.",
+        "source": "TNA WO 167/210 (3rd Division War Diary, May 1940)",
+        "place": "Louvain (Leuven), Brabant, Belgium",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-05-28",
+        "lng": 2.9125,
+        "lat": 50.8181,
+        "note": "In a textbook nocturnal flank march across the BEF's rear, Montgomery moves the division in darkness to seal the exposed northern flank along the Ypres–Comines Canal.",
+        "source": "TNA WO 167/210 (3rd Division War Diary, 27–29 May 1940)",
+        "place": "Ypres–Comines Canal, West Flanders, Belgium",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-05-31",
+        "lng": 2.3775,
+        "lat": 51.0344,
+        "note": "Having held the eastern perimeter approaches, the division evacuates via the Dunkirk beaches and East Mole during Operation Dynamo.",
+        "source": "TNA WO 167/210 (3rd Division Evacuation Return, May–Jun 1940)",
+        "place": "Dunkirk and Bray-Dunes, Nord, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-09-10",
+        "lng": -5.0736,
+        "lat": 56.2314,
+        "note": "Selected as an Overlord assault division, 3rd Division conducts intensive amphibious landing exercises at the Combined Training Centre, Inveraray.",
+        "source": "TNA WO 166/10485 (3rd Division Home Forces War Diary, Sep 1943)",
+        "place": "Inveraray, Argyll, Scotland",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-06-06",
+        "lng": -0.3125,
+        "lat": 49.295,
+        "note": "At 07:25, 8th Infantry Brigade lands on Queen Red and Queen White sectors of Sword Beach, clearing Hermanville and linking with 6th Airborne Division while 185th Brigade pushes toward Caen.",
+        "source": "TNA WO 171/410 (3rd Division War Diary, 6 Jun 1944)",
+        "place": "Sword Beach (Hermanville-sur-Mer), Calvados, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-06-09",
+        "lng": -0.3867,
+        "lat": 49.2317,
+        "note": "After blunting 21. Panzer-Division's D-Day counter-attack, 9th Brigade storms Cambes-en-Plaine while the division locks into attritional fighting along the northern outskirts of Caen.",
+        "source": "TNA WO 171/410 (3rd Division War Diary, Jun 1944)",
+        "place": "Cambes-en-Plaine and Lebisey Wood, Calvados, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-07-08",
+        "lng": -0.3414,
+        "lat": 49.2053,
+        "note": "Under Maj-Gen Lashmer Whistler, 3rd Division spearheads Operation Charnwood through Lebisey Wood and Hérouville into northern Caen, clearing the city north of the Orne by 9 July.",
+        "source": "TNA WO 171/411 (3rd Division War Diary, Jul 1944)",
+        "place": "Caen (Lebisey and Hérouville-Saint-Clair), Calvados, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-07-18",
+        "lng": -0.2236,
+        "lat": 49.1886,
+        "note": "During Operation Goodwood, the division attacks on the eastern flank of the armoured thrust, clearing Touffréville, Sannerville, and Banneville against stubborn German resistance.",
+        "source": "TNA WO 171/411 (3rd Division War Diary, Jul 1944)",
+        "place": "Touffréville and Troarn, East of the Orne, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-08-06",
+        "lng": -0.8892,
+        "lat": 48.8386,
+        "note": "Shifted west into VIII Corps for Operation Bluecoat, the division fights through dense bocage south-east of Vire toward Tinchebray and Flers.",
+        "source": "TNA WO 171/412 (3rd Division War Diary, Aug 1944)",
+        "place": "Vire and Tinchebray Sector, Normandy, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-10-12",
+        "lng": 5.9553,
+        "lat": 51.5711,
+        "note": "In driving rain and waterlogged woods, 3rd Division launches Operation Aintree, clearing Overloon and crossing the Molenbeek to capture Venray (18 October) in heavy fighting.",
+        "source": "TNA WO 171/414 (3rd Division War Diary, Oct 1944)",
+        "place": "Overloon and Venray, North Brabant / Limburg, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-02-28",
+        "lng": 6.3228,
+        "lat": 51.6083,
+        "note": "Advancing south from the Reichswald during Operation Veritable / Blockbuster, the division storms Kervenheim and Winnekendonk against German paratroopers before crossing the Rhine at Rees in late March.",
+        "source": "TNA WO 171/417–418 (3rd Division War Diary, Feb–Mar 1945)",
+        "place": "Kervenheim and Winnekendonk, North Rhine-Westphalia, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-26",
+        "lng": 8.8017,
+        "lat": 53.0793,
+        "note": "Attacking from the south-east with XXX Corps, 3rd Division fights street by street into Bremen, capturing the major port and forcing the garrison's surrender by 27 April.",
+        "source": "TNA WO 171/419 (3rd Division War Diary, Apr 1945)",
+        "place": "Bremen, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "ca-3rd-canadian-div",
+    "name": "3rd Canadian Infantry Division ('Water Rats')",
+    "abbr": "3 Cdn Inf Div",
+    "nation": "Canada",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "I British Corps / II Canadian Corps, First Canadian Army",
+    "theater": "nw-europe",
+    "source": "LAC RG 24, Vol. 13756–13775 (3rd Canadian Infantry Division General Staff War Diaries, 1941–1945); C. P. Stacey, Official History of the Canadian Army in the Second World War, Vol. III: The Victory Campaign (1960)",
+    "track": [
+      {
+        "date": "1941-07-31",
+        "lng": -0.7611,
+        "lat": 51.2484,
+        "note": "3rd Canadian Infantry Division completes its Atlantic crossing from Halifax and concentrates in southern England to begin three years of field and amphibious training.",
+        "source": "LAC RG 24, Vol. 13756 (3 Cdn Inf Div War Diary, Jul–Aug 1941)",
+        "place": "Aldershot and Hampshire, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-06-06",
+        "lng": -0.4567,
+        "lat": 49.3358,
+        "note": "7th and 8th Canadian Infantry Brigades storm Juno Beach through heavy surf and mined obstacles; 9th Brigade pushes inland to Villons-les-Buissons, achieving the deepest D-Day penetration.",
+        "source": "LAC RG 24, Vol. 13764 (3 Cdn Inf Div War Diary, 6 Jun 1944)",
+        "place": "Juno Beach (Courseulles-sur-Mer & Bernières-sur-Mer), Calvados, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-06-07",
+        "lng": -0.4317,
+        "lat": 49.2058,
+        "note": "9th Brigade collides with 12. SS-Panzer-Division 'Hitlerjugend' at Authie and Buron; over the next four days 7th Brigade holds Putot-en-Bessin and Bretteville-l'Orgueilleuse against fierce SS counter-attacks.",
+        "source": "LAC RG 24, Vol. 13764 (3 Cdn Inf Div War Diary, 7–11 Jun 1944)",
+        "place": "Authie, Buron, and Putot-en-Bessin, Calvados, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-07-04",
+        "lng": -0.4439,
+        "lat": 49.1856,
+        "note": "In Operation Windsor, 8th Canadian Infantry Brigade storms Carpiquet village and battles German SS defenders for the hangars of Carpiquet airfield under intense mortar fire.",
+        "source": "LAC RG 24, Vol. 13765 (3 Cdn Inf Div War Diary, Jul 1944)",
+        "place": "Carpiquet, Calvados, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-07-08",
+        "lng": -0.3707,
+        "lat": 49.1829,
+        "note": "Attacking alongside 3rd British and 59th Divisions in Operation Charnwood, 3rd Canadian Division clears Gruchy, Buron, and Authie and enters Caen west of the Orne on 9 July.",
+        "source": "LAC RG 24, Vol. 13765 (3 Cdn Inf Div War Diary, 8–9 Jul 1944)",
+        "place": "Caen (North-Western Sector), Calvados, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-08-14",
+        "lng": -0.1978,
+        "lat": 48.9022,
+        "note": "Spearheading Operation Tractable under dense smoke screens, the division crosses the Laison River and pushes south-east toward Falaise and Trun to seal the Normandy pocket.",
+        "source": "LAC RG 24, Vol. 13766 (3 Cdn Inf Div War Diary, Aug 1944)",
+        "place": "Quesnay and Falaise Approaches, Calvados, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-09-17",
+        "lng": 1.614,
+        "lat": 50.7264,
+        "note": "In Operation Wellhit, Maj-Gen Daniel Spry's division reduces the heavily fortified coastal citadel of Boulogne with specialist armour and heavy bombers, capturing 9,500 prisoners by 22 September.",
+        "source": "LAC RG 24, Vol. 13768 (3 Cdn Inf Div War Diary, Sep 1944)",
+        "place": "Boulogne-sur-Mer, Pas-de-Calais, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-25",
+        "lng": 1.8587,
+        "lat": 50.9513,
+        "note": "Immediately turning north in Operation Undergo, 3rd Canadian Division storms the Calais fortress and silences the cross-Channel heavy coastal batteries at Cap Gris-Nez by 1 October.",
+        "source": "LAC RG 24, Vol. 13768 (3 Cdn Inf Div War Diary, 25 Sep – 1 Oct 1944)",
+        "place": "Calais and Cap Gris-Nez, Pas-de-Calais, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-10-06",
+        "lng": 3.5561,
+        "lat": 51.3961,
+        "note": "Opening Operation Switchback in the Battle of the Scheldt, 7th Brigade crosses the Leopold Canal behind Wasp flame-throwers while 9th Brigade lands amphibiously behind German lines at Hoofdplaat, clearing the pocket by 3 November.",
+        "source": "LAC RG 24, Vol. 13769 (3 Cdn Inf Div War Diary, Oct–Nov 1944)",
+        "place": "Leopold Canal and Breskens Pocket, Zeeland, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-02-08",
+        "lng": 6.1381,
+        "lat": 51.7893,
+        "note": "In Operation Veritable, the 'Water Rats' navigate flooded Rhine polders in Buffalo amphibians to clear Zyfflich, Millingen, and Moyland Wood against fierce paratroop resistance.",
+        "source": "LAC RG 24, Vol. 13772 (3 Cdn Inf Div War Diary, Feb 1945)",
+        "place": "Nijmegen Polders and Cleves (Kleve), North Rhine-Westphalia, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-03-23",
+        "lng": 6.245,
+        "lat": 51.835,
+        "note": "Attached initially to 51st Highland Division for Operation Plunder, 9th Canadian Brigade crosses the Rhine near Rees and the division clears the ruined fortress town of Emmerich.",
+        "source": "LAC RG 24, Vol. 13773 (3 Cdn Inf Div War Diary, Mar 1945)",
+        "place": "Rees and Emmerich, Lower Rhine, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-12",
+        "lng": 6.2017,
+        "lat": 52.1383,
+        "note": "Wheeling north-west into the eastern and northern Netherlands, 3rd Canadian Division liberates Zutphen, Deventer, Zwolle, and Leeuwarden (15 April), cutting off German garrisons in Friesland.",
+        "source": "LAC RG 24, Vol. 13774 (3 Cdn Inf Div War Diary, Apr 1945)",
+        "place": "Zutphen, Deventer, and Leeuwarden, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-05-02",
+        "lng": 7.4611,
+        "lat": 53.2317,
+        "note": "Crossing the Ems into East Frisia, the division captures Leer and presses toward Aurich and Emden until the cease-fire takes effect on 5 May 1945.",
+        "source": "LAC RG 24, Vol. 13775 (3 Cdn Inf Div War Diary, May 1945)",
+        "place": "Leer and Aurich Approaches, East Frisia, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "raf-609-squadron",
+    "name": "No. 609 (West Riding) Squadron RAF",
+    "abbr": "609 Sqn RAF",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "battalion",
+    "parent": "No. 10 & No. 11 Groups, Fighter Command / No. 123 Wing, 2nd Tactical Air Force",
+    "theater": "nw-europe",
+    "source": "TNA AIR 27/2101–2108 (No. 609 Squadron RAF Operations Record Books & Combat Reports, 1939–1945); F. Ziegler, Under the White Rose: 609 Squadron 1936–1945 (1971); C. Shores & C. Thomas, 2nd Tactical Air Force (2004–2008)",
+    "track": [
+      {
+        "date": "1940-05-29",
+        "lng": -0.4181,
+        "lat": 51.553,
+        "note": "Operating Spitfires from Northolt during Operation Dynamo, No. 609 Squadron flies intense cover patrols over the Dunkirk beaches, claiming its first Luftwaffe victories.",
+        "source": "TNA AIR 27/2101 (No. 609 Sqn ORB, May–Jun 1940)",
+        "place": "RAF Northolt (Patrols over Dunkirk), England / France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-08-13",
+        "lng": -1.5703,
+        "lat": 51.1489,
+        "note": "At the height of the Battle of Britain ('Adlertag'), 609 Squadron intercepts heavy Luftwaffe raids targeting Portland and Southampton, passing 100 confirmed wartime claims by October.",
+        "source": "TNA AIR 27/2101 & AIR 50/165 (Battle of Britain Combat Reports, Aug–Oct 1940)",
+        "place": "RAF Middle Wallop and Warmwell, Hampshire / Dorset, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-02-26",
+        "lng": 0.0325,
+        "lat": 51.3308,
+        "note": "Moving to Biggin Hill in No. 11 Group, the squadron flies offensive 'Circus' and 'Rhubarb' sweeps over northern France with a strong contingent of Belgian and Polish pilots.",
+        "source": "TNA AIR 27/2102 (No. 609 Sqn ORB, Feb–Sep 1941)",
+        "place": "RAF Biggin Hill, Kent, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1942-08-19",
+        "lng": 0.1319,
+        "lat": 52.0908,
+        "note": "Newly converted to the Hawker Typhoon Ib, No. 609 Squadron flies high-speed low-level cover sweeps across the Channel during the Dieppe Raid (Operation Jubilee).",
+        "source": "TNA AIR 27/2103 (No. 609 Sqn ORB, Aug 1942)",
+        "place": "RAF Duxford (Operations over Dieppe), Cambridgeshire / France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-01-20",
+        "lng": 1.3461,
+        "lat": 51.3422,
+        "note": "Under Sqn Ldr Roland Beamont at Manston, 609 Squadron's Typhoons intercept a major Luftwaffe Fw 190 Jabo 'Tip-and-Run' raid on London, shooting down five raiders over Kent and the Channel.",
+        "source": "TNA AIR 27/2104 (No. 609 Sqn ORB, Jan 1943)",
+        "place": "RAF Manston, Kent, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-05-12",
+        "lng": -0.9183,
+        "lat": 50.815,
+        "note": "Assigned to No. 123 Wing, 2nd Tactical Air Force and equipped with 60-lb RP-3 rockets, the squadron strikes V-1 launch sites, railway marshalling yards, and German coastal radar prior to D-Day.",
+        "source": "TNA AIR 27/2106 (No. 609 Sqn ORB, May 1944)",
+        "place": "RAF Thorney Island, West Sussex, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-06-06",
+        "lng": -0.3707,
+        "lat": 49.25,
+        "note": "On D-Day, 609 Squadron flies relentless armed reconnaissance and rocket strikes against German artillery and armoured columns moving toward the Normandy beaches.",
+        "source": "TNA AIR 27/2106 (No. 609 Sqn ORB, 6 Jun 1944)",
+        "place": "Normandy Beachhead & Caen Approaches, Calvados, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-06-27",
+        "lng": -0.5983,
+        "lat": 49.255,
+        "note": "Relocating across the Channel to Advanced Landing Ground B.7 at Martragny, the squadron flies up to four daily close-support sorties around Caen and the Odon valley.",
+        "source": "TNA AIR 27/2106 (No. 609 Sqn ORB, Jun–Jul 1944)",
+        "place": "ALG B.7 Martragny, Calvados, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-08-07",
+        "lng": -0.9417,
+        "lat": 48.6478,
+        "note": "During Operation Lüttich, 609 Squadron's rocket-firing Typhoons join massed 2nd TAF attacks on German panzer columns advancing on Mortain, disrupting the counter-offensive.",
+        "source": "TNA AIR 27/2107 (No. 609 Sqn ORB, 7 Aug 1944)",
+        "place": "Mortain, Manche, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-08-18",
+        "lng": 0.1053,
+        "lat": 48.8056,
+        "note": "Flying repeated sorties through heavy flak, the squadron pounds packed German motor transport and armour trying to escape the closing Falaise Pocket.",
+        "source": "TNA AIR 27/2107 (No. 609 Sqn ORB, 17–20 Aug 1944)",
+        "place": "Falaise Gap (Chambois–Trun–Vimoutiers), Orne, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-11-01",
+        "lng": 4.4603,
+        "lat": 51.1894,
+        "note": "Operating from Antwerp-Deurne and Gilze-Rijen, 609 Squadron flies precision rocket strikes against German coastal gun batteries at Westkapelle and Flushing during Operation Infatuate.",
+        "source": "TNA AIR 27/2107 (No. 609 Sqn ORB, Nov 1944)",
+        "place": "B.70 Deurne (Antwerp) / Walcheren Support, Belgium & Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-01-01",
+        "lng": 5.3745,
+        "lat": 51.4501,
+        "note": "Caught on the ground and airborne during the Luftwaffe's New Year's Day Operation Bodenplatte raid, 609 Squadron pilots scramble into the melee over Eindhoven and claim enemy fighters.",
+        "source": "TNA AIR 27/2108 (No. 609 Sqn ORB, 1 Jan 1945)",
+        "place": "B.78 Eindhoven, North Brabant, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-03-24",
+        "lng": 6.62,
+        "lat": 51.6586,
+        "note": "Supporting Operation Plunder and Varsity with anti-flak rocket strikes east of the Rhine, the squadron advances to German airfields at Wunstorf and Ahlhorn until VE-Day.",
+        "source": "TNA AIR 27/2108 (No. 609 Sqn ORB, Mar–May 1945)",
+        "place": "Wesel / Rhine Crossing & B.116 Wunstorf, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "uk-2-para-c-coy",
+    "name": "C Company, 2nd Parachute Battalion",
+    "abbr": "C/2 Para",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "company",
+    "parent": "2nd Parachute Battalion, 1st Parachute Brigade",
+    "theater": "nw-europe",
+    "source": "TNA WO 171 / WO 169 & AIR 27/492 (No. 51 Squadron ORB, Operation Biting); Airborne Assault Museum (Paradata)",
+    "track": [
+      {
+        "date": "1942-02-27",
+        "lng": -1.5994,
+        "lat": 51.2103,
+        "note": "119 officers and men of C Company, 2nd Parachute Battalion under Major John Frost, plus RAF radar technician Flt Sgt Charles Cox, boarded twelve Whitley bombers of No. 51 Squadron at RAF Thruxton for Operation Biting.",
+        "source": "TNA DEFE 2/137 & AIR 27/492 (No. 51 Sqn ORB, Feb 1942); Airborne Assault Museum (https://paradata.org.uk/content/4634938)",
+        "place": "RAF Thruxton, Hampshire, United Kingdom",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1942-02-28",
+        "lng": 0.1619,
+        "lat": 49.6556,
+        "note": "Dropped just after midnight in moonlight and snow; stormed the cliff-top Würzburg radar site, dismantled key components under Flt Sgt Cox's direction, captured a German technician, cleared the beach pillbox and evacuated by Royal Navy landing craft to Portsmouth.",
+        "source": "TNA DEFE 2/137 (Combined Operations Report, Operation Biting); Airborne Assault Museum (https://paradata.org.uk/content/4634938)",
+        "place": "Bruneval (La Poterie-Cap-d'Antifer), Normandy, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1942-11-11",
+        "lng": 3.2153,
+        "lat": 36.6911,
+        "note": "Arrived in North Africa with 2nd Parachute Battalion as part of 1st Parachute Brigade for Operation Torch, staging at Maison Blanche airfield outside Algiers for forward airborne operations into Tunisia.",
+        "source": "TNA WO 175 (2nd Parachute Battalion War Diary, Nov 1942); Airborne Assault Museum (https://paradata.org.uk/content/4634538)",
+        "place": "Algiers (Maison Blanche Airfield), Algeria",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-11-29",
+        "lng": 10.0258,
+        "lat": 36.5067,
+        "note": "Parachuted from USAAF C-47s onto Depienne airfield 50 miles behind Axis lines to raid German airfields at Depienne and Oudna; finding Depienne vacated, the battalion marched north-east through the hills toward Oudna.",
+        "source": "TNA WO 175 (2nd Para War Diary, Nov 1942); Airborne Assault Museum (https://paradata.org.uk/content/4663401-oudna)",
+        "place": "Depienne Airfield, Tunisia",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-11-30",
+        "lng": 10.1714,
+        "lat": 36.6094,
+        "note": "C Company occupied high ground overlooking Oudna airfield to provide fire support for A Company; when German tanks, armoured cars and Messerschmitt fighters counterattacked, C Company covered the battalion's fighting withdrawal.",
+        "source": "TNA WO 175 (2nd Para War Diary, Nov 1942); Airborne Assault Museum (https://paradata.org.uk/content/4663401-oudna)",
+        "place": "Oudna Airfield, south of Tunis, Tunisia",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-12-01",
+        "lng": 10.0417,
+        "lat": 36.575,
+        "note": "Surrounded on a rocky ridge during the withdrawal from Oudna without heavy anti-tank weapons; repulsed German infantry and armoured probes through the day before breaking out after dark toward Medjez el Bab.",
+        "source": "TNA WO 175 (2nd Para War Diary, Dec 1942); Airborne Assault Museum (https://paradata.org.uk/content/4663401-oudna)",
+        "place": "Prise de l'Eau, south-west of Oudna, Tunisia",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-12-03",
+        "lng": 9.6122,
+        "lat": 36.6494,
+        "note": "Exhausted remnants of 2nd Parachute Battalion, including C Company, reached British First Army lines at Medjez el Bab after a 50-mile fighting retreat across Axis-held hills, having lost roughly 260 men killed, wounded or missing.",
+        "source": "TNA WO 175 (2nd Para War Diary, Dec 1942); Airborne Assault Museum (https://paradata.org.uk/content/4663401-oudna)",
+        "place": "Medjez el Bab, Tunisia",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1943-02-03",
+        "lng": 9.75,
+        "lat": 36.25,
+        "note": "Committed as elite line infantry in the bitter winter mountain battles of First Army; C Company supported 1st Parachute Brigade attacks and defensive stands on the rocky ridges south of Bou Arada.",
+        "source": "TNA WO 175 (2nd Para War Diary, Feb 1943); Airborne Assault Museum (https://paradata.org.uk/content/4634538)",
+        "place": "Djebel Mansour, Tunisia",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1943-02-26",
+        "lng": 9.0736,
+        "lat": 37.0189,
+        "note": "Helped stem General von Arnim's Operation Ochsenkopf northern offensive along the Béja–Mateur road, holding waterlogged forward sangars against German paratroopers and Panzer IVs.",
+        "source": "TNA WO 175 (2nd Para War Diary, Feb 1943); Airborne Assault Museum (https://paradata.org.uk/content/4634538)",
+        "place": "Djebel Abiod / Green Hill sector, northern Tunisia",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1943-03-08",
+        "lng": 9.1319,
+        "lat": 37.0539,
+        "note": "Held the vital mountain pass at Tamera under heavy mortar and artillery fire alongside 1st Parachute Brigade, earning the nickname 'Red Devils' from opposing German troops during the protracted Tunisian hill fighting.",
+        "source": "TNA WO 175 (2nd Para War Diary, March 1943); Airborne Assault Museum (https://paradata.org.uk/content/4663337-tamera)",
+        "place": "Tamera, northern Tunisia",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1943-07-13",
+        "lng": 15.0567,
+        "lat": 37.4006,
+        "note": "Operation Fustian: parachuted by night with 1st Parachute Brigade to seize the vital steel Primosole Bridge south of Catania; despite heavy anti-aircraft fire scattering the drop, elements of 2nd Para held the bridgehead against German Fallschirmjäger until relieved by Eighth Army.",
+        "source": "TNA WO 169 (2nd Para War Diary, July 1943); I. S. O. Playfair, Mediterranean and Middle East, Vol. V (HMSO)",
+        "place": "Primosole Bridge, River Simeto, Sicily, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1943-09-09",
+        "lng": 17.247,
+        "lat": 40.4644,
+        "note": "Landed by Royal Navy warships in Operation Slapstick to secure the major naval base at Taranto following the Italian armistice, before returning to Britain in late 1943 to prepare for North-West Europe.",
+        "source": "TNA WO 169 (2nd Para War Diary, Sept 1943); Airborne Assault Museum (https://paradata.org.uk/content/4634538)",
+        "place": "Taranto, Apulia, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "uk-1-para",
+    "name": "1st Parachute Battalion (1st Airborne Division)",
+    "abbr": "1 Para",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "battalion",
+    "parent": "1st Parachute Brigade, 1st Airborne Division",
+    "theater": "nw-europe",
+    "source": "TNA WO 171/1239 (1st Parachute Battalion War Diary, Sept 1944); Pegasus Archive transcript",
+    "track": [
+      {
+        "date": "1944-09-16",
+        "lng": -0.5617,
+        "lat": 52.9622,
+        "note": "Battalion returned from 36-hour leave, received final CO's Orders Group briefing for Operation Market Garden, and prepared weapons, parachutes and containers for take-off from Barkston Heath.",
+        "source": "TNA WO 171/1239 (1st Para War Diary, 15–16 Sept 1944; https://www.pegasusarchive.org/arnhem/war_1stBatt.htm)",
+        "place": "RAF Barkston Heath, Lincolnshire, United Kingdom",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-17",
+        "lng": 5.7689,
+        "lat": 51.9994,
+        "note": "Dropped cleanly onto DZ-X between 14:03 and 14:08 at near full strength; advanced east past Wolfheze railway station along the northern route where R Company clashed with 9th SS Panzer blocking forces and suffered 50% casualties.",
+        "source": "TNA WO 171/1239 (1st Para War Diary, 17 Sept 1944; https://www.pegasusarchive.org/arnhem/war_1stBatt.htm)",
+        "place": "Drop Zone X (Renkum Heath) & Wolfheze, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-18",
+        "lng": 5.8842,
+        "lat": 51.9817,
+        "note": "Diverted south at 05:30 to reinforce 2nd Parachute Battalion at Arnhem Bridge; T and S Companies fought a day-long battle around the railway bridge and factory under 20 mm flak and mortar fire, reducing T Company to 22 men.",
+        "source": "TNA WO 171/1239 (1st Para War Diary, 18 Sept 1944; https://www.pegasusarchive.org/arnhem/war_1stBatt.htm)",
+        "place": "Western Arnhem (Railway Bridge & Factory area), Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-19",
+        "lng": 5.8919,
+        "lat": 51.9794,
+        "note": "04:00 dawn push along the riverbank was shattered by German tanks and 20 mm guns firing from the high ground; Lt-Col Dobie was wounded and captured at 07:30, while 200 remnants rallied under Lt Williams and attacked past St Elizabeth Hospital before pulling back to the railway bridge.",
+        "source": "TNA WO 171/1239 (1st Para War Diary, 19 Sept 1944; https://www.pegasusarchive.org/arnhem/war_1stBatt.htm)",
+        "place": "St Elizabeth Hospital & Onderlangs (Lower Rhine riverbank), Arnhem, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-20",
+        "lng": 5.8472,
+        "lat": 51.9803,
+        "note": "Repulsed German tank attacks with 6-pounder anti-tank guns (destroying four tanks by midday); at 14:00 Major Richard Lonsdale took command of the eastern perimeter sector, forming 'Lonsdale Force' around the Oosterbeek Old Church.",
+        "source": "TNA WO 171/1239 (1st Para War Diary, 20 Sept 1944; https://www.pegasusarchive.org/arnhem/war_1stBatt.htm)",
+        "place": "Oosterbeek Railway Bridge & Old Church (Benedendorpsweg), Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-21",
+        "lng": 5.8439,
+        "lat": 51.9814,
+        "note": "Consolidated defensive positions in houses and slit trenches around the Old Church; endured heavy German mortar and SP-gun shelling while Polish paratroopers dropped across the Lower Rhine at Driel.",
+        "source": "TNA WO 171/1239 (1st Para War Diary, 21 Sept 1944; https://www.pegasusarchive.org/arnhem/war_1stBatt.htm)",
+        "place": "Oosterbeek Old Church (Eastern Perimeter), Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-22",
+        "lng": 5.8417,
+        "lat": 51.9831,
+        "note": "Fought off infantry and armoured probes along Benedendorpsweg with dwindling ammunition and rations; British 64th Medium Regiment artillery south of the river provided vital defensive fire on call.",
+        "source": "TNA WO 171/1239 (1st Para War Diary, 22 Sept 1944; https://www.pegasusarchive.org/arnhem/war_1stBatt.htm)",
+        "place": "Oosterbeek Eastern Perimeter, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-23",
+        "lng": 5.8411,
+        "lat": 51.9836,
+        "note": "Withstood intense German shelling, sniping and flamethrower-backed infantry assaults against the ruined villas of the eastern sector; small parties of Polish reinforcements crossed the river during the night.",
+        "source": "TNA WO 171/1239 (1st Para War Diary, 23 Sept 1944; https://www.pegasusarchive.org/arnhem/war_1stBatt.htm)",
+        "place": "Oosterbeek Perimeter (Benedendorpsweg), Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-24",
+        "lng": 5.8394,
+        "lat": 51.9847,
+        "note": "Short local truce allowed evacuation of critically wounded from dressing stations into German care; remaining troops of 1st Para held shrunken positions under continuous mortar bombardment.",
+        "source": "TNA WO 171/1239 (1st Para War Diary, 24 Sept 1944; https://www.pegasusarchive.org/arnhem/war_1stBatt.htm)",
+        "place": "Oosterbeek Perimeter, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-25",
+        "lng": 5.8367,
+        "lat": 51.9781,
+        "note": "Held the final day of the perimeter against Tiger tank and infantry attacks; after dark, muffled boots with rags and withdrew in pouring rain along white-taped routes to the Lower Rhine for Operation Berlin.",
+        "source": "TNA WO 171/1239 (1st Para War Diary, 25 Sept 1944; https://www.pegasusarchive.org/arnhem/war_1stBatt.htm)",
+        "place": "Oosterbeek Old Church to Lower Rhine riverbank, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-26",
+        "lng": 5.815,
+        "lat": 51.9606,
+        "note": "Survivors of 1st Parachute Battalion crossed the Lower Rhine in Royal Engineer and Canadian assault boats before dawn, assembling at Driel and moving back to Nijmegen; fewer than 130 men of the original battalion returned.",
+        "source": "TNA WO 171/1239 (1st Para War Diary, 26 Sept 1944; https://www.pegasusarchive.org/arnhem/war_1stBatt.htm)",
+        "place": "Driel (south bank of the Lower Rhine) & Nijmegen, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-09-28",
+        "lng": -0.6417,
+        "lat": 52.9125,
+        "note": "Evacuated by air from Belgium back to Britain to regroup and begin rebuilding the shattered battalion after nine days of continuous combat at Arnhem.",
+        "source": "TNA WO 171/1239 (1st Para War Diary, Sept 1944; https://www.pegasusarchive.org/arnhem/war_1stBatt.htm)",
+        "place": "Grantham / Lincolnshire billets, United Kingdom",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "us-9th-armored",
+    "name": "US 9th Armored Division (Combat Command B)",
+    "abbr": "9 Armd Div",
+    "nation": "United States",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "us-1st-army",
+    "theater": "nw-europe",
+    "source": "NARA RG 407 (9th Armored Division & 27th Armored Infantry Battalion AAR, Mar 1945); Charles B. MacDonald, The Last Offensive (CMH, 1973)",
+    "track": [
+      {
+        "date": "1945-03-04",
+        "lng": 6.787,
+        "lat": 50.66,
+        "note": "Combat Command B drove rapidly south-east from the Roer River crossings across the Erft plain towards the Ahr Valley during Operation Lumberjack.",
+        "source": "NARA RG 407 (9th Armd Div AAR, 4 Mar 1945); MacDonald (CMH, 1973)",
+        "place": "Zülpich – Euskirchen, Rhineland",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-03-06",
+        "lng": 7.026,
+        "lat": 50.63,
+        "note": "Task Force Engeman (14th Tank Battalion & A Company, 27th Armored Infantry Battalion) pushed through Meckenheim towards the Rhine towns of Remagen and Sinzig.",
+        "source": "NARA RG 407 (CCB 9th Armd Div AAR, 6 Mar 1945); MacDonald (CMH, 1973)",
+        "place": "Meckenheim, Rhineland",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-03-07",
+        "lng": 7.2439,
+        "lat": 50.5786,
+        "note": "At 15:50 hours, Lt Karl Timmermann's A Company, 27th Armored Infantry Battalion and engineers rushed the damaged but standing Ludendorff Bridge after German demolition charges failed to drop it, establishing the first Allied bridgehead east of the Rhine.",
+        "source": "NARA RG 407 (27th AIB AAR, 7 Mar 1945); MacDonald (CMH, 1973)",
+        "place": "Ludendorff Railway Bridge, Remagen",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-03-08",
+        "lng": 7.242,
+        "lat": 50.585,
+        "note": "Secured Erpel and the sheer basalt cliff of the Erpeler Ley overlooking the bridge as 9th Infantry Division regiments crossed to reinforce the bridgehead.",
+        "source": "NARA RG 407 (9th Armd Div AAR, 8 Mar 1945); MacDonald (CMH, 1973)",
+        "place": "Erpel & Erpeler Ley, East Bank of Rhine",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-03-10",
+        "lng": 7.283,
+        "lat": 50.568,
+        "note": "Expanded the bridgehead south to Linz am Rhein and repelled counter-attacks by German 11th Panzer Division and Luftwaffe raids targeting the bridge.",
+        "source": "MacDonald, The Last Offensive (CMH, 1973)",
+        "place": "Linz am Rhein & Bruchhausen",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-03-25",
+        "lng": 7.645,
+        "lat": 50.686,
+        "note": "Broke out of the Remagen bridgehead eastwards into Hesse, capturing intact Lahn River bridges at Limburg on 26 March to begin the southern envelopment of the Ruhr Pocket.",
+        "source": "NARA RG 407 (9th Armd Div AAR, 25–26 Mar 1945); MacDonald (CMH, 1973)",
+        "place": "Altenkirchen – Limburg Breakout",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "de-19th-panzer-corps",
+    "name": "XIX Army Corps (Motorised) — Guderian",
+    "abbr": "XIX PzK",
+    "nation": "Germany",
+    "side": "axis",
+    "echelon": "corps",
+    "parent": "de-panzergruppe-kleist",
+    "theater": "nw-europe",
+    "source": "BA-MA RH 24-19 (XIX Armeekorps Kriegstagebuch, May 1940); Karl-Heinz Frieser, The Blitzkrieg Legend (2005); Major L.F. Ellis (HMSO, 1953)",
+    "track": [
+      {
+        "date": "1940-05-10",
+        "lng": 6.1319,
+        "lat": 49.8153,
+        "note": "General Heinz Guderian's XIX Panzer Corps (1st, 2nd, and 10th Panzer Divisions) crossed into Luxembourg at 05:35 as the armoured spearhead of Panzergruppe Kleist.",
+        "source": "BA-MA RH 24-19 (KTB, 10 May 1940); Frieser (2005)",
+        "place": "Luxembourg – Belgian Ardennes frontier",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-05-12",
+        "lng": 5.0672,
+        "lat": 49.7942,
+        "note": "Overcame French cavalry screens at Neufchâteau and Bouillon, reaching the north bank of the Meuse opposite Sedan ahead of schedule.",
+        "source": "BA-MA RH 24-19 (KTB, 12 May 1940); Frieser (2005)",
+        "place": "Bouillon – Semois River, Belgium",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-05-13",
+        "lng": 4.9403,
+        "lat": 49.7019,
+        "note": "Supported by continuous Luftflotte 3 Stuka raids, 1st Panzer Division and Infantry Regiment Großdeutschland forced the Meuse at Gaulier and Floing, collapsing the French 55th Division.",
+        "source": "BA-MA RH 24-19 (KTB, 13 May 1940); Frieser (2005)",
+        "place": "Sedan – Meuse River crossings",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-05-16",
+        "lng": 4.0172,
+        "lat": 49.6967,
+        "note": "Pivoted west from the Sedan bridgehead, shattering the French Sixth Army's flank and covering over 80 km in a single day.",
+        "source": "BA-MA RH 24-19 (KTB, 16 May 1940); Frieser (2005)",
+        "place": "Montcornet – Marle, Aisne",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-05-20",
+        "lng": 1.8358,
+        "lat": 50.1055,
+        "note": "2nd Panzer Division captured Abbeville and reached the Channel coast at Noyelles-sur-Mer by evening, severing the BEF and French First Army in Belgium.",
+        "source": "BA-MA RH 24-19 (KTB, 20 May 1940); Ellis (HMSO, 1953)",
+        "place": "Abbeville – Noyelles-sur-Mer (English Channel)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-05-24",
+        "lng": 2.1275,
+        "lat": 50.9867,
+        "note": "Advanced north to invest Boulogne and Calais and establish bridgeheads over the Aa Canal, 16 km from Dunkirk, before being halted by Hitler's Halt Order.",
+        "source": "BA-MA RH 24-19 (KTB, 24 May 1940); Ellis (HMSO, 1953)",
+        "place": "Aa Canal – Gravelines / Calais sector",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "fr-4e-dcr",
+    "name": "4e Division Cuirassée (de Gaulle)",
+    "abbr": "4e DCR",
+    "nation": "France",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "fr-1st-army-group",
+    "theater": "nw-europe",
+    "source": "SHD Vincennes 32 N 490 (JMO 4e DCR, May–June 1940); Karl-Heinz Frieser, The Blitzkrieg Legend (2005); Julian Jackson, The Fall of France (2003)",
+    "track": [
+      {
+        "date": "1940-05-15",
+        "lng": 3.6244,
+        "lat": 49.5639,
+        "note": "Colonel Charles de Gaulle assembled the hastily formed 4e Division Cuirassée (Char B1 bis and Renault R35 tanks) around Laon with orders to gain time for the French Sixth Army.",
+        "source": "SHD 32 N 490 (JMO 4e DCR, 15 May 1940)",
+        "place": "Laon, Aisne",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-05-17",
+        "lng": 4.0172,
+        "lat": 49.6967,
+        "note": "Launched an armoured counterattack north-east into the flank of XIX Panzer Corps, entering Montcornet and disrupting German rear columns before withdrawing under Stuka and 88mm fire.",
+        "source": "SHD 32 N 490 (JMO 4e DCR, 17 May 1940); Frieser (2005)",
+        "place": "Montcornet, Aisne",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-05-19",
+        "lng": 3.6214,
+        "lat": 49.6972,
+        "note": "Reinforced with SOMUA S35 cavalry tanks, the division attacked again towards the Serre crossings at Crécy, inflicting losses on German motorised columns before being recalled south.",
+        "source": "SHD 32 N 490 (JMO 4e DCR, 19 May 1940)",
+        "place": "Crécy-sur-Serre, Aisne",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-05-28",
+        "lng": 1.7667,
+        "lat": 50.0258,
+        "note": "Committed against the German 57th Infantry Division's Somme bridgehead south of Abbeville, advancing 14 km and capturing over 400 prisoners and anti-tank guns.",
+        "source": "SHD 32 N 490 (JMO 4e DCR, 28 May 1940); Jackson (2003)",
+        "place": "Huppy – Abbeville southern bridgehead",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-05-30",
+        "lng": 1.7972,
+        "lat": 50.0886,
+        "note": "Assaulted the dominant Mont Caubert ridge overlooking the Somme before heavy losses and German artillery halted the attack; relieved by 51st (Highland) Division on 31 May.",
+        "source": "SHD 32 N 490 (JMO 4e DCR, 30–31 May 1940)",
+        "place": "Mont Caubert, south of Abbeville",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "cdn-2nd-inf",
+    "name": "2nd Canadian Infantry Division",
+    "abbr": "2 Cdn Inf",
+    "nation": "Canada",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "cdn-1st-army",
+    "theater": "nw-europe",
+    "source": "LAC RG 24 (2nd Canadian Infantry Division War Diary, Oct–Nov 1944); Colonel C.P. Stacey, The Victory Campaign (1960)",
+    "track": [
+      {
+        "date": "1944-10-02",
+        "lng": 4.4422,
+        "lat": 51.2464,
+        "note": "Major-General Charles Foulkes's 2nd Canadian Infantry Division opened the northern phase of the Battle of the Scheldt, pushing north from Antwerp towards the South Beveland isthmus.",
+        "source": "LAC RG 24; Stacey, The Victory Campaign (1960)",
+        "place": "Antwerp northern suburbs (Merksem – Antwerp–Turnhout Canal)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-10-13",
+        "lng": 4.3056,
+        "lat": 51.4303,
+        "note": "The Black Watch (Royal Highland Regiment) of Canada attacked across open flooded polders towards the railway embankment near Woensdrecht against Kampfgruppe Chill, suffering 145 casualties (56 killed) in one of the costliest days of the campaign.",
+        "source": "LAC RG 24; Stacey, The Victory Campaign (1960)",
+        "place": "Woensdrecht & Hoogerheide ('Black Friday'), North Brabant",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-10-16",
+        "lng": 4.3056,
+        "lat": 51.4303,
+        "note": "The Royal Hamilton Light Infantry and 4th Canadian Infantry Brigade secured Woensdrecht and repelled heavy German paratroop counterattacks, sealing off the neck of South Beveland.",
+        "source": "Stacey, The Victory Campaign (1960)",
+        "place": "Woensdrecht secured",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-10-24",
+        "lng": 4.1819,
+        "lat": 51.4167,
+        "note": "Launched Operation Vitality I westwards along the narrow flooded dykes of the South Beveland peninsula, clearing mines and pillboxes in driving rain.",
+        "source": "LAC RG 24; Stacey (1960)",
+        "place": "Beveland Isthmus (Korteven – Rilland)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-10-29",
+        "lng": 3.8889,
+        "lat": 51.5047,
+        "note": "Linked up with British 52nd (Lowland) Division (landed amphibiously behind German lines) and liberated Goes, clearing all of South Beveland by 30 October.",
+        "source": "Stacey, The Victory Campaign (1960)",
+        "place": "Goes, South Beveland, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-11-01",
+        "lng": 3.6889,
+        "lat": 51.5028,
+        "note": "The Black Watch, Calgary Highlanders, and Régiment de Maisonneuve fought across the 1,200-yard cratered Walcheren Causeway under intense German mortar and machine-gun fire, establishing a bridgehead before handing over to 52nd Division on 2 November.",
+        "source": "LAC RG 24; Stacey, The Victory Campaign (1960)",
+        "place": "Walcheren Causeway (Sloe Dam)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "de-3rd-gebirgs",
+    "name": "3. Gebirgs-Division (Germany)",
+    "abbr": "3. GebDiv",
+    "nation": "Germany",
+    "side": "axis",
+    "echelon": "division",
+    "parent": "de-gruppe-xxi",
+    "theater": "nw-europe",
+    "source": "BA-MA (RH 28-3, 3. Gebirgs-Division War Diary, Apr–Jun 1940); T. K. Derry (HMSO, 1952); Geirr H. Haarr (2009)",
+    "track": [
+      {
+        "date": "1940-04-09",
+        "lng": 17.4273,
+        "lat": 68.4385,
+        "note": "Generalleutnant Eduard Dietl landed 2,000 troops of Gebirgsjäger-Regiment 139 from ten Kriegsmarine destroyers, capturing Narvik and the Elvegårdsmoen depot.",
+        "source": "BA-MA RH 28-3; Haarr (2009)",
+        "place": "Narvik Harbour, Ofotfjord",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-04-13",
+        "lng": 17.65,
+        "lat": 68.45,
+        "note": "After Royal Navy forces sank all ten German destroyers in Ofotfjord, Dietl absorbed 2,600 surviving Kriegsmarine sailors as improvised infantry along the railway to Sweden.",
+        "source": "Haarr (2009); Derry (1952)",
+        "place": "Rombaksfjord & Narvik iron-ore railway",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-04-25",
+        "lng": 17.5667,
+        "lat": 68.6667,
+        "note": "Mountain battalions counterattacked Norwegian 6th Division spearheads in deep snow around Gratangen to buy time for supply air-drops.",
+        "source": "Derry (HMSO, 1952)",
+        "place": "Gratangen – Laberg ridge",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-05-14",
+        "lng": 17.7167,
+        "lat": 68.5,
+        "note": "Forced out of Bjerkvik by Allied naval gunfire and amphibious assault, Dietl withdrew his depleted battalions onto the rocky Kuberg ridges.",
+        "source": "Derry (HMSO, 1952)",
+        "place": "Kuberg plateau, north of Rombaksfjord",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-05-28",
+        "lng": 17.6,
+        "lat": 68.3833,
+        "note": "Driven out of Narvik town by French, Norwegian, and Polish assaults, 3. Gebirgs-Division fell back along the Ofoten railway towards the Swedish frontier.",
+        "source": "BA-MA RH 28-3; Kersaudy (1990)",
+        "place": "Beisfjord & Hunddalen, east of Narvik",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-06-08",
+        "lng": 18.0667,
+        "lat": 68.4333,
+        "note": "Facing imminent internment in Sweden, Dietl's force was saved by the Allied evacuation (Operation Alphabet) and reoccupied Narvik unopposed on 8 June.",
+        "source": "Derry (HMSO, 1952)",
+        "place": "Bjørnfjell border heights & re-entry into Narvik",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "km-bismarck-kg",
+    "name": "Kampfgruppe Bismarck (Kriegsmarine)",
+    "abbr": "KG Bismarck",
+    "nation": "Germany",
+    "side": "axis",
+    "echelon": "brigade",
+    "parent": "Parent formation not stated in the sourced pack",
+    "theater": "nw-europe",
+    "source": "S. W. Roskill, The War at Sea, Vol. I (HMSO, 1954); William H. Garzke & Robert O. Dulin (1985); Ludovic Kennedy, Pursuit (1974)",
+    "track": [
+      {
+        "date": "1941-05-18",
+        "lng": 18.55,
+        "lat": 54.5333,
+        "note": "Battleship Bismarck and heavy cruiser Prinz Eugen sailed from Gotenhafen under Admiral Günther Lütjens to begin Operation Rheinübung against North Atlantic convoys.",
+        "source": "Roskill (HMSO, 1954)",
+        "place": "Gotenhafen (Gdynia), Baltic Sea",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-05-21",
+        "lng": 5.2167,
+        "lat": 60.3167,
+        "note": "Paused briefly to top up Prinz Eugen's fuel tanks before breaking out into the Norwegian Sea; photographed by an RAF Spitfire reconnaissance aircraft.",
+        "source": "Roskill (HMSO, 1954)",
+        "place": "Grimstadfjord, south of Bergen, Norway",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-05-24",
+        "lng": -31.8333,
+        "lat": 63.3333,
+        "note": "Engaged HMS Hood and HMS Prince of Wales at 05:52; Bismarck's fifth 38cm salvo detonated Hood's aft magazines, but three hits from Prince of Wales breached Bismarck's forward fuel tanks, forcing Lütjens to head for Brest.",
+        "source": "Roskill (1954); Garzke & Dulin (1985)",
+        "place": "Denmark Strait, west of Iceland",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-05-25",
+        "lng": -33.2,
+        "lat": 55.25,
+        "note": "Executed a wide starboard loop at 03:06 to shake off radar-shadowing cruiser HMS Suffolk, disappearing for 31 hours before long radio transmissions gave British HF/DF stations a bearing.",
+        "source": "Roskill (HMSO, 1954)",
+        "place": "Central North Atlantic (Break of Shadowing)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-05-26",
+        "lng": -17.4,
+        "lat": 48.2,
+        "note": "Relocated by an RAF Catalina; at 20:47 a Swordfish torpedo from HMS Ark Royal jammed Bismarck's rudders 12 degrees to port, locking the battleship in slow circles away from France.",
+        "source": "Roskill (1954); Kennedy (1974)",
+        "place": "Eastern North Atlantic, 400 nm west of Brest",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-05-27",
+        "lng": -16.2,
+        "lat": 48.1667,
+        "note": "Battered into a blazing wreck by HMS King George V and HMS Rodney from 08:47, torpedoed by HMS Dorsetshire, and scuttled by her crew, sinking at 10:39 with over 2,000 officers and men lost.",
+        "source": "Roskill (HMSO, 1954); Garzke & Dulin (1985)",
+        "place": "Final Action Site, Bay of Biscay approaches",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "rn-force-h-bismarck",
+    "name": "Royal Navy Force H (Bismarck Pursuit)",
+    "abbr": "Force H",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "corps",
+    "parent": "Parent formation not stated in the sourced pack",
+    "theater": "nw-europe",
+    "source": "TNA (ADM 199/1187, Force H Narrative of Bismarck Operations); S. W. Roskill, The War at Sea, Vol. I (HMSO, 1954)",
+    "track": [
+      {
+        "date": "1941-05-24",
+        "lng": -5.3536,
+        "lat": 36.1408,
+        "note": "Vice-Admiral Sir James Somerville sailed from Gibraltar at 02:00 with battlecruiser HMS Renown, carrier HMS Ark Royal, cruiser HMS Sheffield, and six destroyers to intercept Bismarck.",
+        "source": "TNA ADM 199/1187; Roskill (1954)",
+        "place": "Gibraltar Naval Base",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-05-25",
+        "lng": -14.5,
+        "lat": 43.2,
+        "note": "Steamed north at 25 knots through worsening Atlantic gales to position Ark Royal across Bismarck's projected route to Brest or St Nazaire.",
+        "source": "TNA ADM 199/1187",
+        "place": "Eastern Atlantic, west of Cape Finisterre",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-05-26",
+        "lng": -18.5,
+        "lat": 48.8,
+        "note": "After an aborted afternoon strike misidentified Sheffield, fifteen Swordfish of 810, 818, and 820 Squadrons launched at 19:10 in 50-foot swells and scored the decisive rudder hit at 20:47.",
+        "source": "Roskill (HMSO, 1954); TNA ADM 199/1187",
+        "place": "North Atlantic, 650 nm west of Brest",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-05-27",
+        "lng": -16.8,
+        "lat": 47.6,
+        "note": "Maintained radar contact via Sheffield while Admiral Tovey's battleships closed in from the north-west; Force H held off to the south to avoid impeding Home Fleet gunnery.",
+        "source": "Roskill (HMSO, 1954)",
+        "place": "South of Bismarck Final Battle Area",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-05-29",
+        "lng": -5.3536,
+        "lat": 36.1408,
+        "note": "Having evaded Luftwaffe bombers and U-boats on the return voyage, Force H re-entered Gibraltar intact after playing the decisive role in crippling Bismarck.",
+        "source": "TNA ADM 199/1187; Roskill (1954)",
+        "place": "Return to Gibraltar",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "cdn-royal-regiment-canada",
+    "name": "The Royal Regiment of Canada",
+    "abbr": "R Regt C",
+    "nation": "Canada",
+    "side": "allied",
+    "echelon": "battalion",
+    "parent": "cdn-4th-inf-bde",
+    "theater": "nw-europe",
+    "source": "Library and Archives Canada (RG 24, Royal Regiment of Canada War Diary, Aug 1942); C. P. Stacey, Six Years of War (1955)",
+    "track": [
+      {
+        "date": "1942-05-20",
+        "lng": -1.3047,
+        "lat": 50.6938,
+        "note": "Trained with 4th Canadian Infantry Brigade on steep chalk cliffs and shingle beaches for Operation Rutter, later revived as Operation Jubilee.",
+        "source": "LAC RG 24 (R Regt C War Diary, May 1942)",
+        "place": "Isle of Wight amphibious training area, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1942-08-18",
+        "lng": 0.0508,
+        "lat": 50.7931,
+        "note": "Embarked 554 all ranks aboard troopship HMS Queen Emma for the cross-Channel passage to Blue Beach east of Dieppe.",
+        "source": "Stacey (1955); R Regt C War Diary",
+        "place": "Newhaven & Southampton embarkation, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1942-08-19",
+        "lng": 1.1118,
+        "lat": 49.9394,
+        "note": "Landed 17 minutes late in broad daylight into murderous enfilading MG 34 and mortar fire from German cliff pillboxes; 207 killed and 264 captured, with only 65 returning to England.",
+        "source": "LAC RG 24; Stacey (1955)",
+        "place": "Blue Beach, Puys (east of Dieppe), France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1942-08-20",
+        "lng": -0.7611,
+        "lat": 51.2484,
+        "note": "Battered survivors regrouped in southern England as the battalion began rebuilding from Canadian reinforcement pools.",
+        "source": "Stacey (1955)",
+        "place": "Aldershot / Bordon barracks, Hampshire, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-07-07",
+        "lng": -0.4578,
+        "lat": 49.3333,
+        "note": "Rebuilt battalion landed in Normandy with 2nd Canadian Infantry Division, entering the line before Caen and Verrières Ridge.",
+        "source": "C. P. Stacey, The Victory Campaign (1960)",
+        "place": "Courseulles-sur-Mer / Carpiquet, Normandy",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-09-01",
+        "lng": 1.0775,
+        "lat": 49.9229,
+        "note": "Returned with 2nd Canadian Infantry Division as liberators to hold a solemn memorial parade at the Canadian cemetery outside Dieppe.",
+        "source": "Stacey (1960)",
+        "place": "Dieppe & Puys, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "rn-hms-duke-of-york",
+    "name": "HMS Duke of York (Force 2, Home Fleet)",
+    "abbr": "Duke of York",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "regiment",
+    "parent": "rn-force-2-north-cape",
+    "theater": "nw-europe",
+    "source": "TNA ADM 199/1419 (Admiral Fraser's North Cape Despatch); Stephen Roskill, The War at Sea, Vol. III, Part 1 (1960)",
+    "track": [
+      {
+        "date": "1943-12-16",
+        "lng": 33.42,
+        "lat": 69.2,
+        "note": "Visited Murmansk to coordinate Arctic convoy defence with Soviet Northern Fleet before sailing west to Iceland.",
+        "source": "TNA ADM 199/1419",
+        "place": "Kola Inlet (Murmansk), USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-12-19",
+        "lng": -18.0878,
+        "lat": 65.6835,
+        "note": "Refuelled with HMS Jamaica and four destroyers (Savage, Saumarez, Scorpion, HNoMS Stord) as Force 2 covering Convoy JW 55B.",
+        "source": "Roskill (1960)",
+        "place": "Akureyri, Iceland",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-12-23",
+        "lng": 5,
+        "lat": 70,
+        "note": "Steamed north-east under radio silence to intercept Scharnhorst if the German battlecruiser sortied against JW 55B.",
+        "source": "TNA ADM 199/1419",
+        "place": "Norwegian Sea (en route to Bear Island)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-12-26",
+        "lng": 28.68,
+        "lat": 72.27,
+        "note": "Acquired Scharnhorst on Type 273/284 radar at 16:17, illuminated her with star shell at 16:50, and scored decisive 14-inch hits including a boiler-room penetration at 18:20 that doomed the German ship.",
+        "source": "TNA ADM 199/1419; Roskill (1960)",
+        "place": "North of North Cape, Barents Sea (72°16'N, 28°41'E)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-12-27",
+        "lng": 33.42,
+        "lat": 69.2,
+        "note": "Anchored in Kola Inlet to refuel and land wounded after the destruction of Scharnhorst; Convoy JW 55B arrived intact.",
+        "source": "Roskill (1960)",
+        "place": "Kola Inlet, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-12-31",
+        "lng": -3.05,
+        "lat": 58.89,
+        "note": "Returned to Home Fleet anchorage at Scapa Flow, ending the Kriegsmarine's surface threat to Arctic convoys.",
+        "source": "Roskill (1960)",
+        "place": "Scapa Flow, Orkney, Scotland",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "rn-2nd-escort-group",
+    "name": "2nd Support Group (Royal Navy — Capt. F. J. Walker)",
+    "abbr": "2nd SG",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "brigade",
+    "parent": "rn-western-approaches",
+    "theater": "nw-europe",
+    "source": "TNA ADM 199/2018 (2nd Support Group Reports of Proceedings); Stephen Roskill, The War at Sea, Vol. III (1960); Alan Burn, The Fighting Captain (1993)",
+    "track": [
+      {
+        "date": "1943-04-06",
+        "lng": -3.01,
+        "lat": 53.45,
+        "note": "Captain Frederic John Walker formed the 2nd Support Group of six Black Swan-class sloops (HMS Starling, Wild Goose, Kite, Woodpecker, Wren, Cygnet) as a dedicated hunter-killer force.",
+        "source": "Roskill (1960); Burn (1993)",
+        "place": "Gladstone Dock, Liverpool, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-06-24",
+        "lng": -11.95,
+        "lat": 44.87,
+        "note": "Executed Walker's 'creeping attack' tactic to sink U-119 (rammed by Starling) and U-449 on the same day during the Biscay offensive.",
+        "source": "TNA ADM 199/2018; Roskill (1960)",
+        "place": "Bay of Biscay (44°52'N, 11°57'W)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-07-30",
+        "lng": -10.93,
+        "lat": 45.55,
+        "note": "Hoisted 'General Chase' as 2nd Support Group and Coastal Command aircraft sank three U-boats (U-461, U-462, U-504) in a single action.",
+        "source": "TNA ADM 199/2018",
+        "place": "North-west of Cape Ortegal, Bay of Biscay (45°33'N, 10°56'W)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1943-11-06",
+        "lng": -29.5,
+        "lat": 48.42,
+        "note": "Sank U-226 and U-842 while reinforcing Convoy HX 264, demonstrating sustained mid-ocean hunter-killer dominance.",
+        "source": "Roskill (1960)",
+        "place": "North Atlantic (48°25'N, 29°30'W)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-02-11",
+        "lng": -21.5,
+        "lat": 51.17,
+        "note": "Completed the famous 'Six in One Trip' patrol (31 Jan–19 Feb 1944), sinking U-592, U-762, U-734, U-238, U-424, and U-264 while escorting convoys SL 147 and ON 224.",
+        "source": "TNA ADM 199/2018; Burn (1993)",
+        "place": "South-west Approaches (51°10'N, 21°30'W)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-06-15",
+        "lng": -5.5,
+        "lat": 49.5,
+        "note": "Sealed the western approaches to the Normandy invasion beaches against German Schnorkel U-boats before Walker's death from exhaustion on 9 July 1944.",
+        "source": "Roskill (1961)",
+        "place": "Western Approaches / English Channel entrance",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "fr-4th-army-saar",
+    "name": "French 4th Army (Saar Offensive)",
+    "abbr": "4e Armée",
+    "nation": "France",
+    "side": "allied",
+    "echelon": "army",
+    "parent": "fr-ga2-saar",
+    "theater": "nw-europe",
+    "source": "Service Historique de la Défense (SHD, 4e Armée JMO, Sep–Oct 1939); Julian Jackson, The Fall of France (2003)",
+    "track": [
+      {
+        "date": "1939-09-03",
+        "lng": 6.7094,
+        "lat": 49.1044,
+        "note": "Completed mobilisation behind the Maginot Line in Lorraine under Général Édouard Réquin as France declared war on Germany.",
+        "source": "SHD (4e Armée JMO, Sep 1939)",
+        "place": "Saint-Avold & Sarreguemines, Moselle, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1939-09-07",
+        "lng": 7.1806,
+        "lat": 49.1131,
+        "note": "Crossed the German border in cautious reconnaissance-in-force with XX and IX Army Corps to relieve pressure on Poland.",
+        "source": "Jackson (2003); SHD",
+        "place": "Bliesbruck–Bliesmengen Frontier, Franco-German Border",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1939-09-09",
+        "lng": 6.7989,
+        "lat": 49.1819,
+        "note": "Occupied most of the heavily mined Warndt Forest and evacuated villages south-west of Saarbrücken against light German 1st Army outposts.",
+        "source": "SHD (4e Armée JMO, Sep 1939)",
+        "place": "Warndt Forest, Saarland, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1939-09-12",
+        "lng": 7.2564,
+        "lat": 49.1667,
+        "note": "Reached the furthest line of advance (~8 km inside Germany) overlooking the Siegfried Line before General Gamelin ordered the offensive halted.",
+        "source": "May (2000); Jackson (2003)",
+        "place": "Brenschelbach & Auersmacher, Saarland, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1939-09-30",
+        "lng": 6.9006,
+        "lat": 49.1881,
+        "note": "Began systematic withdrawal of main divisions from German soil back towards the Maginot Line fortifications.",
+        "source": "SHD (4e Armée JMO, Sep 1939)",
+        "place": "Forbach–Sarreguemines Sector, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1939-10-17",
+        "lng": 6.8542,
+        "lat": 49.0619,
+        "note": "Completed withdrawal to pre-war frontier positions as German divisions redeployed from Poland reoccupied the Saarland.",
+        "source": "Jackson (2003)",
+        "place": "Maginot Line (Fortified Sector of the Sarre), France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "km-u-47",
+    "name": "German Submarine U-47 (Type VIIB)",
+    "abbr": "U-47",
+    "nation": "Germany",
+    "side": "axis",
+    "echelon": "company",
+    "parent": "km-bdu-scapa",
+    "theater": "nw-europe",
+    "source": "U-47 Kriegstagebuch (Oct 1939); Clay Blair, Hitler's U-Boat War, Vol. I (1996); Stephen Roskill, The War at Sea, Vol. I (1954)",
+    "track": [
+      {
+        "date": "1939-10-08",
+        "lng": 10.1492,
+        "lat": 54.3311,
+        "note": "Departed Kiel under Kapitänleutnant Günther Prien on a top-secret mission personally briefed by Konteradmiral Karl Dönitz.",
+        "source": "U-47 KTB (Oct 1939); Blair (1996)",
+        "place": "Kiel Naval Base, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1939-10-12",
+        "lng": -2.25,
+        "lat": 58.95,
+        "note": "Bottomed on the seabed off Orkney during daylight to rest the crew and await the new-moon high tide.",
+        "source": "U-47 KTB (Oct 1939)",
+        "place": "East of Orkney Islands, North Sea",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1939-10-13",
+        "lng": -2.8933,
+        "lat": 58.8861,
+        "note": "Surfaced after dark and threaded the narrow, swift-flowing channel between sunken blockships into Scapa Flow.",
+        "source": "TNA ADM 199/158; Blair (1996)",
+        "place": "Holm Sound & Kirk Sound, Orkney, Scotland",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1939-10-14",
+        "lng": -2.9833,
+        "lat": 58.9306,
+        "note": "Fired two salvoes at 00:58 and 01:16, scoring three torpedo hits that capsized and sank HMS Royal Oak with 835 dead before escaping back through Kirk Sound.",
+        "source": "TNA ADM 199/158; Roskill (1954)",
+        "place": "Scapa Bay (HMS Royal Oak Anchorage), Orkney, Scotland",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1939-10-17",
+        "lng": 8.1517,
+        "lat": 53.5167,
+        "note": "Returned in triumph to Wilhelmshaven, where Prien and his crew were flown to Berlin to receive the Knight's Cross and Iron Crosses.",
+        "source": "Blair (1996)",
+        "place": "Wilhelmshaven Naval Base, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-03-07",
+        "lng": -19.25,
+        "lat": 60,
+        "note": "Lost with all 45 hands during operations against Allied Convoy OB-293 south of Iceland after sinking 30 merchant ships across ten patrols.",
+        "source": "Blair (1996); Roskill (1954)",
+        "place": "South of Iceland, North Atlantic (Convoy OB-293)",
+        "confidence": "medium",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "rn-hms-hood-denmark-strait",
+    "name": "Royal Navy Battlecruiser Squadron (HMS Hood & HMS Prince of Wales)",
+    "abbr": "BCS Home Fleet",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "brigade",
+    "parent": "Parent formation not stated in the sourced pack",
+    "theater": "nw-europe",
+    "source": "TNA ADM 116/4351 (Loss of HMS Hood Enquiry); Stephen Roskill, The War at Sea, Vol. I (1954)",
+    "track": [
+      {
+        "date": "1941-05-22",
+        "lng": -3.05,
+        "lat": 58.9,
+        "note": "Sailed at 00:52 under Vice-Admiral Lancelot Holland with HMS Hood, newly commissioned HMS Prince of Wales, and six destroyers after reconnaissance confirmed Bismarck had left Bergen.",
+        "source": "Roskill (1954)",
+        "place": "Scapa Flow, Orkney, Scotland",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-05-23",
+        "lng": -24.5,
+        "lat": 62.6,
+        "note": "Altered course north-west at 27 knots upon receiving radar-contact reports from cruisers HMS Suffolk and HMS Norfolk shadowing Bismarck in the Denmark Strait.",
+        "source": "TNA ADM 116/4351",
+        "place": "South of Iceland, North Atlantic",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-05-24",
+        "lng": -31.8333,
+        "lat": 63.3333,
+        "note": "Engaged Bismarck and Prinz Eugen at 05:52; Hood blew up at 06:00 with 1,415 lost, while Prince of Wales scored three 14-inch hits that ruptured Bismarck's fuel tanks before breaking off.",
+        "source": "TNA ADM 116/4351; Roskill (1954)",
+        "place": "Denmark Strait (between Iceland and Greenland)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-05-25",
+        "lng": -35.8,
+        "lat": 57.5,
+        "note": "HMS Prince of Wales joined Rear-Admiral Wake-Walker's cruisers to shadow Bismarck southwards until low fuel forced her to detach for Iceland.",
+        "source": "Roskill (1954)",
+        "place": "South-west of Iceland (Pursuit Track)",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-05-26",
+        "lng": -21.55,
+        "lat": 64.35,
+        "note": "HMS Prince of Wales refuelled in Iceland alongside destroyer HMS Electra, which had picked up HMS Hood's sole three survivors.",
+        "source": "Kennedy (1974)",
+        "place": "Hvalfjörður, Iceland",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-05-30",
+        "lng": -3.4494,
+        "lat": 56.0242,
+        "note": "HMS Prince of Wales docked at Rosyth for six weeks of battle-damage repairs before carrying Winston Churchill to the Atlantic Charter conference.",
+        "source": "Roskill (1954)",
+        "place": "Rosyth Dockyard, Scotland",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  }
+]

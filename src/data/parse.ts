@@ -266,7 +266,13 @@ export function parseBattles(value: unknown): Battle[] | null {
         units.push(unitId);
       }
     }
-    battles.push({ id, name, theater, date, lng: point[0], lat: point[1], zoom, summary, source, confidence, units });
+    let endDate: string | undefined;
+    if (item.endDate !== undefined) {
+      const end = text(item.endDate);
+      if (!end || !isValidWarDate(end) || end < date) return null;
+      endDate = end;
+    }
+    battles.push({ id, name, theater, date, endDate, lng: point[0], lat: point[1], zoom, summary, source, confidence, units });
   }
   return battles;
 }
