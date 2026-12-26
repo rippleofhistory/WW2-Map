@@ -514,5 +514,265 @@
     "summary": "27 May 1942, Prague. Overview of the named-place fight. Not a unit pin.",
     "source": "Published location, Prague. Wikipedia Operation Anthropoid. Confirm against campaign records.",
     "confidence": "medium"
+  },
+  {
+    "id": "brest-fortress-1941",
+    "name": "Defence of Brest Fortress",
+    "theater": "eastern-front",
+    "date": "1941-06-22",
+    "lng": 23.655,
+    "lat": 52.083,
+    "zoom": 11,
+    "summary": "22–29 June 1941, Brest-Litovsk. Surrounded at 04:15 on the opening morning of Operation Barbarossa by German 45th Infantry Division while 2nd Panzer Group bypassed the fortress, elements of Soviet 6th and 42nd Rifle Divisions held the Citadel and East Fort until 29 June (isolated resistance continued into July).",
+    "source": "Glantz, Barbarossa: Hitler's Invasion of Russia 1941 (2001), ch. 2; Stahel, Operation Barbarossa and Germany's Defeat in the East (2009), ch. 5; 45th Infantry Division KTB.",
+    "confidence": "high",
+    "units": [
+      "de-2nd-panzer-army",
+      "de-grossdeutschland",
+      "de-2-ss-panzer"
+    ]
+  },
+  {
+    "id": "brody-1941",
+    "name": "Battle of Brody (Dubno–Lutsk–Rovno)",
+    "theater": "eastern-front",
+    "date": "1941-06-23",
+    "lng": 25.1475,
+    "lat": 50.0833,
+    "zoom": 8,
+    "summary": "23–30 June 1941, Brody–Dubno–Lutsk triangle, Western Ukraine. Largest armoured clash of 1941: five Soviet mechanised corps of Southwestern Front counter-attacked German 1st Panzer Group and 6th Army, suffering crippling tank losses through piecemeal commitment and air attack while delaying Army Group South by a week.",
+    "source": "Glantz, Barbarossa (2001), ch. 2; Stahel, Kiev 1941 (2012), ch. 2; Ziemke & Bauer, Moscow to Stalingrad (1987), ch. 1.",
+    "confidence": "high",
+    "units": [
+      "de-1st-panzer-army",
+      "de-6th-army"
+    ]
+  },
+  {
+    "id": "uman-1941",
+    "name": "Battle of Uman",
+    "theater": "eastern-front",
+    "date": "1941-07-15",
+    "lng": 30.2219,
+    "lat": 48.7484,
+    "zoom": 8,
+    "summary": "15 July–8 August 1941, Uman–Podvysokoye, Ukraine. German 1st Panzer Group and 17th Army encircled Soviet 6th and 12th Armies south of Uman, capturing over 100,000 prisoners and opening the Dnieper bend.",
+    "source": "Stahel, Kiev 1941 (2012), ch. 4; Ziemke & Bauer, Moscow to Stalingrad (1987), ch. 3; Glantz & House, When Titans Clashed (2015), ch. 4.",
+    "confidence": "high",
+    "units": [
+      "de-1st-panzer-army"
+    ]
+  },
+  {
+    "id": "vyazma-bryansk-1941",
+    "name": "Battles of Vyazma and Bryansk",
+    "theater": "eastern-front",
+    "date": "1941-10-02",
+    "lng": 34.2951,
+    "lat": 55.2104,
+    "zoom": 7,
+    "summary": "2–23 October 1941, Vyazma and Bryansk. Opening phase of Operation Typhoon: German 2nd, 3rd, and 4th Panzer Groups encircled the bulk of Soviet Western, Reserve, and Bryansk Fronts in twin pockets, taking over 650,000 prisoners while stubborn resistance inside the rings bought Stavka crucial days to man the Mozhaisk Line.",
+    "source": "Stahel, Operation Typhoon (2013), ch. 2–5; Ziemke & Bauer, Moscow to Stalingrad (1987), ch. 5; Erickson, The Road to Stalingrad, ch. 6.",
+    "confidence": "high",
+    "units": [
+      "de-2nd-panzer-army",
+      "de-4th-panzer-army",
+      "de-2-ss-panzer"
+    ]
+  },
+  {
+    "id": "kerch-1942",
+    "name": "Battle of the Kerch Peninsula (Operation Trappenjagd)",
+    "theater": "eastern-front",
+    "date": "1942-05-08",
+    "lng": 35.6167,
+    "lat": 45.2167,
+    "zoom": 9,
+    "summary": "8–19 May 1942, Parpach–Kerch Peninsula, Crimea. Manstein's German 11th Army, supported by Richthofen's VIII Air Corps, shattered three armies of the Soviet Crimean Front, capturing over 150,000 prisoners and freeing 11th Army for the final assault on Sevastopol.",
+    "source": "Forczyk, Where the Iron Crosses Grow: The Crimea 1941–44 (2014), ch. 6; Ziemke & Bauer, Moscow to Stalingrad (1987), ch. 12.",
+    "confidence": "high",
+    "units": [
+      "de-11th-army"
+    ]
+  },
+  {
+    "id": "operation-uranus",
+    "name": "Operation Uranus",
+    "theater": "eastern-front",
+    "date": "1942-11-19",
+    "lng": 43.5264,
+    "lat": 48.6911,
+    "zoom": 7,
+    "summary": "19–23 November 1942, Serafimovich–Kalach-na-Donu–Sovetsky. Strategic Soviet double envelopment by Southwestern, Don, and Stalingrad Fronts that crushed Romanian Third and Fourth Armies on the flanks and linked up at Kalach–Sovetsky on 23 November, encircling German 6th Army at Stalingrad.",
+    "source": "Glantz & House, Endgame at Stalingrad, Book One (2014), ch. 4–6; Ziemke, Stalingrad to Berlin (1968), ch. 3; Erickson, The Road to Stalingrad, ch. 10.",
+    "confidence": "high",
+    "units": [
+      "su-65th-army",
+      "su-62nd",
+      "de-6th-army",
+      "ro-3rd-army"
+    ]
+  },
+  {
+    "id": "operation-mars",
+    "name": "Operation Mars (Second Rzhev–Sychevka Offensive)",
+    "theater": "eastern-front",
+    "date": "1942-11-25",
+    "lng": 34.3275,
+    "lat": 56.2624,
+    "zoom": 8,
+    "summary": "25 November–20 December 1942, Rzhev–Bely–Sychevka salient. Parallel offensive to Operation Uranus led by Marshal Zhukov's Western and Kalinin Fronts against German 9th Army (reinforced by Großdeutschland and panzer divisions); repulsed with heavy Soviet losses (contested: Glantz ~335,000 total casualties; Krivosheev ~215,000).",
+    "source": "Glantz, Zhukov's Greatest Defeat: The Red Army's Epic Disaster in Operation Mars, 1942 (1999); Krivosheev, Soviet Casualties and Combat Losses (1997).",
+    "confidence": "high",
+    "units": [
+      "de-grossdeutschland"
+    ]
+  },
+  {
+    "id": "winter-storm",
+    "name": "Operation Winter Storm (Unternehmen Wintergewitter)",
+    "theater": "eastern-front",
+    "date": "1942-12-12",
+    "lng": 43.1419,
+    "lat": 47.6317,
+    "zoom": 8,
+    "summary": "12–23 December 1942, Kotelnikovo–Myshkova River. German 4th Panzer Army (LVII Panzer Corps) drove north-east to relieve encircled 6th Army at Stalingrad, reaching the Myshkova River 48 km from the pocket on 19 December before Soviet 2nd Guards Army and Operation Little Saturn forced a retreat.",
+    "source": "Glantz & House, Endgame at Stalingrad, Book Two (2014), ch. 8–9; Ziemke, Stalingrad to Berlin (1968), ch. 3.",
+    "confidence": "high",
+    "units": [
+      "de-4th-panzer-army",
+      "de-6th-army"
+    ]
+  },
+  {
+    "id": "prokhorovka",
+    "name": "Battle of Prokhorovka",
+    "theater": "eastern-front",
+    "date": "1943-07-12",
+    "lng": 36.7333,
+    "lat": 51.0333,
+    "zoom": 10,
+    "summary": "12 July 1943, Prokhorovka (Southern Face of Kursk). Climax of the southern Kursk battle: Soviet 5th Guards Tank Army counter-attacked II SS Panzer Corps (1st, 2nd, and 3rd SS). Archival research (Glantz & House; Zetterling & Frankson) shows heavy Soviet tank losses (~300–400 damaged/destroyed) vs far fewer permanent German write-offs, yet the clash halted II SS Panzer Corps's advance.",
+    "source": "Glantz & House, The Battle of Kursk (1999), ch. 8; Zetterling & Frankson, Kursk 1943: A Statistical Analysis (2000), ch. 5.",
+    "confidence": "high",
+    "units": [
+      "su-5th-guards-tank",
+      "su-13th-guards-rifle",
+      "de-4th-panzer-army",
+      "de-2-ss-panzer"
+    ]
+  },
+  {
+    "id": "operation-kutuzov",
+    "name": "Operation Kutuzov (Orel Strategic Offensive)",
+    "theater": "eastern-front",
+    "date": "1943-07-12",
+    "lng": 36.0692,
+    "lat": 52.9651,
+    "zoom": 7,
+    "summary": "12 July–18 August 1943, Orel Salient. Soviet Western, Bryansk, and Central Fronts struck German 2nd Panzer and 9th Armies in the Orel bulge, forcing Hitler to abandon Operation Citadel and liberating Orel on 5 August.",
+    "source": "Glantz & House, The Battle of Kursk (1999), ch. 10; Ziemke, Stalingrad to Berlin (1968), ch. 8; Erickson, The Road to Berlin, ch. 3.",
+    "confidence": "high",
+    "units": [
+      "su-3rd-guards-tank",
+      "su-65th-army",
+      "de-2nd-panzer-army"
+    ]
+  },
+  {
+    "id": "kamenets-podolsky",
+    "name": "Kamenets-Podolsky Pocket (Hube's Pocket)",
+    "theater": "eastern-front",
+    "date": "1944-03-25",
+    "lng": 26.585,
+    "lat": 48.6833,
+    "zoom": 8,
+    "summary": "25 March–15 April 1944, Kamenets-Podolsky–Buchach, Western Ukraine. Soviet 1st and 2nd Ukrainian Fronts encircled Gen. Hube's 1st Panzer Army (~200,000 men) north of the Dniester; fighting westwards as a 'wandering pocket' while II SS Panzer Corps struck east from Tarnopol, most personnel escaped though heavy equipment was lost.",
+    "source": "Ziemke, Stalingrad to Berlin (1968), ch. 13; Glantz & House, When Titans Clashed (2015), ch. 12; Erickson, The Road to Berlin, ch. 4.",
+    "confidence": "high",
+    "units": [
+      "de-1st-panzer-army",
+      "su-1st-guards-tank",
+      "su-3rd-guards-tank"
+    ]
+  },
+  {
+    "id": "bobruisk-1944",
+    "name": "Bobruisk Offensive (Operation Bagration)",
+    "theater": "eastern-front",
+    "date": "1944-06-24",
+    "lng": 29.2214,
+    "lat": 53.1384,
+    "zoom": 9,
+    "summary": "24–29 June 1944, Rogachev–Parichi–Bobruisk, Belorussia. Rokossovsky's 1st Belorussian Front (including 65th Army) executed a twin-pincer breakthrough across swampy terrain, encircling and destroying German 9th Army's XXXV and XLI Panzer Corps around Bobruisk.",
+    "source": "Glantz & Orenstein, Belorussia 1944: The Soviet General Staff Study (2001), ch. 2–3; Ziemke, Stalingrad to Berlin (1968), ch. 15.",
+    "confidence": "high",
+    "units": [
+      "su-1st-belorussian",
+      "su-65th-army"
+    ]
+  },
+  {
+    "id": "spring-awakening",
+    "name": "Operation Spring Awakening (Frühlingserwachen)",
+    "theater": "eastern-front",
+    "date": "1945-03-06",
+    "lng": 18.2333,
+    "lat": 47,
+    "zoom": 8,
+    "summary": "6–16 March 1945, Lake Balaton–Székesfehérvár, Hungary. Germany's final major Eastern Front offensive: 6th SS Panzer Army (including 2nd SS Das Reich) and 6th Army attacked Soviet 3rd Ukrainian Front in deep mud to protect Hungarian oilfields, stalling before the Soviet Vienna Offensive swept them back into Austria.",
+    "source": "Ziemke, Stalingrad to Berlin (1968), ch. 21; Erickson, The Road to Berlin (1983), ch. 11; Glantz & House, When Titans Clashed, ch. 15.",
+    "confidence": "high",
+    "units": [
+      "de-2-ss-panzer"
+    ]
+  },
+  {
+    "id": "konigsberg-1945",
+    "name": "Battle of Königsberg",
+    "theater": "eastern-front",
+    "date": "1945-04-06",
+    "lng": 20.4522,
+    "lat": 54.7104,
+    "zoom": 10,
+    "summary": "6–9 April 1945, Königsberg, East Prussia. After isolating East Prussia and destroying the Heiligenbeil pocket, Marshal Vasilevsky's 3rd Belorussian Front stormed the ring fortress of Königsberg in four days of concentrated artillery, air, and assault-group combat; Gen. Otto Lasch surrendered the garrison on 9 April.",
+    "source": "Erickson, The Road to Berlin (1983), ch. 11; Ziemke, Stalingrad to Berlin (1968), ch. 21; Glantz & House, When Titans Clashed, ch. 15.",
+    "confidence": "high",
+    "units": [
+      "de-grossdeutschland"
+    ]
+  },
+  {
+    "id": "seelow-heights",
+    "name": "Battle of the Seelow Heights",
+    "theater": "eastern-front",
+    "date": "1945-04-16",
+    "lng": 14.3806,
+    "lat": 52.5342,
+    "zoom": 10,
+    "summary": "16–19 April 1945, Seelow Heights (Oderbruch). Opening battle of the Berlin Offensive: Marshal Zhukov's 1st Belorussian Front (8th Guards Army, 1st Guards Tank Army) assaulted Gen. Heinrici's deeply echeloned 9th Army defences on the escarpment above the Oder, breaking through on 19 April after heavy casualties.",
+    "source": "Erickson, The Road to Berlin (1983), ch. 12; Ziemke, Stalingrad to Berlin (1968), ch. 22; Glantz & House, When Titans Clashed, ch. 16.",
+    "confidence": "high",
+    "units": [
+      "su-1st-belorussian",
+      "su-8th-guards",
+      "su-1st-guards-tank"
+    ]
+  },
+  {
+    "id": "halbe-1945",
+    "name": "Battle of Halbe",
+    "theater": "eastern-front",
+    "date": "1945-04-24",
+    "lng": 13.7,
+    "lat": 52.1067,
+    "zoom": 10,
+    "summary": "24 April–1 May 1945, Halbe–Märkisch Buchholz forests south-east of Berlin. Encircled by 1st Belorussian and 1st Ukrainian Fronts, German 9th Army (Gen. Theodor Busse) fought a desperate westward breakout through dense woods to reach 12th Army; roughly 25,000–30,000 troops broke through while tens of thousands were killed or captured.",
+    "source": "Erickson, The Road to Berlin (1983), ch. 13; Ziemke, Stalingrad to Berlin (1968), ch. 23; Glantz & House, When Titans Clashed, ch. 16.",
+    "confidence": "high",
+    "units": [
+      "su-1st-belorussian",
+      "su-3rd-guards-tank"
+    ]
   }
 ]

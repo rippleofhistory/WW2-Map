@@ -1,1 +1,2954 @@
-[]
+[
+  {
+    "id": "de-1st-panzer-army",
+    "name": "German 1st Panzer Army",
+    "abbr": "1 PzAOK",
+    "nation": "Germany",
+    "side": "axis",
+    "echelon": "army",
+    "parent": "Army Group South / Army Group A / Army Group North Ukraine / Army Group Centre",
+    "theater": "eastern-front",
+    "source": "Ziemke & Bauer, Moscow to Stalingrad; Ziemke, Stalingrad to Berlin; Glantz & House, When Titans Clashed; Stahel, Kiev 1941; 1st Panzer Army KTB (BA-MA RH 21-1).",
+    "track": [
+      {
+        "date": "1941-06-22",
+        "lng": 24.3222,
+        "lat": 50.8481,
+        "note": "Designated 1st Panzer Group (Col. Gen. Ewald von Kleist), spearheaded Army Group South across the Western Bug into Ukraine.",
+        "source": "Ziemke & Bauer, Moscow to Stalingrad (1987), ch. 1; Glantz, Barbarossa, ch. 2.",
+        "place": "Sokal–Vladimir-Volynsky (Bug River)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-06-26",
+        "lng": 25.1475,
+        "lat": 50.0833,
+        "note": "III and XLVIII Motorised Corps fought the largest tank battle of 1941 around Brody–Dubno–Lutsk, defeating five uncoordinated Soviet mechanised corps.",
+        "source": "Glantz, Barbarossa (2001), ch. 2; Stahel, Kiev 1941, ch. 2.",
+        "place": "Brody–Dubno",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-08-02",
+        "lng": 30.2219,
+        "lat": 48.7484,
+        "note": "Swinging south-east from Berdichev, 1st Panzer Group linked up with 17th Army near Pervomaisk, encircling Soviet 6th and 12th Armies in the Uman pocket (over 100,000 POWs by 8 August).",
+        "source": "Stahel, Kiev 1941 (2012), ch. 4; Ziemke & Bauer, Moscow to Stalingrad, ch. 3.",
+        "place": "Uman (Pervomaisk–Podvysokoye)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-09-15",
+        "lng": 33.2667,
+        "lat": 50.3603,
+        "note": "Breaking north out of the Kremenchug Dnieper bridgehead, 1st Panzer Group linked up with Guderian's 2nd Panzer Group at Lokhvitsa, sealing the vast Kiev pocket.",
+        "source": "Stahel, Kiev 1941 (2012), ch. 8; Glantz & House, When Titans Clashed, ch. 5.",
+        "place": "Lokhvitsa (Kiev Encirclement)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-10-07",
+        "lng": 36.7844,
+        "lat": 46.7556,
+        "note": "Redesignated 1st Panzer Army on 5 October, Kleist's panzers raced south from Dnepropetrovsk to the Sea of Azov, encircling Soviet 18th Army near Chernigovka.",
+        "source": "Ziemke & Bauer, Moscow to Stalingrad (1987), ch. 5; Erickson, The Road to Stalingrad, ch. 6.",
+        "place": "Osipenko (Berdyansk, Sea of Azov)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-11-21",
+        "lng": 39.7015,
+        "lat": 47.2357,
+        "note": "1st Panzer Army captured Rostov-on-Don on 20–21 November, but a Soviet Southern Front counter-offensive retook the city on 28–29 November, forcing Kleist's withdrawal to the Mius River by 1–2 December.",
+        "source": "Ziemke & Bauer, Moscow to Stalingrad (1987), ch. 6; Glantz & House, When Titans Clashed, ch. 6.",
+        "place": "Rostov-on-Don",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-05-17",
+        "lng": 37.6167,
+        "lat": 48.85,
+        "note": "Attacking north from the Kramatorsk–Slavyansk line in Operation Fridericus, 1st Panzer Army cut the base of the Izium salient and trapped three Soviet armies.",
+        "source": "Glantz, Kharkov 1942 (1998), ch. 6–8; Ziemke & Bauer, Moscow to Stalingrad, ch. 12.",
+        "place": "Slavyansk–Barvenkovo (Second Kharkov)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-08-09",
+        "lng": 40.1058,
+        "lat": 44.6098,
+        "note": "Driving south of the Don in Operation Edelweiss, 1st Panzer Army captured the sabotaged Maikop oilfields and pushed east towards the Terek River.",
+        "source": "Ziemke & Bauer, Moscow to Stalingrad (1987), ch. 16; Glantz & House, To the Gates of Stalingrad, ch. 8.",
+        "place": "Maikop (North Caucasus)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-11-02",
+        "lng": 44.6818,
+        "lat": 43.0205,
+        "note": "1st Panzer Army's III Panzer Corps reached Gizel on the outskirts of Ordzhonikidze — the deepest German penetration into the Caucasus — before being halted and forced back.",
+        "source": "Ziemke & Bauer, Moscow to Stalingrad (1987), ch. 19; Erickson, The Road to Stalingrad, ch. 10.",
+        "place": "Ordzhonikidze (Vladikavkaz) Approach",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-02-04",
+        "lng": 39.7015,
+        "lat": 47.2357,
+        "note": "Now under Gen. Eberhard von Mackensen, 1st Panzer Army completed a fighting retreat of over 600 km out of the Caucasus through the Rostov bottleneck to the Donets.",
+        "source": "Ziemke, Stalingrad to Berlin (1968), ch. 5; Erickson, The Road to Berlin, ch. 2.",
+        "place": "Rostov-on-Don (Caucasus Evacuation)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-09-25",
+        "lng": 35.0462,
+        "lat": 48.4647,
+        "note": "After defending the Donets–Mius line through summer 1943, 1st Panzer Army withdrew across the Dnieper into the Dnieper bend.",
+        "source": "Ziemke, Stalingrad to Berlin (1968), ch. 9–10; Erickson, The Road to Berlin, ch. 3.",
+        "place": "Dnepropetrovsk–Zaporozhye (Dnieper Bend)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-03-25",
+        "lng": 26.585,
+        "lat": 48.6833,
+        "note": "Commanded by Gen. Hans-Valentin Hube, 1st Panzer Army (approx. 200,000 men) was encircled north of the Dniester by 1st and 2nd Ukrainian Fronts; it executed a westward 'wandering pocket' breakout to Buchach by 6–15 April.",
+        "source": "Ziemke, Stalingrad to Berlin (1968), ch. 13; Glantz & House, When Titans Clashed, ch. 12.",
+        "place": "Kamenets-Podolsky (Hube's Pocket)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-09-08",
+        "lng": 21.6997,
+        "lat": 49.4167,
+        "note": "Defending the Carpathian mountain passes under Gen. Gotthard Heinrici, 1st Panzer Army fought a stubborn defensive battle against 1st and 4th Ukrainian Fronts at Dukla Pass.",
+        "source": "Ziemke, Stalingrad to Berlin (1968), ch. 17; Erickson, The Road to Berlin, ch. 8.",
+        "place": "Dukla Pass (Carpathians)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1945-04-30",
+        "lng": 18.2625,
+        "lat": 49.8209,
+        "note": "Retreating through Slovakia and Upper Silesia, 1st Panzer Army fought delaying actions around Moravská Ostrava and Olomouc until the German capitulation on 8 May 1945.",
+        "source": "Ziemke, Stalingrad to Berlin (1968), ch. 23; Erickson, The Road to Berlin, ch. 13.",
+        "place": "Moravská Ostrava (Moravia)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "de-2nd-panzer-army",
+    "name": "German 2nd Panzer Army",
+    "abbr": "2 PzAOK",
+    "nation": "Germany",
+    "side": "axis",
+    "echelon": "army",
+    "parent": "Army Group Centre",
+    "theater": "eastern-front",
+    "source": "Ziemke & Bauer, Moscow to Stalingrad; Stahel, Operation Barbarossa and Germany's Defeat in the East; Stahel, Kiev 1941; Glantz & House, The Battle of Kursk; 2nd Panzer Army KTB (BA-MA RH 21-2).",
+    "track": [
+      {
+        "date": "1941-06-22",
+        "lng": 23.6877,
+        "lat": 52.0976,
+        "note": "Designated 2nd Panzer Group (Col. Gen. Heinz Guderian), crossed the Bug north and south of Brest-Litovsk on the southern wing of Army Group Centre.",
+        "source": "Stahel, Operation Barbarossa and Germany's Defeat in the East (2009), ch. 5; Ziemke & Bauer, Moscow to Stalingrad, ch. 1.",
+        "place": "Brest-Litovsk (Bug River)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-06-28",
+        "lng": 27.5586,
+        "lat": 53.9006,
+        "note": "Driving through Slonim and Baranovichi, 2nd Panzer Group linked up with Hoth's 3rd Panzer Group at Minsk, sealing the Białystok–Minsk pocket.",
+        "source": "Glantz, Barbarossa (2001), ch. 2; Ziemke & Bauer, Moscow to Stalingrad, ch. 1.",
+        "place": "Minsk (Southern Pincer)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-07-10",
+        "lng": 30.3314,
+        "lat": 53.9007,
+        "note": "Guderian's XLVI, XLVII, and XXIV Motorised Corps forced the Dnieper on a broad front around Mogilev, Kopys, and Stary Bykhov, opening the Battle of Smolensk.",
+        "source": "Glantz, Barbarossa Derailed, Vol. 1 (2010), ch. 2; Stahel, Operation Barbarossa, ch. 6.",
+        "place": "Mogilev–Shklov (Dnieper Crossing)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-07-16",
+        "lng": 32.0401,
+        "lat": 54.7818,
+        "note": "29th Motorised Division captured Smolensk on 16 July and 10th Panzer Division seized the Yelnya bridgehead across the Desna on 19 July, where Soviet counter-attacks inflicted heavy losses through August.",
+        "source": "Glantz, Barbarossa Derailed, Vol. 1 (2010), ch. 3–4; Stahel, Operation Barbarossa, ch. 7.",
+        "place": "Smolensk–Yelnya",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-08-25",
+        "lng": 32.6833,
+        "lat": 52.8472,
+        "note": "Following Hitler's 21 August directive, 2nd Panzer Group pivoted south from the Smolensk–Roslavl sector across the Desna towards Konotop and Romny.",
+        "source": "Stahel, Kiev 1941 (2012), ch. 5; Ziemke & Bauer, Moscow to Stalingrad, ch. 4.",
+        "place": "Unecha–Starodub (Turn South to Kiev)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-09-15",
+        "lng": 33.2667,
+        "lat": 50.3603,
+        "note": "3rd Panzer Division (2nd Panzer Group) met 16th Panzer Division (1st Panzer Group) at Lokhvitsa, completing the encirclement of Soviet Southwestern Front.",
+        "source": "Stahel, Kiev 1941 (2012), ch. 8; Glantz & House, When Titans Clashed, ch. 5.",
+        "place": "Lokhvitsa (Kiev Pocket Sealed)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-09-30",
+        "lng": 33.9167,
+        "lat": 51.6781,
+        "note": "Opening Operation Typhoon two days ahead of the rest of Army Group Centre, 2nd Panzer Group drove north-east towards Orel and Bryansk.",
+        "source": "Stahel, Operation Typhoon (2013), ch. 2; Ziemke & Bauer, Moscow to Stalingrad, ch. 5.",
+        "place": "Glukhov–Sevsk (Operation Typhoon)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-10-03",
+        "lng": 36.0692,
+        "lat": 52.9651,
+        "note": "4th Panzer Division captured Orel intact on 3 October; two days later (5 October) 2nd Panzer Group was redesignated 2nd Panzer Army before running into Katukov's 4th Tank Brigade at Mtsensk.",
+        "source": "Stahel, Operation Typhoon (2013), ch. 3; Ziemke & Bauer, Moscow to Stalingrad, ch. 5.",
+        "place": "Orel",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-10-30",
+        "lng": 37.6173,
+        "lat": 54.1931,
+        "note": "2nd Panzer Army's assault on Tula was repulsed by Soviet 50th Army and local militia; Guderian then attempted to bypass the city from the east via Venev and Kashira.",
+        "source": "Stahel, The Battle for Moscow (2015), ch. 2 & 6; Erickson, The Road to Stalingrad, ch. 7.",
+        "place": "Tula",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-12-06",
+        "lng": 38.2667,
+        "lat": 54.35,
+        "note": "Struck by Soviet 10th Army and 1st Guards Cavalry Corps around Venev and Mikhailov, 2nd Panzer Army retreated south-west; Hitler dismissed Guderian on 25 December (replaced by Gen. Rudolf Schmidt).",
+        "source": "Ziemke & Bauer, Moscow to Stalingrad (1987), ch. 7; Erickson, The Road to Stalingrad, ch. 7.",
+        "place": "Venev–Stalinogorsk (Moscow Counter-Offensive)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-02-15",
+        "lng": 35.7372,
+        "lat": 53.7481,
+        "note": "Stabilising the Orel salient after the winter crisis, 2nd Panzer Army held the northern and eastern faces of the Orel bulge through 1942 and spring 1943.",
+        "source": "Ziemke & Bauer, Moscow to Stalingrad (1987), ch. 10; Glantz & House, The Battle of Kursk, ch. 2.",
+        "place": "Zhizdra–Bolkhov–Orel Defensive Line",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-07-12",
+        "lng": 36.0033,
+        "lat": 53.4431,
+        "note": "Hit by Soviet Western and Bryansk Fronts in Operation Kutuzov, 2nd Panzer Army was driven out of the Orel salient (Orel evacuated 5 August) and transferred to the Balkans in August 1943.",
+        "source": "Glantz & House, The Battle of Kursk (1999), ch. 10; Ziemke, Stalingrad to Berlin, ch. 8.",
+        "place": "Bolkhov–Orel Salient (Operation Kutuzov)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "de-11th-army",
+    "name": "German 11th Army",
+    "abbr": "11 AOK",
+    "nation": "Germany",
+    "side": "axis",
+    "echelon": "army",
+    "parent": "Army Group South / OKH Reserve",
+    "theater": "eastern-front",
+    "source": "Ziemke & Bauer, Moscow to Stalingrad; Forczyk, Where the Iron Crosses Grow: The Crimea 1941–44; Glantz, The Battle for Leningrad; 11th Army KTB (BA-MA RH 20-11).",
+    "track": [
+      {
+        "date": "1941-07-02",
+        "lng": 27.5879,
+        "lat": 47.1585,
+        "note": "11th Army (Col. Gen. Eugen Ritter von Schobert), deployed in Romania, crossed the Prut River into Bessarabia alongside Romanian 3rd and 4th Armies.",
+        "source": "Ziemke & Bauer, Moscow to Stalingrad (1987), ch. 1; Forczyk, Where the Iron Crosses Grow (2014), ch. 2.",
+        "place": "Iași–Prut River (Operation München)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-08-16",
+        "lng": 31.9946,
+        "lat": 46.975,
+        "note": "11th Army captured the Black Sea naval port of Nikolayev and drove east towards the lower Dnieper.",
+        "source": "Ziemke & Bauer, Moscow to Stalingrad (1987), ch. 3; Forczyk, Where the Iron Crosses Grow, ch. 2.",
+        "place": "Nikolayev (Southern Bug)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-08-30",
+        "lng": 33.4278,
+        "lat": 46.8422,
+        "note": "11th Army forced the lower Dnieper at Berislav; after Schobert was killed in a plane crash on 12 September, Gen. Erich von Manstein took command on 17 September.",
+        "source": "Ziemke & Bauer, Moscow to Stalingrad (1987), ch. 4; Forczyk, Where the Iron Crosses Grow, ch. 3.",
+        "place": "Berislav (Lower Dnieper Crossing)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-09-24",
+        "lng": 33.6889,
+        "lat": 46.1575,
+        "note": "LIV Army Corps of 11th Army assaulted the heavily fortified Perekop Isthmus, finally breaking through the Ishun positions in late October.",
+        "source": "Forczyk, Where the Iron Crosses Grow (2014), ch. 3; Ziemke & Bauer, Moscow to Stalingrad, ch. 5.",
+        "place": "Perekop Isthmus (Crimea)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-11-01",
+        "lng": 34.1024,
+        "lat": 44.9521,
+        "note": "Pouring into the Crimean steppe, 11th Army captured Simferopol and drove Soviet forces back into Sevastopol and across the Kerch Strait.",
+        "source": "Forczyk, Where the Iron Crosses Grow (2014), ch. 4; Ziemke & Bauer, Moscow to Stalingrad, ch. 5.",
+        "place": "Simferopol (Crimea)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-12-17",
+        "lng": 33.5254,
+        "lat": 44.6167,
+        "note": "11th Army launched a major assault on Sevastopol's northern forts, but Soviet amphibious landings at Kerch and Feodosiya (26–30 December) forced Manstein to halt the storm.",
+        "source": "Forczyk, Where the Iron Crosses Grow (2014), ch. 5; Ziemke & Bauer, Moscow to Stalingrad, ch. 7.",
+        "place": "Sevastopol (First Major Assault)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-05-08",
+        "lng": 35.6167,
+        "lat": 45.2167,
+        "note": "In Operation Trappenjagd (Bustard Hunt), 11th Army shattered the Soviet Crimean Front on the Kerch Peninsula, taking over 150,000 prisoners by 19 May.",
+        "source": "Forczyk, Where the Iron Crosses Grow (2014), ch. 6; Ziemke & Bauer, Moscow to Stalingrad, ch. 12.",
+        "place": "Parpach–Kerch Peninsula (Operation Trappenjagd)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-06-07",
+        "lng": 33.5254,
+        "lat": 44.6167,
+        "note": "Backed by massive siege artillery (including 800 mm Dora) and VIII Air Corps, 11th Army launched the final assault on Sevastopol.",
+        "source": "Forczyk, Where the Iron Crosses Grow (2014), ch. 7; Ziemke & Bauer, Moscow to Stalingrad, ch. 13.",
+        "place": "Sevastopol (Operation Störfang)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-07-04",
+        "lng": 33.385,
+        "lat": 44.5833,
+        "note": "Sevastopol fell on 1–4 July 1942 with final organised resistance ending at Cape Chersonese; Manstein was promoted Field Marshal.",
+        "source": "Forczyk, Where the Iron Crosses Grow (2014), ch. 7; Ziemke & Bauer, Moscow to Stalingrad, ch. 13.",
+        "place": "Cape Chersonese, Sevastopol",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-09-21",
+        "lng": 31.0833,
+        "lat": 59.9083,
+        "note": "Transferred north for Operation Nordlicht against Leningrad, 11th Army was diverted instead to defeat Soviet 2nd Shock Army in the Sinyavino offensive before its HQ became Army Group Don in November.",
+        "source": "Glantz, The Battle for Leningrad (2002), ch. 7; Ziemke & Bauer, Moscow to Stalingrad, ch. 18.",
+        "place": "Sinyavino (Leningrad Front)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "su-13th-guards",
+    "name": "13th Guards Rifle Division (62nd Army / 5th Guards Army)",
+    "abbr": "13 GDS RIF",
+    "nation": "Soviet Union",
+    "side": "soviet",
+    "echelon": "division",
+    "parent": "62nd Army (Stalingrad) / 5th Guards Army (1943–1945)",
+    "theater": "eastern-front",
+    "source": "TsAMO RF (13th Guards Rifle Division Combat Journals, 1942–1945); David M. Glantz & Jonathan M. House, Armageddon in Stalingrad; A. I. Rodimtsev, Gvardeitsy stoyali nasmert",
+    "track": [
+      {
+        "date": "1942-09-14",
+        "lng": 44.5719,
+        "lat": 48.7058,
+        "note": "Assembled opposite burning Stalingrad under Luftwaffe bombing; advance battalions of 42nd and 34th Guards Rifle Regiments embarked on ferries and barges after dusk to reinforce 62nd Army's crumbling central bridgehead.",
+        "source": "TsAMO RF Fond 1072; Glantz & House, Armageddon in Stalingrad",
+        "place": "Krasnaya Sloboda, east bank of the River Volga, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-09-15",
+        "lng": 44.525,
+        "lat": 48.7044,
+        "note": "Fought straight off the Volga barges into German 71st Infantry Division machine-gun positions along the embankment, clearing the riverside cliffs and establishing Rodimtsev's HQ in a drainage culvert.",
+        "source": "TsAMO RF Fond 1072; Chuikov, The Beginning of the Road; Glantz & House, Armageddon in Stalingrad",
+        "place": "Central Landing Stage and city centre, Stalingrad, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-09-16",
+        "lng": 44.5133,
+        "lat": 48.7125,
+        "note": "1st Battalion, 42nd Guards Rifle Regiment (under Sr Lt Anton Dragan) battled German 71st Infantry Division for Railway Station No. 1; the shattered building changed hands repeatedly over four days before the survivors were forced into the Univermag and Nail Factory.",
+        "source": "TsAMO RF Fond 1072; Glantz & House, Armageddon in Stalingrad",
+        "place": "Railway Station No. 1, central Stalingrad, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-09-20",
+        "lng": 44.537,
+        "lat": 48.7423,
+        "note": "39th Guards Rifle Regiment alongside 112th Rifle Division fought savage seesaw assaults on the shell-churned slopes of Mamayev Kurgan against German 295th Infantry Division.",
+        "source": "TsAMO RF Fond 1072; Glantz & House, Armageddon in Stalingrad",
+        "place": "Mamayev Kurgan (Height 102), Stalingrad, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-09-27",
+        "lng": 44.5314,
+        "lat": 48.7158,
+        "note": "42nd Guards Rifle Regiment seized and fortified the four-storey apartment building on 9 January Square ('Pavlov's House'), turning it into an interlocking fortress with Zabolotny's House and Mill No. 4 that held out until late November.",
+        "source": "TsAMO RF Fond 1072; Glantz & House, Armageddon in Stalingrad",
+        "place": "Pavlov's House (9 January Square) and Mill No. 4, Stalingrad, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-11-25",
+        "lng": 44.5289,
+        "lat": 48.7186,
+        "note": "Following the Soviet Operation Uranus encirclement of German Sixth Army, 13th Guards launched local counterattacks out of Pavlov's House and the central bank to clear German strongpoints around the Milk House.",
+        "source": "TsAMO RF Fond 1072; Glantz & House, Endgame at Stalingrad",
+        "place": "9 January Square to Dolgiy Gully, Stalingrad, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-01-26",
+        "lng": 44.534,
+        "lat": 48.7435,
+        "note": "During Operation Koltso, 13th Guards Rifle Division linked up on the western slopes of Mamayev Kurgan with 21st Army's 52nd Guards Rifle Division, splitting the encircled German Sixth Army into two pockets ahead of the final surrender on 2 February.",
+        "source": "TsAMO RF Fond 1072; Glantz & House, Endgame at Stalingrad",
+        "place": "Mamayev Kurgan (western slopes), Stalingrad, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-07-12",
+        "lng": 36.7333,
+        "lat": 51.0333,
+        "note": "Assigned to 5th Guards Army (32nd Guards Rifle Corps), defended the northern bank of the River Psel near Prokhorovka against II SS Panzer Corps during the climax of the Battle of Kursk.",
+        "source": "TsAMO RF Fond 1072; David M. Glantz & Jonathan M. House, The Battle of Kursk",
+        "place": "Prokhorovka sector (River Psel), Kursk Salient, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-09-23",
+        "lng": 34.5514,
+        "lat": 49.5883,
+        "note": "Stormed and liberated Poltava during the Chernigov–Poltava Offensive, earning the division the official battle honour 'Poltavskaya'.",
+        "source": "TsAMO RF Fond 1072; Soviet General Staff Operational Summary (23 Sep 1943)",
+        "place": "Poltava, Ukrainian SSR, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-09-29",
+        "lng": 33.4167,
+        "lat": 49.0667,
+        "note": "Forced an assault crossing of the wide River Dnieper near Kremenchug on improvised rafts and fishing boats under heavy German fire, securing a vital right-bank bridgehead.",
+        "source": "TsAMO RF Fond 1072; Soviet Official History of the Great Patriotic War",
+        "place": "Kremenchug (River Dnieper crossing), Ukrainian SSR, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-01-08",
+        "lng": 32.2623,
+        "lat": 48.5079,
+        "note": "Spearheaded 5th Guards Army's winter envelopment and capture of the major German transport hub at Kirovograd in central Ukraine.",
+        "source": "TsAMO RF Fond 1072; Soviet General Staff Operational Summary (8 Jan 1944)",
+        "place": "Kirovograd (Kropyvnytskyi), Ukrainian SSR, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-08-18",
+        "lng": 21.7486,
+        "lat": 50.6822,
+        "note": "Crossed the Vistula into the Sandomierz bridgehead during the Lvov–Sandomierz Offensive and defeated fierce German counterattacks including Tiger II tanks.",
+        "source": "TsAMO RF Fond 1072; 1st Ukrainian Front War Diary (Aug 1944)",
+        "place": "Sandomierz Bridgehead (River Vistula), Poland",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1945-01-25",
+        "lng": 17.4675,
+        "lat": 50.8608,
+        "note": "Following the Vistula–Oder breakthrough, assaulted across the ice-choked River Oder north of Brieg to establish one of 1st Ukrainian Front's first Silesian bridgeheads.",
+        "source": "TsAMO RF Fond 1072; 5th Guards Army Combat Journal (Jan 1945)",
+        "place": "Brieg (Brzeg) and Linden, River Oder, Silesia, Germany (Poland)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1945-05-08",
+        "lng": 13.7373,
+        "lat": 51.0504,
+        "note": "After fighting across the River Neisse and Spree during the Berlin Offensive, advanced through Dresden into northern Bohemia as part of the Prague Offensive, ending the war on 9 May 1945.",
+        "source": "TsAMO RF Fond 1072; 1st Ukrainian Front Combat Journal (May 1945)",
+        "place": "Dresden to Prague approaches (Saxony / Bohemia)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "de-71-inf",
+    "name": "71st Infantry Division (German 6th Army)",
+    "abbr": "71 ID",
+    "nation": "Germany",
+    "side": "axis",
+    "echelon": "division",
+    "parent": "LI Army Corps, German 6th Army",
+    "theater": "eastern-front",
+    "source": "BA-MA RH 26-71 (71. Infanterie-Division Kriegstagebücher, 1942–1943); David M. Glantz & Jonathan M. House, Armageddon in Stalingrad (2009)",
+    "track": [
+      {
+        "date": "1942-05-12",
+        "lng": 36.2304,
+        "lat": 49.9935,
+        "note": "Freshly transferred from France to Army Group South, 71st Infantry Division helps halt Marshal Timoshenko's Kharkov offensive and seal the Barvenkovo encirclement.",
+        "source": "BA-MA RH 26-71 (71. Infanterie-Division KTB, May 1942); Glantz, Kharkov 1942",
+        "place": "Kharkov defensive sector (Second Battle of Kharkov), Ukrainian SSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-06-28",
+        "lng": 36.9417,
+        "lat": 50.2889,
+        "note": "Advances eastward at the spearhead of LI Army Corps as 6th Army launches Operation Blau across the Donets and Oskol rivers toward the Don Bend.",
+        "source": "BA-MA RH 26-71 (71. Infanterie-Division KTB, Jun–Jul 1942); Glantz & House, To the Gates of Stalingrad",
+        "place": "Volchansk and Oskol River axis (Operation Blau), USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-08-07",
+        "lng": 43.5264,
+        "lat": 48.6911,
+        "note": "Participates in LI Corps' destruction of Soviet 62nd Army elements west of the Don near Kalach, clearing the western bank for the assault crossing.",
+        "source": "BA-MA RH 26-71 (71. Infanterie-Division KTB, Aug 1942); Glantz & House, To the Gates of Stalingrad",
+        "place": "Kalach-on-Don (Don Bend encirclement), USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-08-21",
+        "lng": 43.8667,
+        "lat": 48.8833,
+        "note": "Forces an assault crossing of the Don River north of Kalach alongside 295th Infantry Division, establishing the bridgehead from which 16th Panzer Division dashes to the Volga.",
+        "source": "BA-MA RH 26-71 (71. Infanterie-Division KTB, 21 Aug 1942); Glantz & House, To the Gates of Stalingrad",
+        "place": "Vertiachy and Peskovatka Don crossing, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-09-13",
+        "lng": 44.4417,
+        "lat": 48.7167,
+        "note": "Enters the western outskirts of Stalingrad as LI Army Corps' central assault division driving straight toward the city centre and Volga ferry landings.",
+        "source": "BA-MA RH 26-71 (71. Infanterie-Division KTB, 13 Sep 1942); Glantz & House, Armageddon in Stalingrad",
+        "place": "Sadovaya and western suburbs of Stalingrad, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-09-14",
+        "lng": 44.5133,
+        "lat": 48.7125,
+        "note": "Seizes Railway Station No. 1 and pushes down the Tsaritsa Gorge to the Volga bank, briefly splitting Soviet 62nd Army before Maj-Gen Rodimtsev's 13th Guards Rifle Division ferries across to counterattack.",
+        "source": "BA-MA RH 26-71 (71. Infanterie-Division KTB, 14–15 Sep 1942); Glantz & House, Armageddon in Stalingrad",
+        "place": "Stalingrad Central Railway Station No. 1 and Tsaritsa Gorge, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-09-18",
+        "lng": 44.5042,
+        "lat": 48.6947,
+        "note": "Locked in ferocious close-quarters Rattenkrieg against 13th Guards Rifle Division; Railway Station No. 1 changes hands repeatedly amid burning rubble and point-blank grenade fights.",
+        "source": "BA-MA RH 26-71 (71. Infanterie-Division KTB, Sep 1942); Glantz & House, Armageddon in Stalingrad",
+        "place": "Central Landing Stage, Nail Factory and Railway Station No. 1, Stalingrad, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-09-22",
+        "lng": 44.4994,
+        "lat": 48.6939,
+        "note": "After bitter room-by-room fighting, secured the central city blocks and assisted in clearing the southern Grain Elevator complex.",
+        "source": "BA-MA RH 26-71 — Bundesarchiv-Militärarchiv (Freiburg) — Wehrmacht RH Series (https://www.bundesarchiv.de/en/)",
+        "place": "Grain Elevator & Central Stalingrad",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-09-27",
+        "lng": 44.5153,
+        "lat": 48.7072,
+        "note": "Secures Red Square, the Univermag Department Store and the central Volga embankment, though battered Soviet pockets cling to fortified apartment blocks to the north.",
+        "source": "BA-MA RH 26-71 (71. Infanterie-Division KTB, 27 Sep 1942); Glantz & House, Armageddon in Stalingrad",
+        "place": "Red Square and Univermag Department Store, central Stalingrad, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-11-23",
+        "lng": 44.5153,
+        "lat": 48.7072,
+        "note": "Trapped inside Stalingrad when Soviet pincers link up at Kalach; as air supply fails, rations drop to 100–150 grams of bread daily amid bitter winter cold.",
+        "source": "BA-MA RH 24-51 (LI. Armeekorps KTB, Nov–Dec 1942); Glantz & House, Endgame at Stalingrad",
+        "place": "Central Stalingrad (Encirclement in the Kessel, Operation Uranus), USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-01-10",
+        "lng": 44.4833,
+        "lat": 48.7083,
+        "note": "Rokossovsky's Don Front launches Operation Koltso; starving, frostbitten remnants of 71st Infantry Division are driven steadily back into the ruined central quarters of Stalingrad.",
+        "source": "BA-MA RH 24-51; Glantz & House, Endgame at Stalingrad",
+        "place": "Stalingrad western and central perimeter (Operation Koltso), USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-01-26",
+        "lng": 44.5083,
+        "lat": 48.7014,
+        "note": "As Soviet tanks split the Stalingrad pocket into northern and southern halves, GenLt Alexander von Hartmann walks upright onto an exposed railway embankment firing a rifle and is killed in action; Col Fritz Roske assumes command.",
+        "source": "Glantz & House, Endgame at Stalingrad (2014); Antony Beevor, Stalingrad",
+        "place": "Tsaritsa railway embankment, Stalingrad, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-01-31",
+        "lng": 44.5144,
+        "lat": 48.7069,
+        "note": "GenMaj Fritz Roske negotiates the surrender of the southern Stalingrad pocket at the Univermag basement, where Field Marshal Friedrich Paulus and 6th Army HQ are captured; 71st Infantry Division ceases to exist.",
+        "source": "Glantz & House, Endgame at Stalingrad (2014); BA-MA RH 26-71",
+        "place": "Univermag Department Store basement (Southern Pocket surrender), Stalingrad, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "su-62nd-army-8th-guards",
+    "name": "8th Guards Army (formerly 62nd Army, Chuikov)",
+    "abbr": "8 Gds Army / 62 Army",
+    "nation": "Soviet Union",
+    "side": "soviet",
+    "echelon": "army",
+    "parent": "Stalingrad Front / 3rd Ukrainian Front / 1st Belorussian Front",
+    "theater": "eastern-front",
+    "source": "TsAMO RF, Fond 345, Opis 5487 (62nd Army / 8th Guards Army War Diaries & Operational Summaries, 1942–1945); V. I. Chuikov, The Beginning of the Road (1963) & The End of the Third Reich (1967); D. M. Glantz, Armageddon in Stalingrad (2009)",
+    "track": [
+      {
+        "date": "1942-07-23",
+        "lng": 43.5264,
+        "lat": 48.6911,
+        "note": "Newly formed 62nd Army engages German Sixth Army spearheads in the Great Bend of the Don, fighting fierce delaying actions west of Kalach before falling back toward Stalingrad.",
+        "source": "TsAMO RF, Fond 345, Opis 5487 (62nd Army War Diary, Jul 1942)",
+        "place": "Kalach-na-Donu and Don Bend, Stalingrad Oblast, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-09-12",
+        "lng": 44.537,
+        "lat": 48.7422,
+        "note": "Lt-Gen Vasily Chuikov assumes command of 62nd Army inside Stalingrad; reinforced by 13th Guards Rifle Division, his troops contest Mamayev Kurgan and the central railway station.",
+        "source": "TsAMO RF, Fond 345, Opis 5487 (62nd Army Operational Summary, 12–15 Sep 1942)",
+        "place": "Stalingrad (Mamayev Kurgan & Central City), USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-10-14",
+        "lng": 44.5964,
+        "lat": 48.8031,
+        "note": "German Sixth Army launches its heaviest factory-district assault; 62nd Army storm groups cling to narrow Volga bridgeheads around the Barrikady and Red October plants.",
+        "source": "TsAMO RF, Fond 345, Opis 5487 (62nd Army Combat Journal, Oct 1942)",
+        "place": "Stalingrad Tractor Plant and Barrikady Factory, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-02-02",
+        "lng": 44.585,
+        "lat": 48.795,
+        "note": "After Operation Uranus encircles Sixth Army, 62nd Army links up with Don Front forces and accepts the surrender of the final northern German pocket in Stalingrad.",
+        "source": "TsAMO RF, Fond 345, Opis 5487 (62nd Army Final Stalingrad Report, Feb 1943)",
+        "place": "Northern Stalingrad (Tractor Plant Pocket), USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-04-16",
+        "lng": 37.6167,
+        "lat": 49.7167,
+        "note": "By Stavka directive, 62nd Army is formally redesignated 8th Guards Army in recognition of its Stalingrad heroism and prepares for the Donbas and Dnieper offensives.",
+        "source": "TsAMO RF, Fond 345, Opis 5487 (Redesignation Order, Apr 1943)",
+        "place": "Kupyansk / Oskol River Reserve Area, Kharkov Oblast, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-10-14",
+        "lng": 35.1396,
+        "lat": 47.8388,
+        "note": "Attacking by night with tanks and searchlights, 8th Guards Army smashes the German Zaporozhye bridgehead, liberating the city and saving the Dnieper hydro-electric dam from total destruction.",
+        "source": "TsAMO RF, Fond 345, Opis 5487 (8th Guards Army Zaporozhye Report, Oct 1943)",
+        "place": "Zaporozhye, Dnieper River, Ukraine",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-04-10",
+        "lng": 30.7233,
+        "lat": 46.4825,
+        "note": "Following the spring mud offensive across the Ingulets and Southern Bug rivers, 8th Guards Army storms into Odessa from the north-west, liberating the major Black Sea port.",
+        "source": "TsAMO RF, Fond 345, Opis 5487 (8th Guards Army Operational Summary, Apr 1944)",
+        "place": "Odessa, Black Sea Coast, Ukraine",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-08-01",
+        "lng": 21.3833,
+        "lat": 51.75,
+        "note": "Transferred to 1st Belorussian Front, Chuikov's divisions force the Vistula south of Warsaw at Magnuszew and defeat fierce German panzer counter-attacks to hold the bridgehead.",
+        "source": "TsAMO RF, Fond 345, Opis 5487 (8th Guards Army Vistula Crossing Log, Aug 1944)",
+        "place": "Magnuszew Bridgehead, Vistula River, Poland",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1945-01-14",
+        "lng": 19.456,
+        "lat": 51.7592,
+        "note": "Opening the Vistula–Oder Offensive behind a massive artillery barrage, 8th Guards Army ruptures German Ninth Army lines and surges west past Łódź (liberated 19 January).",
+        "source": "TsAMO RF, Fond 233, Opis 2356 & Fond 345 (Jan 1945)",
+        "place": "Magnuszew to Łódź Breakout Axis, Poland",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1945-02-23",
+        "lng": 16.9252,
+        "lat": 52.4064,
+        "note": "Deploying Stalingrad-honed storm groups with heavy 203 mm howitzers, 8th Guards Army reduces the encircled Poznań Citadel after a month-long urban siege.",
+        "source": "TsAMO RF, Fond 345, Opis 5487 (Poznań Siege After-Action Report, Feb 1945)",
+        "place": "Poznań (Fortress Posen), Greater Poland",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1945-03-12",
+        "lng": 14.6486,
+        "lat": 52.5878,
+        "note": "Joining 5th Shock Army along the Oder, 8th Guards Army eliminates the German Küstrin corridor and builds up an armoured assault springboard 70 km east of Berlin.",
+        "source": "TsAMO RF, Fond 345, Opis 5487 (8th Guards Army War Diary, Mar 1945)",
+        "place": "Küstrin (Kostrzyn nad Odrą) Bridgehead, Oder River, Germany–Poland",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1945-04-16",
+        "lng": 14.3806,
+        "lat": 52.5333,
+        "note": "Spearheading 1st Belorussian Front's Berlin Offensive under blinding searchlights, 8th Guards Army grinds through three days of dense German anti-tank fire to break the Seelow Heights.",
+        "source": "TsAMO RF, Fond 233 & Fond 345 (Berlin Offensive Operational Journal, Apr 1945)",
+        "place": "Seelow Heights, Brandenburg, Germany",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1945-05-02",
+        "lng": 13.3889,
+        "lat": 52.4875,
+        "note": "After capturing Tempelhof Airport and crossing the Landwehr Canal toward the Tiergarten, Chuikov receives Gen Helmuth Weidling's formal surrender of the Berlin garrison at 8th Guards Army HQ.",
+        "source": "TsAMO RF, Fond 345, Opis 5487 (Berlin Surrender Protocol, 2 May 1945)",
+        "place": "Central Berlin (Tempelhof & Schulenburgring), Germany",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "de-9th-panzer",
+    "name": "9th Panzer Division",
+    "abbr": "9. PzDiv",
+    "nation": "Germany",
+    "side": "axis",
+    "echelon": "division",
+    "parent": "Panzergruppe 1 / Ninth Army / XLVII Panzer Corps (Fifth Panzer Army)",
+    "theater": "eastern-front",
+    "source": "BA-MA RH 27-9 (9. Panzer-Division Kriegstagebücher & Anlagen, 1940–1945); C. Hubmann, Die 9. Panzer-Division 1939–1945 (1985); D. M. Glantz & J. House, The Battle of Kursk (1999)",
+    "track": [
+      {
+        "date": "1940-05-14",
+        "lng": 4.4777,
+        "lat": 51.9244,
+        "note": "Racing west across North Brabant from 10 May, 9th Panzer Division links up with German paratroopers at Moerdijk and enters Rotterdam shortly after the city's bombardment and Dutch capitulation.",
+        "source": "BA-MA RH 27-9/5 (9. PzDiv KTB, May 1940)",
+        "place": "Moerdijk Bridges and Rotterdam, South Holland, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-06-19",
+        "lng": 4.8357,
+        "lat": 45.764,
+        "note": "After fighting along the Somme and Aisne, 9th Panzer exploits the French collapse in a rapid southern pursuit, capturing Lyon days before the armistice.",
+        "source": "BA-MA RH 27-9/6 (9. PzDiv KTB, Jun 1940)",
+        "place": "Lyon, Rhône, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-04-09",
+        "lng": 21.3347,
+        "lat": 41.0297,
+        "note": "Striking west from Bulgaria in Operation Marita, the division cuts across southern Yugoslavia through Skopje and drives through the Monastir Gap into northern Greece.",
+        "source": "BA-MA RH 27-9/18 (9. PzDiv KTB, Apr 1941)",
+        "place": "Skopje and Monastir Gap (Bitola), Yugoslavia–Greece Border",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1941-06-27",
+        "lng": 25.7347,
+        "lat": 50.4172,
+        "note": "Advancing with Panzergruppe 1 in Operation Barbarossa, 9th Panzer engages Soviet mechanised corps in the chaotic tank battles around Dubno and Lutsk.",
+        "source": "BA-MA RH 27-9/25 (9. PzDiv KTB, Jun 1941)",
+        "place": "Dubno and Rovno Sector, Western Ukraine",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-09-15",
+        "lng": 33.2667,
+        "lat": 50.3667,
+        "note": "Driving north from the Kremenchug bridgehead, 9th Panzer meets 3rd Panzer Division at Lokhvitsa, completing the encirclement of the Soviet Southwestern Front around Kiev.",
+        "source": "BA-MA RH 27-9/31 (9. PzDiv KTB, Sep 1941)",
+        "place": "Lokhvitsa, Poltava Oblast, Ukraine",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-07-06",
+        "lng": 36.3167,
+        "lat": 52.3167,
+        "note": "Committed with XLVII Panzer Corps in Operation Citadel, 9th Panzer assaults deeply echeloned Soviet anti-tank belts around Olkhovatka and Ponyri, suffering heavy tank losses.",
+        "source": "BA-MA RH 27-9/82 & RH 20-9/125 (Jul 1943)",
+        "place": "Ponyri and Olkhovatka (Kursk Northern Shoulder), USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-01-15",
+        "lng": 33.3918,
+        "lat": 47.9105,
+        "note": "Exhausted by months of rearguard fighting across the Dnieper, the division holds defensive positions around Krivoi Rog before being withdrawn to southern France (Avignon) in April to rebuild.",
+        "source": "BA-MA RH 27-9/98 (9. PzDiv Operational Reports, Jan–Apr 1944)",
+        "place": "Krivoi Rog Sector, Dnieper Bend, Ukraine",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-08-11",
+        "lng": 0.0886,
+        "lat": 48.4325,
+        "note": "Rushed north from southern France into Normandy, 9th Panzer clashes with Free French 2e DB and US XV Corps near Alençon before being severely mauled escaping the Falaise Pocket.",
+        "source": "BA-MA RH 27-9/112; NARA T313 (Fifth Panzer Army Reports, Aug 1944)",
+        "place": "Alençon and Carrouges (Falaise Pocket), Orne, France",
+        "confidence": "high",
+        "theater": "normandy"
+      },
+      {
+        "date": "1944-10-05",
+        "lng": 5.8453,
+        "lat": 51.92,
+        "note": "Rebuilt with Panzer Brigade 105, Kampfgruppen of 9th Panzer counter-attack British positions south of Arnhem and bolster German defences around Overloon and Venray.",
+        "source": "BA-MA RH 27-9/116 (Oct 1944)",
+        "place": "Arnhem–Elst and Overloon Sector, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-11-18",
+        "lng": 6.12,
+        "lat": 50.965,
+        "note": "Committed as an armoured fire brigade during Allied Operation Queen, 9th Panzer fights fierce tank duels against US 2nd Armored Division around Puffendorf and Gereonsweiler.",
+        "source": "BA-MA RH 27-9/118; NARA T314 (Nov 1944)",
+        "place": "Geilenkirchen and Puffendorf (Roer Sector), Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-12-24",
+        "lng": 5.0083,
+        "lat": 50.2294,
+        "note": "Advancing behind 2nd Panzer Division in the Ardennes Offensive, 9th Panzer battles to relieve the cut-off spearhead at Celles near the Meuse before being repulsed by US 2nd Armored Division.",
+        "source": "NARA T314 Roll 1139 (XLVII Panzer Corps KTB, Dec 1944)",
+        "place": "Celles and Rochefort, Namur, Belgium",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-03-08",
+        "lng": 7.2564,
+        "lat": 50.5847,
+        "note": "Following the death of Gen-Maj von Elverfeldt in Cologne (6 March), the division's last Panthers and grenadiers counter-attack the expanding US First Army bridgehead east of Remagen.",
+        "source": "NARA RG 407 (US First Army G-2 Intelligence Summaries, Mar 1945); BA-MA RH 27-9",
+        "place": "Remagen Bridgehead (Erpel–Linz Sector), Rhineland, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-17",
+        "lng": 7.6947,
+        "lat": 51.3758,
+        "note": "Trapped inside Army Group B's collapsing Ruhr Pocket, the final remnants of 9th Panzer Division destroy their remaining vehicles and surrender to US forces near Iserlohn.",
+        "source": "BA-MA RH 27-9 (Final Dissolution Summary, Apr 1945)",
+        "place": "Iserlohn (Ruhr Pocket), North Rhine-Westphalia, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "su-2nd-guards-tank-corps",
+    "name": "Soviet 2nd Guards Tatsinskaya Tank Corps",
+    "abbr": "2 Gds TC",
+    "nation": "Soviet Union",
+    "side": "soviet",
+    "echelon": "corps",
+    "parent": "su-11th-guards",
+    "theater": "eastern-front",
+    "source": "TsAMO (2nd Guards Tank Corps Combat Journal, Jun–Jul 1944); David M. Glantz & Harold S. Orenstein, Belorussia 1944: The Soviet General Staff Study (2001)",
+    "track": [
+      {
+        "date": "1944-06-25",
+        "lng": 30.42,
+        "lat": 54.51,
+        "note": "Committed into the 11th Guards Army breach south of Orsha with over 200 T-34/85 tanks under Maj-Gen Aleksei Burdeyny to exploit behind German 4th Army.",
+        "source": "TsAMO; Glantz & Orenstein, Belorussia 1944 (2001)",
+        "place": "South of Orsha (Babinovichi Breakthrough)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-06-26",
+        "lng": 29.6989,
+        "lat": 54.4086,
+        "note": "Cut the Moscow–Minsk highway and railway at Tolochin, severing German 4th Army's main westward supply and withdrawal artery.",
+        "source": "Glantz & Orenstein, Belorussia 1944 (2001)",
+        "place": "Tolochin, Vitebsk Region",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-06-29",
+        "lng": 29.1375,
+        "lat": 54.3169,
+        "note": "Drove 30 km west of Tolochin past Krupki, outflanking German 5th Panzer Division's blocking line around Borisov.",
+        "source": "Glantz & Orenstein, Belorussia 1944 (2001)",
+        "place": "Krupki – Berezina River Approaches",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-07-01",
+        "lng": 28.67,
+        "lat": 54.15,
+        "note": "Forced a crossing over the Berezina River south of Borisov and raced along back roads towards Minsk's eastern suburbs.",
+        "source": "TsAMO; Glantz & Orenstein, Belorussia 1944 (2001)",
+        "place": "Chernyavka (Berezina River Crossing)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-07-03",
+        "lng": 27.5615,
+        "lat": 53.9006,
+        "note": "At 03:00 hours, 4th Guards Tank Brigade of 2nd Guards Tank Corps became the first Red Army unit to break into Minsk, linking with 1st Belorussian Front units to trap over 100,000 German troops east of the city.",
+        "source": "TsAMO; Glantz & Orenstein, Belorussia 1944 (2001)",
+        "place": "Minsk, Belorussian SSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "pl-10th-motorised-cav",
+    "name": "10th Motorised Cavalry Brigade (Poland)",
+    "abbr": "10 BK",
+    "nation": "Poland",
+    "side": "allied",
+    "echelon": "brigade",
+    "parent": "pl-army-krakow",
+    "theater": "eastern-front",
+    "source": "PISM London (10th Cavalry Brigade War Diary, Sep 1939); Stanisław Maczek, Od podwody do czołga (1961); Steven Zaloga, Poland 1939 (2002)",
+    "track": [
+      {
+        "date": "1939-09-01",
+        "lng": 19.8303,
+        "lat": 49.6497,
+        "note": "Colonel Stanisław Maczek's 10th Motorised Cavalry Brigade deployed south of Kraków to block the German XXII Panzer Corps (2nd Panzer and 4th Light Divisions) advancing from Slovakia.",
+        "source": "PISM (10 BK War Diary, 1 Sep 1939); Maczek (1961)",
+        "place": "Jordanów, Lesser Poland",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1939-09-02",
+        "lng": 19.8058,
+        "lat": 49.6186,
+        "note": "24th Uhlan Regiment and 10th Mounted Rifle Regiment repulsed repeated assaults by 2. Panzer-Division around Wysoka, knocking out dozens of German armoured vehicles.",
+        "source": "PISM (10 BK War Diary, 2 Sep 1939); Zaloga (2002)",
+        "place": "Wysoka, Beskid Mountains",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1939-09-04",
+        "lng": 20.1361,
+        "lat": 49.7219,
+        "note": "Conducted disciplined leapfrogging rearguard actions through the Carpathian foothills, holding the southern flank of Army Kraków intact.",
+        "source": "PISM (10 BK War Diary, 4 Sep 1939)",
+        "place": "Kasina Wielka – Wiśniowa",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1939-09-09",
+        "lng": 22.2292,
+        "lat": 50.0686,
+        "note": "Delayed 4th Light Division along the Rzeszów–Łańcut highway, counterattacking German vanguard columns to keep the road east open for retreating Polish infantry.",
+        "source": "PISM (10 BK War Diary, 9 Sep 1939); Maczek (1961)",
+        "place": "Łańcut – Rzeszów corridor",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1939-09-14",
+        "lng": 24.0417,
+        "lat": 49.8789,
+        "note": "Seized key hills north of Lwów against the German 1st Mountain Division, fighting to keep open the northern corridor into the besieged city.",
+        "source": "PISM (10 BK War Diary, 14–16 Sep 1939)",
+        "place": "Zboiska – Lwów northern outskirts",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1939-09-19",
+        "lng": 24.4444,
+        "lat": 48.3036,
+        "note": "Following the Soviet invasion of eastern Poland on 17 September, the brigade crossed intact with its colours and weapons into Hungary under orders, later reforming in France and Britain as the 1st Polish Armoured Division.",
+        "source": "PISM (10 BK War Diary, 19 Sep 1939); Maczek (1961)",
+        "place": "Tatar Pass (Jabłonicki Pass), Polish–Hungarian border",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "su-63rd-guards-rifle",
+    "name": "63rd Guards Rifle Division (formerly 136th Rifle Division)",
+    "abbr": "63 Gds RD",
+    "nation": "Soviet Union",
+    "side": "soviet",
+    "echelon": "division",
+    "parent": "su-67th-army",
+    "theater": "eastern-front",
+    "source": "TsAMO RF (63rd Guards Rifle Division Combat Journal); David M. Glantz, The Siege of Leningrad 1941–1944 (2001)",
+    "track": [
+      {
+        "date": "1942-09-26",
+        "lng": 30.9711,
+        "lat": 59.8406,
+        "note": "As 136th Rifle Division under Major-General Nikolai Simonyak, held and expanded the fiercely contested bridgehead on the east bank of the Neva River.",
+        "source": "TsAMO RF; Glantz, Siege of Leningrad (2001)",
+        "place": "Nevsky Pyatachok (Neva Bridgehead), Leningrad Oblast",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-01-12",
+        "lng": 31.0067,
+        "lat": 59.9144,
+        "note": "Operation Iskra opened: assaulted across the frozen Neva under heavy German machine-gun fire, storming the steep icy bank at Maryino to breach 18th Army's blockade.",
+        "source": "TsAMO RF; Glantz (2001)",
+        "place": "Maryino – Neva River ice crossing",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-01-18",
+        "lng": 31.0894,
+        "lat": 59.9089,
+        "note": "Linked up with Volkhov Front's 2nd Shock Army at Workers' Settlement No. 5, breaking the land blockade of Leningrad; redesignated 63rd Guards Rifle Division on 19 January.",
+        "source": "TsAMO RF; Glantz (2001)",
+        "place": "Workers' Settlement No. 5, south of Shlisselburg",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-08-18",
+        "lng": 31.0908,
+        "lat": 59.8764,
+        "note": "Fought attritional summer battles against German artillery strongpoints on Sinyavino Heights overlooking the fragile rail corridor into Leningrad.",
+        "source": "Glantz, Siege of Leningrad (2001)",
+        "place": "Sinyavino Heights, Leningrad Oblast",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-01-15",
+        "lng": 30.3264,
+        "lat": 59.7717,
+        "note": "Spearheaded 42nd Army's breakout from Pulkovo Heights in the Leningrad–Novgorod Strategic Offensive, shattering German fortified lines.",
+        "source": "TsAMO RF; Glantz (2001)",
+        "place": "Pulkovo Heights, southern Leningrad",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-01-19",
+        "lng": 30.0881,
+        "lat": 59.7367,
+        "note": "Captured Krasnoye Selo and Voronya Gora, silencing the heavy German siege batteries that had shelled Leningrad for over two years.",
+        "source": "TsAMO RF; Glantz (2001)",
+        "place": "Krasnoye Selo, Leningrad Oblast",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "su-8th-guards-panfilov",
+    "name": "8th Guards Rifle Division (formerly 316th Rifle Division)",
+    "abbr": "8 Gds RD",
+    "nation": "Soviet Union",
+    "side": "soviet",
+    "echelon": "division",
+    "parent": "su-16th-army",
+    "theater": "eastern-front",
+    "source": "TsAMO RF (316th / 8th Guards Rifle Division Operational Summaries, Oct–Dec 1941); David Stahel, The Battle for Moscow (2015)",
+    "track": [
+      {
+        "date": "1941-10-14",
+        "lng": 35.9561,
+        "lat": 56.0383,
+        "note": "Formed in Alma-Ata (Kazakh SSR) under Major-General Ivan Panfilov, 316th Rifle Division deployed across a 41-km front guarding the Volokolamsk Highway approach to Moscow.",
+        "source": "TsAMO RF; Stahel, The Battle for Moscow (2015)",
+        "place": "Volokolamsk defensive sector, Moscow Oblast",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-10-27",
+        "lng": 35.9561,
+        "lat": 56.0383,
+        "note": "After twelve days of bitter fighting against German V Corps and 2nd Panzer Division, withdrew east of Volokolamsk while maintaining cohesion as part of Rokossovsky's 16th Army.",
+        "source": "TsAMO RF; Stahel (2015)",
+        "place": "Volokolamsk town",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-11-16",
+        "lng": 35.9958,
+        "lat": 55.9806,
+        "note": "1075th Rifle Regiment absorbed the renewed offensive of 2nd Panzer Division at Dubosekovo; the division was awarded Guards status (8th Guards) on 18 November, the day General Panfilov was killed by mortar fire at Gusenevo.",
+        "source": "TsAMO RF; Stahel (2015) — note: wartime press legend of '28 Panfilovtsy' was later revised by Soviet military prosecutors in 1948, though the regiment's fierce resistance is established fact",
+        "place": "Dubosekovo railway siding, Moscow Oblast",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-11-30",
+        "lng": 37.1731,
+        "lat": 55.9803,
+        "note": "Fought house-to-house in freezing temperatures around Kryukovo station, halting 4th Panzer Group's final drive along the Leningrad Highway.",
+        "source": "TsAMO RF; Stahel (2015)",
+        "place": "Kryukovo (modern Zelenograd), 35 km NW of Moscow",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-12-08",
+        "lng": 36.8594,
+        "lat": 55.9233,
+        "note": "Joined Western Front's winter counteroffensive, driving German forces out of Kryukovo on 8 December and pursuing west towards the Istra River.",
+        "source": "TsAMO RF; Glantz & House (2015)",
+        "place": "Kryukovo – Istra Reservoir",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-12-20",
+        "lng": 35.9561,
+        "lat": 56.0383,
+        "note": "Advanced back across its October battlefields as 16th and 20th Armies liberated Volokolamsk on 20 December 1941.",
+        "source": "TsAMO RF; Stahel (2015)",
+        "place": "Volokolamsk liberated",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "su-1st-guards-cav",
+    "name": "1st Guards Cavalry Corps (Belov)",
+    "abbr": "1 Gds Cav",
+    "nation": "Soviet Union",
+    "side": "soviet",
+    "echelon": "corps",
+    "parent": "su-western-front",
+    "theater": "eastern-front",
+    "source": "TsAMO RF (1st Guards Cavalry Corps Combat Journal, Nov 1941–Jan 1942); David M. Glantz & Jonathan House, When Titans Clashed (2015)",
+    "track": [
+      {
+        "date": "1941-11-15",
+        "lng": 37.4111,
+        "lat": 54.9158,
+        "note": "Major-General Pavel Belov's 2nd Cavalry Corps shifted east from Serpukhov to meet Guderian's 2nd Panzer Army thrusting north-east past Tula towards the Oka crossings.",
+        "source": "TsAMO RF; Glantz & House (2015)",
+        "place": "Serpukhov, Oka River, Moscow Oblast",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-11-27",
+        "lng": 38.1517,
+        "lat": 54.8358,
+        "note": "Redesignated 1st Guards Cavalry Corps on 26 November; counterattacked and routed 17th Panzer Division's vanguard outside Kashira, saving the vital power station and river crossing.",
+        "source": "TsAMO RF; Stahel (2015)",
+        "place": "Kashira, south of the Oka River",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-12-06",
+        "lng": 38.2889,
+        "lat": 54.5139,
+        "note": "Launched Western Front's southern winter counteroffensive, driving 2nd Panzer Army's XXIV Panzer Corps south from the Kashira–Mordves salient.",
+        "source": "TsAMO RF; Glantz & House (2015)",
+        "place": "Mordves, Tula Oblast",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-12-09",
+        "lng": 38.2681,
+        "lat": 54.3514,
+        "note": "Liberated Venyov alongside 112th Tank Division, cutting German lateral supply lines east of Tula.",
+        "source": "TsAMO RF; Stahel (2015)",
+        "place": "Venyov, Tula Oblast",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-12-12",
+        "lng": 38.2914,
+        "lat": 54.0111,
+        "note": "Captured Stalinogorsk and drove rapidly west across the Don River through deep snow, forcing Guderian into a general retreat.",
+        "source": "TsAMO RF; Glantz & House (2015)",
+        "place": "Stalinogorsk (Novomoskovsk), Tula Oblast",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-12-28",
+        "lng": 35.7789,
+        "lat": 54.0358,
+        "note": "Captured Kozelsk over 150 km west of Kashira, opening the way for the corps' deep winter raid behind German Army Group Centre in early 1942.",
+        "source": "TsAMO RF; Glantz & House (2015)",
+        "place": "Kozelsk, Kaluga Oblast",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "pl-ak-radoslaw",
+    "name": "Zgrupowanie 'Radosław' (Armia Krajowa)",
+    "abbr": "AK Radosław",
+    "nation": "Poland",
+    "side": "allied",
+    "echelon": "regiment",
+    "parent": "pl-ak-warsaw-corps",
+    "theater": "eastern-front",
+    "source": "Warsaw Rising Museum Archives; Norman Davies, Rising '44 (2003); Alexandra Richie, Warsaw 1944 (2013)",
+    "track": [
+      {
+        "date": "1944-08-01",
+        "lng": 20.9817,
+        "lat": 52.2489,
+        "note": "At W-Hour (17:00), Lieutenant-Colonel Jan 'Radosław' Mazurkiewicz's elite Kedyw battalions (Zośka, Parasol, Miotła, Pięść, Czata 49) seized the SS supply depots at Stawki and the Pfeifer factory in Wola.",
+        "source": "Warsaw Rising Museum; Richie, Warsaw 1944 (2013)",
+        "place": "Okopowa Street & Stawki Warehouses, Wola, Warsaw",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-08-05",
+        "lng": 20.9886,
+        "lat": 52.2481,
+        "note": "Zośka Battalion, using two captured German Panther tanks ('Magda' and 'WP'), stormed the Gęsiówka camp and liberated 348 Jewish prisoners, many of whom joined the insurgents.",
+        "source": "Warsaw Rising Museum; Davies, Rising '44 (2003)",
+        "place": "Gęsiówka Concentration Camp (Anielewicza Street), Warsaw",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-08-08",
+        "lng": 20.9747,
+        "lat": 52.2519,
+        "note": "Fought fierce close-quarters battles among the cemetery vaults against Kampfgruppe Reinefarth and Hermann Göring Division armour attempting to break into the Old Town.",
+        "source": "Richie, Warsaw 1944 (2013)",
+        "place": "Powązki & Evangelical Cemeteries, Wola",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-08-12",
+        "lng": 21.0044,
+        "lat": 52.2547,
+        "note": "Withdrew into the Old Town perimeter, holding northern strongpoints under relentless heavy mortar, Karl-Gerät 600mm siege shell, and Stuka bombardment until 31 August.",
+        "source": "Warsaw Rising Museum; Davies (2003)",
+        "place": "Old Town (Stare Miasto) — Muranów & Jan Boży Hospital",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-09-02",
+        "lng": 21.0122,
+        "lat": 52.2319,
+        "note": "Following the failed breakout attempt on 31 August, surviving soldiers of Group 'Radosław' evacuated from Krasinski Square to Warecka Street through Warsaw's sewer network.",
+        "source": "Warsaw Rising Museum; Davies (2003)",
+        "place": "Śródmieście (City Centre) via Sewer Evacuation",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-09-16",
+        "lng": 21.0389,
+        "lat": 52.2286,
+        "note": "Redeployed to hold the Vistula riverfront at Czerniaków to link up with crossing battalions of the 1st Polish Army; surrounded and nearly annihilated before the remnants escaped via sewers to Mokotów on 20–23 September.",
+        "source": "Warsaw Rising Museum; Richie, Warsaw 1944 (2013)",
+        "place": "Czerniaków (Solec) Vistula Bridgehead, Warsaw",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "su-44th-guards-tank-bde",
+    "name": "44th Guards Tank Brigade (1st Guards Tank Army)",
+    "abbr": "44 Gds TkBde",
+    "nation": "Soviet Union",
+    "side": "soviet",
+    "echelon": "brigade",
+    "parent": "su-1st-guards-tank-army",
+    "theater": "eastern-front",
+    "source": "TsAMO RF (44th Guards Tank Brigade Combat Journal, Jan–Feb 1945); Christopher Duffy, Red Storm on the Reich (1991)",
+    "track": [
+      {
+        "date": "1945-01-14",
+        "lng": 21.3833,
+        "lat": 51.75,
+        "note": "Colonel Iosif Gusakovsky's 44th Guards Tank Brigade (T-34-85s) committed as the forward detachment of 11th Guards Tank Corps / 1st Guards Tank Army following 8th Guards Army's breakthrough.",
+        "source": "TsAMO RF; Duffy, Red Storm on the Reich (1991)",
+        "place": "Magnuszew Bridgehead, Vistula River, Poland",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1945-01-15",
+        "lng": 20.5764,
+        "lat": 51.6178,
+        "note": "Raced 60 km west to seize an intact crossing over the frozen Pilica River at Nowe Miasto before German 9th Army reserves could establish a second defensive line.",
+        "source": "TsAMO RF; Duffy (1991)",
+        "place": "Nowe Miasto nad Pilicą, Pilica River",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1945-01-19",
+        "lng": 19.4559,
+        "lat": 51.7592,
+        "note": "Swept north-west past Łódź as 1st Belorussian Front liberated Poland's second-largest city intact, advancing over 50 km per day through winter snow.",
+        "source": "Duffy, Red Storm on the Reich (1991)",
+        "place": "Łódź – Zgierz approaches, central Poland",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1945-01-23",
+        "lng": 16.8469,
+        "lat": 52.2456,
+        "note": "Bypassed the encircled Festung Posen garrison to the south, forcing the Warta River to maintain the operational tempo towards the pre-war German border.",
+        "source": "TsAMO RF; Duffy (1991)",
+        "place": "Warta River crossing south of Poznań (Mosina)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1945-01-29",
+        "lng": 15.5781,
+        "lat": 52.4447,
+        "note": "Broke directly through the concrete bunkers and anti-tank dragon's teeth of the Meseritz Fortified Region before German troops could fully man the line.",
+        "source": "TsAMO RF; Duffy, Red Storm on the Reich (1991)",
+        "place": "Meseritz Fortified Region (Międzyrzecz / Oder-Warthe Bogen)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1945-02-01",
+        "lng": 14.6567,
+        "lat": 52.4956,
+        "note": "Reached the east bank of the Oder River south of Küstrin, completing an advance of nearly 500 km in 18 days and supporting the consolidation of the Oder bridgeheads just 65 km from Berlin.",
+        "source": "TsAMO RF; Duffy, Red Storm on the Reich (1991)",
+        "place": "Göritz (Górzyca) – Küstrin sector, Oder River",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "fi-9th-div",
+    "name": "9th Infantry Division (Finland)",
+    "abbr": "9. Div",
+    "nation": "Finland",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "fi-north-finland-group",
+    "theater": "eastern-front",
+    "source": "Finnish National Archives (Sota-arkisto, 9. Div War Diary, Dec 1939–Mar 1940); William R. Trotter, A Frozen Hell (1991); Carl Van Dyke (1997)",
+    "track": [
+      {
+        "date": "1939-12-08",
+        "lng": 28.4944,
+        "lat": 64.6761,
+        "note": "Colonel Hjalmar Siilasvuo arrived to take command of Task Force Siilasvuo (JR 27), rallying outnumbered Finnish border battalions to block the Soviet 163rd Rifle Division's advance west of Suomussalmi.",
+        "source": "Sota-arkisto (JR 27 War Diary, 8 Dec 1939); Trotter (1991)",
+        "place": "Hyrynsalmi – Palovaara assembly area, Kainuu",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1939-12-11",
+        "lng": 28.9089,
+        "lat": 64.8853,
+        "note": "Ski troops severed the southern Raate Road approach at Haukiperä Narrows, isolating the Soviet 163rd Rifle Division inside the burned ruins of Suomussalmi village.",
+        "source": "Trotter (1991); Finnish War Archives",
+        "place": "Niskanselkä & Haukiperä Narrows, Suomussalmi",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1939-12-27",
+        "lng": 28.91,
+        "lat": 64.8869,
+        "note": "Newly designated 9th Division launched its decisive concentric assault across frozen Lake Kiantajärvi, shattering the encircled 163rd Rifle Division and driving survivors north-east over the ice.",
+        "source": "Sota-arkisto (9. Div War Diary, 27–28 Dec 1939); Trotter (1991)",
+        "place": "Suomussalmi – Hulkonniemi peninsula",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1940-01-01",
+        "lng": 29.1833,
+        "lat": 64.8333,
+        "note": "Siilasvuo pivoted south-east against the relieving Soviet 44th Motorised Rifle Division stretched over 25 kilometres along the narrow forest road in temperatures below -30°C.",
+        "source": "Trotter (1991); Van Dyke (1997)",
+        "place": "Kokkojärvi – Haukila, Raate Road",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1940-01-07",
+        "lng": 29.4333,
+        "lat": 64.8167,
+        "note": "Final motti pockets collapsed along the Raate Road; 9th Division captured 43 tanks, over 70 field guns, and 278 motor vehicles while virtually annihilating the Soviet 44th Division.",
+        "source": "Sota-arkisto (9. Div War Diary, 7 Jan 1940); Trotter (1991)",
+        "place": "Raate – Purasjoki, eastern Raate Road",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1940-01-29",
+        "lng": 29.9167,
+        "lat": 63.9333,
+        "note": "Redeployed south to Kuhmo, 9th Division encircled the Soviet 54th Mountain Rifle Division in forest mottis and held the sector until the Moscow Peace Treaty took effect on 13 March 1940.",
+        "source": "Trotter (1991); Ries (1988)",
+        "place": "Kuhmo – Saunajärvi sector",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "su-25th-chapayev",
+    "name": "25th Chapayev Rifle Division (USSR)",
+    "abbr": "25 RD",
+    "nation": "Soviet Union",
+    "side": "soviet",
+    "echelon": "division",
+    "parent": "su-coastal-army",
+    "theater": "eastern-front",
+    "source": "Robert Forczyk, Sevastopol 1942 (2008); TsAMO (Separate Coastal Army Operational Summaries, Nov 1941–Jul 1942); C. G. Sweeting (2004)",
+    "track": [
+      {
+        "date": "1941-10-30",
+        "lng": 33.6667,
+        "lat": 44.6667,
+        "note": "Evacuated intact by sea from Odessa, Major General Trofim Kolomiets's veteran 25th Chapayev Rifle Division marched into the central Sevastopol perimeter just as Manstein's 11th Army closed in.",
+        "source": "Forczyk (2008)",
+        "place": "Bakhchisarai – Mekenziya approaches, Crimea",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-11-15",
+        "lng": 33.65,
+        "lat": 44.5667,
+        "note": "Anchored the central mountain defences of Sector III, beating back the first German-Romanian probes during the November 1941 assault.",
+        "source": "Forczyk (2008)",
+        "place": "Sector III — Chernaya River & Chorgun",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-12-22",
+        "lng": 33.6167,
+        "lat": 44.65,
+        "note": "Launched local counterattacks alongside arriving 79th Naval Infantry Brigade to halt German 22nd Infantry Division's December push towards Severnaya Bay.",
+        "source": "Forczyk (2008)",
+        "place": "Mekenziya Mountains & Kamyshly Gorge",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-06-07",
+        "lng": 33.6,
+        "lat": 44.6333,
+        "note": "Endured five days of unprecedented siege-artillery and Luftwaffe bombardment as Operation Störfang opened, holding rocky trench lines against German LIV Corps and Romanian mountain troops.",
+        "source": "Forczyk (2008); Sweeting (2004)",
+        "place": "Mekenziya Ridge & Sugar Loaf Hill",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-06-25",
+        "lng": 33.6078,
+        "lat": 44.6144,
+        "note": "With northern forts falling, depleted regiments pulled back across the Chernaya River to hold the limestone Inkerman heights and eastern approaches to Sevastopol.",
+        "source": "Forczyk (2008)",
+        "place": "Inkerman Cliffs & Chernaya Valley",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-07-02",
+        "lng": 33.3833,
+        "lat": 44.5833,
+        "note": "Following the breach of Sapun Ridge on 29 June, surviving elements fought a final rearguard action on the rocky Chersonese peninsula before resistance ceased on 4 July.",
+        "source": "Forczyk (2008)",
+        "place": "Sapun Ridge & Cape Chersonese",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "de-54th-corps",
+    "name": "LIV. Armeekorps (11. Armee, Germany)",
+    "abbr": "LIV. AK",
+    "nation": "Germany",
+    "side": "axis",
+    "echelon": "corps",
+    "parent": "de-11th-army",
+    "theater": "eastern-front",
+    "source": "BA-MA (RH 24-54, LIV. Armeekorps War Diary, Nov 1941–Jul 1942); Robert Forczyk, Sevastopol 1942 (2008)",
+    "track": [
+      {
+        "date": "1941-11-11",
+        "lng": 33.5833,
+        "lat": 44.6833,
+        "note": "General der Kavallerie Erik Hansen's LIV. Armeekorps closed up to the northern outer defences of Sevastopol after breaking through the Perekop Isthmus.",
+        "source": "BA-MA RH 24-54; Forczyk (2008)",
+        "place": "Belbek Valley, north of Sevastopol",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-12-17",
+        "lng": 33.6,
+        "lat": 44.6667,
+        "note": "Launched the second major assault on Sevastopol, driving to within three kilometres of Severnaya Bay before Soviet reinforcements and the Kerch landings halted the attack.",
+        "source": "Forczyk (2008)",
+        "place": "Kamyshly & Belbek Ridge",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-06-07",
+        "lng": 33.59,
+        "lat": 44.675,
+        "note": "Backed by 800mm Schwerer Gustav, 600mm Karl mortars, and VIII. Fliegerkorps, LIV Corps opened the decisive assault with four infantry divisions (22nd, 24th, 50th, 132nd).",
+        "source": "BA-MA RH 24-54; Forczyk (2008)",
+        "place": "Northern Siege Line (Operation Störfang)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-06-13",
+        "lng": 33.575,
+        "lat": 44.65,
+        "note": "22nd Infantry Division assault pioneers stormed Fort Stalin in vicious close-quarters combat, cracking the inner Soviet northern bunker line.",
+        "source": "Forczyk (2008)",
+        "place": "Fort Stalin, northern Sevastopol perimeter",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-06-17",
+        "lng": 33.55,
+        "lat": 44.66,
+        "note": "132nd Infantry Division captured the ruined 305mm turret battery Maxim Gorky I, clearing the northern bank of Severnaya Bay by 23 June.",
+        "source": "Forczyk (2008)",
+        "place": "Fort Maxim Gorky I (Battery 30) & North Shore",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-06-29",
+        "lng": 33.545,
+        "lat": 44.605,
+        "note": "Executed a surprise night assault boat crossing of Severnaya Bay on 29 June, unhinging the entire Soviet defence and entering central Sevastopol on 1 July.",
+        "source": "BA-MA RH 24-54; Forczyk (2008)",
+        "place": "Severnaya Bay Amphibious Crossing & Malakhov Kurgan",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "de-24th-panzer",
+    "name": "24. Panzer-Division (Germany)",
+    "abbr": "24. PzDiv",
+    "nation": "Germany",
+    "side": "axis",
+    "echelon": "division",
+    "parent": "de-4th-panzer-army-1942",
+    "theater": "eastern-front",
+    "source": "BA-MA (RH 27-24, 24. Panzer-Division War Diary, Jun–Sep 1942); David M. Glantz & Jonathan House, To the Gates of Stalingrad (2009)",
+    "track": [
+      {
+        "date": "1942-06-28",
+        "lng": 36.9,
+        "lat": 51.8833,
+        "note": "Converted from the 1st Cavalry Division, Generalmajor Bruno Ritter von Hauenschild's 24. Panzer-Division spearheaded XLVIII. Panzerkorps's opening breakthrough of Case Blue.",
+        "source": "Glantz & House (2009); BA-MA RH 27-24",
+        "place": "Shchigry – Tim sector, east of Kursk",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-07-04",
+        "lng": 39.1843,
+        "lat": 51.672,
+        "note": "Forced the Don River west of Voronezh and fought into the western half of the city by 6 July before handing the sector to infantry and turning south.",
+        "source": "Glantz & House (2009)",
+        "place": "Don River Bridgehead at Voronezh",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-07-18",
+        "lng": 40.3967,
+        "lat": 48.9225,
+        "note": "Drove rapidly south-east between the Don and Donets rivers as part of 4. Panzerarmee's pursuit towards the lower Don.",
+        "source": "Glantz & House (2009)",
+        "place": "Millerovo – Morozovsk steppe",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-07-29",
+        "lng": 42.0969,
+        "lat": 47.6464,
+        "note": "Crossed the lower Don south-west of Stalingrad and pivoted north-east along the Kotelnikovo–Stalingrad railway line.",
+        "source": "Glantz & House (2009)",
+        "place": "Tsimlyanskaya, lower Don River",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-08-08",
+        "lng": 44.3667,
+        "lat": 48.2667,
+        "note": "Clashed heavily with Soviet 64th Army and 13th Tank Corps along the Aksai and Myshkova rivers before breaking through towards the outer Stalingrad perimeter.",
+        "source": "Glantz & House (2009); BA-MA RH 27-24",
+        "place": "Abganerovo – Tinguta, south of Stalingrad",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-09-14",
+        "lng": 44.5,
+        "lat": 48.6833,
+        "note": "Entered southern Stalingrad and fought brutal close-quarters street battles around the Grain Elevator and Tsaritsa Gorge before being encircled in November 1942.",
+        "source": "Glantz & House (2009)",
+        "place": "Stalingrad-2 Railway Station & Grain Elevator",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "de-1st-ss-lssah",
+    "name": "SS-Panzergrenadier-Division Leibstandarte SS Adolf Hitler",
+    "abbr": "1. SS-LSSAH",
+    "nation": "Germany",
+    "side": "axis",
+    "echelon": "division",
+    "parent": "de-ss-panzerkorps-1943",
+    "theater": "eastern-front",
+    "source": "BA-MA (RS 3-1, LSSAH Operational Records, Feb–Mar 1943); David M. Glantz, From the Don to the Dnepr (1991); George M. Nipe Jr., Last Victory in Russia (2000)",
+    "track": [
+      {
+        "date": "1943-02-15",
+        "lng": 36.2304,
+        "lat": 49.9935,
+        "note": "Following SS-Obergruppenführer Paul Hausser's decision to avoid encirclement against Hitler's orders, LSSAH withdrew south-west from Kharkov to regroup for Manstein's counteroffensive.",
+        "source": "Glantz (1991); Nipe (2000)",
+        "place": "Kharkov — Tactical Evacuation",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-02-21",
+        "lng": 35.4567,
+        "lat": 49.3717,
+        "note": "Held the northern shoulder of SS-Panzerkorps at Krasnograd while Das Reich and Totenkopf crushed Soviet 6th Army at Pavlograd.",
+        "source": "Nipe (2000)",
+        "place": "Krasnograd – Merefa staging area",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-03-02",
+        "lng": 35.7583,
+        "lat": 49.2833,
+        "note": "Pivoted north-east alongside XLVIII. Panzerkorps, trapping major elements of Rybalko's Soviet 3rd Tank Army south of the Mzha River.",
+        "source": "Glantz (1991)",
+        "place": "Yefremovka – Kegichevka (Encirclement of 3rd Tank Army)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-03-06",
+        "lng": 35.6167,
+        "lat": 49.8333,
+        "note": "Broke through Soviet 69th Army defences west of Kharkov and swung north-east via Olshany to approach the city from the north.",
+        "source": "Nipe (2000)",
+        "place": "Valki – Novaya Vodolaga",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-03-11",
+        "lng": 36.2304,
+        "lat": 49.9935,
+        "note": "Kampfgruppe Peiper and Panzergrenadier regiments fought through four days of intense street fighting to clear central Kharkov by 15 March 1943.",
+        "source": "Glantz (1991); Nipe (2000)",
+        "place": "Kharkov — Northern Suburbs & Red Square (Dzerzhinsky Square)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-03-18",
+        "lng": 36.5872,
+        "lat": 50.5954,
+        "note": "Exploited north along the Kharkov–Belgorod highway to seize Belgorod on 18 March, establishing the southern shoulder of the Kursk salient before the spring thaw.",
+        "source": "Glantz (1991)",
+        "place": "Belgorod, Northern Donets River",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "de-2nd-panzer-group",
+    "name": "2nd Panzer Group (Panzergruppe 2 — Guderian)",
+    "abbr": "PzGrp 2",
+    "nation": "Germany",
+    "side": "axis",
+    "echelon": "army",
+    "parent": "de-agc-smolensk",
+    "theater": "eastern-front",
+    "source": "BArch RH 21-2 (KTB Panzergruppe 2, Jun–Sep 1941); David M. Glantz, Barbarossa Derailed (2010); David Stahel, Kiev 1941 (2012)",
+    "track": [
+      {
+        "date": "1941-06-22",
+        "lng": 23.6877,
+        "lat": 52.0976,
+        "note": "Generaloberst Heinz Guderian's 2nd Panzer Group crossed the Bug on either side of Brest-Litovsk at the launch of Operation Barbarossa.",
+        "source": "BArch RH 21-2",
+        "place": "Brest-Litovsk / Bug River crossings, Belarus",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-06-28",
+        "lng": 27.5615,
+        "lat": 53.9045,
+        "note": "Linked up with Hoth's 3rd Panzer Group east of Minsk, completing the Bialystok–Minsk double encirclement.",
+        "source": "Boog et al. (1998)",
+        "place": "Minsk, Belarus",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-07-10",
+        "lng": 30.33,
+        "lat": 53.9,
+        "note": "Forced the Dnieper River on a broad front against Red Army 13th Army, opening the Battle of Smolensk.",
+        "source": "Glantz (2010)",
+        "place": "Dnieper crossings at Shklov & Stary Bykhov (near Mogilev)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-07-16",
+        "lng": 32.0453,
+        "lat": 54.7818,
+        "note": "29th Motorized Infantry Division stormed southern Smolensk while 10th Panzer and SS 'Das Reich' pushed on to seize the Yelnya bridgehead on 19 July.",
+        "source": "Glantz (2010); BArch RH 21-2",
+        "place": "Smolensk, Russia",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-08-25",
+        "lng": 32.68,
+        "lat": 52.85,
+        "note": "Following Hitler's Directive No. 34a, XXIV and XLVII Motorized Corps pivoted south across the Desna towards Konotop to envelop the Soviet Southwestern Front.",
+        "source": "Stahel (2012)",
+        "place": "Unecha & Starodub (turn south into Ukraine)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-09-10",
+        "lng": 33.48,
+        "lat": 50.75,
+        "note": "3rd Panzer Division seized Romny intact, severing Soviet communications east of Kiev.",
+        "source": "Stahel (2012)",
+        "place": "Romny, Ukraine",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-09-15",
+        "lng": 33.2667,
+        "lat": 50.3667,
+        "note": "3rd Panzer Division linked up with 16th Panzer Division of Kleist's 1st Panzer Group at Lokhvitsa, sealing the vast Kiev pocket.",
+        "source": "BArch RH 21-2; Stahel (2012)",
+        "place": "Lokhvitsa, Poltava Oblast, Ukraine",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "su-16th-army-1941",
+    "name": "16th Army (USSR — Lukin / Rokossovsky)",
+    "abbr": "16th Army",
+    "nation": "Soviet Union",
+    "side": "soviet",
+    "echelon": "army",
+    "parent": "su-western-front-1941",
+    "theater": "eastern-front",
+    "source": "TsAMO f. 368 (16th Army Operational Documents, Jul–Oct 1941); David M. Glantz, Barbarossa Derailed, Vol. I (2010)",
+    "track": [
+      {
+        "date": "1941-06-26",
+        "lng": 27.0667,
+        "lat": 50.1833,
+        "note": "Lieutenant General Mikhail Lukin's 16th Army (originally from Transbaikal) was diverted by rail from Ukraine to reinforce the Western Front at Smolensk.",
+        "source": "Glantz (2010)",
+        "place": "Shepetovka, Ukraine (rail transfer north)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-07-16",
+        "lng": 32.0453,
+        "lat": 54.7818,
+        "note": "46th and 152nd Rifle Divisions fought fierce street battles across Smolensk against German 29th Motorized Division, holding the northern bank of the Dnieper until 28 July.",
+        "source": "TsAMO f. 368; Glantz (2010)",
+        "place": "Smolensk city, Russia",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-07-28",
+        "lng": 32.4333,
+        "lat": 54.8833,
+        "note": "Surrounded alongside 20th Army between Smolensk and the Dnieper crossings, 16th Army launched relentless breakouts eastwards.",
+        "source": "Glantz (2010)",
+        "place": "Kardymovo & Smolensk encirclement pocket",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-08-04",
+        "lng": 32.725,
+        "lat": 54.938,
+        "note": "Broke out under heavy Luftwaffe bombing across the Solovyovo pontoon bridges held open by Group Rokossovsky, extricating over 50,000 men of 16th and 20th Armies.",
+        "source": "TsAMO f. 368; Glantz (2010)",
+        "place": "Solovyovo crossings, Dnieper River",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-08-17",
+        "lng": 32.6961,
+        "lat": 55.0667,
+        "note": "Reorganised under Major General Konstantin Rokossovsky, 16th Army held the Moscow highway along the Vop River and launched local counterattacks towards Dukhovshchina.",
+        "source": "Glantz (2012); Rokossovsky Memoirs",
+        "place": "Yartsevo, Vop River line",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-10-14",
+        "lng": 35.9597,
+        "lat": 56.0369,
+        "note": "After escaping the Vyazma disaster, Rokossovsky's headquarters reformed 16th Army with the 316th Rifle Division to defend the Volokolamsk axis before Moscow.",
+        "source": "Glantz & House (2015)",
+        "place": "Volokolamsk (Moscow approaches)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "su-5th-army-1941",
+    "name": "5th Army (USSR — Potapov)",
+    "abbr": "5th Army",
+    "nation": "Soviet Union",
+    "side": "soviet",
+    "echelon": "army",
+    "parent": "su-sw-front-1941",
+    "theater": "eastern-front",
+    "source": "TsAMO f. 326 (5th Army Operational Reports, Jun–Sep 1941); David Stahel, Kiev 1941 (2012); David M. Glantz & Jonathan House (2015)",
+    "track": [
+      {
+        "date": "1941-06-22",
+        "lng": 25.3254,
+        "lat": 50.7472,
+        "note": "Major General Mikhail Potapov's 5th Army absorbed the initial blow of German 6th Army and launched counterattacks into the northern flank of 1st Panzer Group around Brody–Dubno.",
+        "source": "Stahel (2012)",
+        "place": "Lutsk & Kovel border sector, Volhynia",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-07-10",
+        "lng": 28.647,
+        "lat": 50.953,
+        "note": "Anchored in the marshy Korosten sector, 5th Army repeatedly struck north-south against German 6th Army's supply corridor to Kiev, tying down seven German divisions for six weeks.",
+        "source": "TsAMO f. 326; Stahel (2012)",
+        "place": "Korosten Fortified Region (Pripyat Marshes flank)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-08-20",
+        "lng": 30.2219,
+        "lat": 51.2763,
+        "note": "Ordered back behind the Dnieper on 19 August, but German 11th Panzer Division seized the intact Okuninovo bridge behind 5th Army's southern flank on 23 August.",
+        "source": "Stahel (2012)",
+        "place": "Chernobyl & Okuninovo Dnieper crossing",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-09-03",
+        "lng": 31.2893,
+        "lat": 51.4982,
+        "note": "Fought a bitter holding action along the Desna against Weichs's 2nd Army as Guderian's panzers raced past 5th Army's eastern flank towards Romny.",
+        "source": "Stahel (2012)",
+        "place": "Chernigov, Desna River line",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-09-16",
+        "lng": 32.3878,
+        "lat": 50.5886,
+        "note": "Trapped inside the Kiev cauldron after the Lokhvitsa link-up; remnants attempted to break out eastwards alongside Southwestern Front HQ.",
+        "source": "Stahel (2012)",
+        "place": "Priluki & Piryatin sector (Kiev Pocket)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-09-20",
+        "lng": 33.03,
+        "lat": 50.32,
+        "note": "Last stand of Southwestern Front and 5th Army command columns; General Kirponos was killed in action and General Potapov was severely wounded and captured.",
+        "source": "TsAMO; Stahel (2012)",
+        "place": "Shumeikovo Grove (near Dryukovshchina, Poltava Oblast)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "de-5th-ss-wiking",
+    "name": "5th SS Panzer Division 'Wiking'",
+    "abbr": "5. SS-PzDiv",
+    "nation": "Germany",
+    "side": "axis",
+    "echelon": "division",
+    "parent": "de-group-stemmermann",
+    "theater": "eastern-front",
+    "source": "BArch RS 3-5 (KTB 5. SS-Panzer-Division 'Wiking'); Douglas E. Nash, Hell's Gate (2002); Niklas Zetterling & Anders Frankson, The Korsun Pocket (2008)",
+    "track": [
+      {
+        "date": "1943-11-15",
+        "lng": 31.74,
+        "lat": 49.52,
+        "note": "SS-Gruppenführer Herbert Gille's 'Wiking' Division held the eastern shoulder of the Korsun salient along the Dnieper with European volunteers.",
+        "source": "Nash (2002)",
+        "place": "Cherkassy / Moshny Dnieper bridgehead, Ukraine",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-01-28",
+        "lng": 31.45,
+        "lat": 49.28,
+        "note": "Trapped inside the Korsun–Cherkassy pocket with 5th SS Sturmbrigade 'Wallonien' when Soviet 6th Tank and 5th Guards Tank Armies linked at Zvenigorodka.",
+        "source": "Zetterling & Frankson (2008)",
+        "place": "Gorodishche & Olshana (Korsun Pocket)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-02-07",
+        "lng": 31.26,
+        "lat": 49.42,
+        "note": "Acted as Group Stemmermann's armoured fire brigade, counterattacking Soviet penetrations around Novobuda and protecting the vital Luftwaffe supply strip at Korsun.",
+        "source": "Nash (2002)",
+        "place": "Korsun-Shevchenkivskyi airfield & perimeter",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-02-14",
+        "lng": 31.0333,
+        "lat": 49.3333,
+        "note": "Compressed into a tiny snowbound perimeter around Shanderovka and Komarovka under constant Soviet artillery and Katyusha fire.",
+        "source": "Zetterling & Frankson (2008)",
+        "place": "Shanderovka (breakout staging area)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-02-17",
+        "lng": 30.8289,
+        "lat": 49.2519,
+        "note": "Broke out overnight through Soviet blocking lines towards Hill 239 and waded the freezing Gniloy Tikich River to reach III Panzer Corps at Lysyanka, abandoning all tanks and artillery.",
+        "source": "Nash (2002); Zetterling & Frankson (2008)",
+        "place": "Gniloy Tikich River & Lysyanka breakout",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-03-18",
+        "lng": 24.7144,
+        "lat": 51.2157,
+        "note": "Partially refitted in Poland and rushed back to the front to relieve the encircled German garrison at Kovel.",
+        "source": "BArch RS 3-5",
+        "place": "Kovel, Volhynia (rebuilt & committed to relief)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "su-6th-tank-army",
+    "name": "6th Tank Army / 6th Guards Tank Army (USSR — Kravchenko)",
+    "abbr": "6th Gds TA",
+    "nation": "Soviet Union",
+    "side": "soviet",
+    "echelon": "army",
+    "parent": "su-1st-ukrainian-korsun",
+    "theater": "eastern-front",
+    "source": "TsAMO f. 339 (6th Guards Tank Army War Journal); David M. Glantz, August Storm (2003) & Red Storm Over the Balkans (2007)",
+    "track": [
+      {
+        "date": "1944-01-26",
+        "lng": 30.9667,
+        "lat": 49.0833,
+        "note": "Newly formed under Lt Gen Andrei Kravchenko, 6th Tank Army drove south-east from 1st Ukrainian Front and linked up with 5th Guards Tank Army at Zvenigorodka on 28 January to seal the Korsun pocket.",
+        "source": "Zetterling & Frankson (2008); TsAMO f. 339",
+        "place": "Tinovka & Zvenigorodka, Ukraine (Korsun Pocket)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-08-21",
+        "lng": 27.73,
+        "lat": 46.64,
+        "note": "Committed into 2nd Ukrainian Front's breach west of Jassy, shattering German–Romanian reserves and racing south towards the Focșani Gap.",
+        "source": "Glantz (2007)",
+        "place": "Târgu Frumos & Vaslui, Romania (Jassy–Kishinev)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-08-30",
+        "lng": 26.0225,
+        "lat": 44.9462,
+        "note": "Captured the Ploiești oilfields on 30 August and entered Bucharest on 31 August, earning the honorary Guards designation (6th Guards Tank Army) on 12 September 1944.",
+        "source": "Glantz (2007); TsAMO f. 339",
+        "place": "Ploiești & Bucharest, Romania",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1945-04-13",
+        "lng": 16.3738,
+        "lat": 48.2082,
+        "note": "Spearheaded the outflanking sweep west of Vienna through the Vienna Woods before entraining across the Trans-Siberian Railway to Mongolia.",
+        "source": "Glantz & House (2015)",
+        "place": "Vienna, Austria",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1945-08-09",
+        "lng": 117.35,
+        "lat": 47.2,
+        "note": "Launched across the Mongolian border at 00:10 with over 1,000 tanks and self-propelled guns as the armoured spearhead of Marshal Malinovsky's Transbaikal Front.",
+        "source": "Glantz (2003); TsAMO f. 339",
+        "place": "Tamsagbulag, Eastern Mongolia (Operation August Storm)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1945-08-12",
+        "lng": 120.9,
+        "lat": 44.55,
+        "note": "Executed an extraordinary 450-kilometre armoured crossing over the supposedly impassable Greater Khingan passes in 72 hours, outflanking the Kwantung Army.",
+        "source": "Glantz (2003)",
+        "place": "Greater Khingan Mountains & Lupei, Manchuria",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1945-08-20",
+        "lng": 123.4315,
+        "lat": 41.8057,
+        "note": "Entered Mukden on 20 August and pushed airborne and armoured detachments into Port Arthur and Dairen on 22 August to accept the Kwantung Army's surrender.",
+        "source": "Glantz (2003); TsAMO f. 339",
+        "place": "Mukden (Shenyang) & Port Arthur (Lüshun), Manchuria",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "su-37th-army-1944",
+    "name": "37th Army (USSR — Sharokhin)",
+    "abbr": "37th Army",
+    "nation": "Soviet Union",
+    "side": "soviet",
+    "echelon": "army",
+    "parent": "su-3rd-ukrainian-jassy",
+    "theater": "eastern-front",
+    "source": "TsAMO f. 392 (37th Army Operational Journal, Aug–Sep 1944); David M. Glantz, Red Storm Over the Balkans (2007)",
+    "track": [
+      {
+        "date": "1944-04-12",
+        "lng": 29.61,
+        "lat": 46.78,
+        "note": "Lt Gen Mikhail Sharokhin's 37th Army seized the crucial Kitskany bridgehead south of Bendery on the west bank of the Dniester, holding it through spring counterattacks.",
+        "source": "Glantz (2007)",
+        "place": "Tiraspol & Kitskany Bridgehead, Dniester River",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-08-20",
+        "lng": 29.51,
+        "lat": 46.58,
+        "note": "Following a devastating 105-minute artillery preparation, 37th Army's 6th Guards and 66th Rifle Corps tore a 12-kilometre gap through German 6th Army and Romanian 3rd Army defences.",
+        "source": "TsAMO f. 392; Glantz (2007)",
+        "place": "Kitskany–Ermoklia breakthrough sector, Moldavia",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-08-22",
+        "lng": 29.02,
+        "lat": 46.19,
+        "note": "Introduced 7th Mechanized Corps into the breach, severing communications between German 6th Army and Romanian 3rd Army.",
+        "source": "Glantz (2007)",
+        "place": "Căușeni & Tarutino, Bessarabia",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-08-24",
+        "lng": 28.25,
+        "lat": 46.48,
+        "note": "Linked up with 2nd Ukrainian Front's 18th Tank Corps along the Prut River, slamming shut the Kishinev–Huși cauldron around 18 German divisions.",
+        "source": "TsAMO f. 392; Glantz (2007)",
+        "place": "Leovo & Huși crossings, Prut River",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-08-27",
+        "lng": 28.48,
+        "lat": 46.67,
+        "note": "Crushed desperate German breakout columns east of the Prut, capturing over 30,000 prisoners in three days.",
+        "source": "Glantz (2007)",
+        "place": "Mingir & Sărata-Galbenă (Pocket liquidation)",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-09-08",
+        "lng": 27.83,
+        "lat": 43.57,
+        "note": "Crossed the Romanian–Bulgarian border unopposed as Bulgaria switched sides, securing the Black Sea port of Varna.",
+        "source": "TsAMO f. 392",
+        "place": "Dobrich & Varna, Bulgaria",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "fi-jr-27",
+    "name": "Finnish Infantry Regiment 27 (JR 27)",
+    "abbr": "JR 27",
+    "nation": "Finland",
+    "side": "allied",
+    "echelon": "regiment",
+    "parent": "fi-9th-div-suomussalmi",
+    "theater": "eastern-front",
+    "source": "National Archives of Finland (JR 27 War Diary, Dec 1939–Jan 1940); William R. Trotter, A Frozen Hell (1991)",
+    "track": [
+      {
+        "date": "1939-12-08",
+        "lng": 28.4944,
+        "lat": 64.6761,
+        "note": "Rushed east by rail and lorry under Colonel Hjalmar Siilasvuo to reinforce the collapsing Suomussalmi sector.",
+        "source": "National Archives of Finland (JR 27)",
+        "place": "Oulu & Hyrynsalmi, Northern Finland",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1939-12-11",
+        "lng": 29.015,
+        "lat": 64.862,
+        "note": "Launched its first counterattack south of Suomussalmi, seizing the Raate Road isthmus to cut off the Soviet 163rd Rifle Division from reinforcements.",
+        "source": "Trotter (1991)",
+        "place": "Kylänmäki & Raate Road Junction, Finland",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1939-12-27",
+        "lng": 28.9114,
+        "lat": 64.8869,
+        "note": "Spearheaded the 9th Division's main assault across frozen Lake Niskanselkä, shattering the 163rd Rifle Division's defensive perimeter.",
+        "source": "National Archives of Finland (JR 27)",
+        "place": "Hulkonniemi & Suomussalmi Church Village, Finland",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1940-01-01",
+        "lng": 29.185,
+        "lat": 64.848,
+        "note": "Pivoted immediately onto the road-bound Soviet 44th Motorised Rifle Division, slicing its 30 km column into isolated pockets ('mottis') in -30°C frost.",
+        "source": "Trotter (1991); Van Dyke (1997)",
+        "place": "Haukila & Kokkojärvi, Raate Road, Finland",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1940-01-06",
+        "lng": 29.3833,
+        "lat": 64.8289,
+        "note": "Completed the encirclement and destruction of the 44th Division alongside JR 64, capturing 43 tanks, 71 artillery pieces, and 260 lorries.",
+        "source": "National Archives of Finland (JR 27)",
+        "place": "Purasjoki & Raate Border Post, Finland",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1940-01-29",
+        "lng": 29.5186,
+        "lat": 64.1281,
+        "note": "Redeployed south with 9th Division to encircle the Soviet 54th Rifle Division at Kuhmo until the Moscow Peace Treaty in March 1940.",
+        "source": "Trotter (1991)",
+        "place": "Kuhmo Sector, Kainuu, Finland",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "su-separate-coastal-army",
+    "name": "Soviet Separate Coastal Army (Odessa Garrison)",
+    "abbr": "Separate Coastal Army",
+    "nation": "Soviet Union",
+    "side": "soviet",
+    "echelon": "army",
+    "parent": "su-odessa-def-region",
+    "theater": "eastern-front",
+    "source": "TsAMO RF (Separate Coastal Army Records); Mark Axworthy, Third Axis, Fourth Ally (1995)",
+    "track": [
+      {
+        "date": "1941-08-05",
+        "lng": 30.35,
+        "lat": 46.85,
+        "note": "Isolated from Soviet Southern Front by German 11th Army's drive to the Bug; ordered by Stavka to hold Odessa to the last.",
+        "source": "Axworthy (1995)",
+        "place": "Dniester Estuary & Berezovka, Ukraine",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-08-19",
+        "lng": 30.65,
+        "lat": 46.55,
+        "note": "Formally subordinated to the newly created Odessa Defence Region; halted the Romanian 4th Army's first general offensive across all three sectors.",
+        "source": "TsAMO RF; Axworthy (1995)",
+        "place": "Odessa Outer Defence Ring, Ukraine",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-09-22",
+        "lng": 30.9881,
+        "lat": 46.6056,
+        "note": "Coordinated a daring amphibious landing by 3rd Naval Infantry Regiment with a counterattack by 157th and 421st Rifle Divisions, smashing two Romanian divisions.",
+        "source": "Axworthy (1995)",
+        "place": "Grigoryevka & Chabanka (Eastern Sector), Ukraine",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-10-02",
+        "lng": 30.5625,
+        "lat": 46.4633,
+        "note": "Launched a local spoiling attack using improvised armoured tractors ('NI tanks') to cover preparations for the secret Stavka-ordered evacuation.",
+        "source": "Axworthy (1995)",
+        "place": "Dalnik (Western Sector), Odessa, Ukraine",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-10-16",
+        "lng": 30.7417,
+        "lat": 46.4972,
+        "note": "Completed the masterful night-time naval evacuation of 86,000 soldiers, 15,000 civilians, and 462 guns under Major-General Ivan Petrov without losing a single troopship.",
+        "source": "TsAMO RF; Axworthy (1995)",
+        "place": "Odessa Commercial Port, Black Sea",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-10-20",
+        "lng": 33.5254,
+        "lat": 44.6166,
+        "note": "Disembarked in Crimea and marched straight into battle against Manstein's German 11th Army, forming the backbone of the 250-day Siege of Sevastopol.",
+        "source": "Forczyk (2014)",
+        "place": "Sevastopol & Ishun, Crimea",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "de-1st-panzer-army-caucasus",
+    "name": "German 1st Panzer Army (1. Panzerarmee)",
+    "abbr": "1. Pz.Armee",
+    "nation": "Germany",
+    "side": "axis",
+    "echelon": "army",
+    "parent": "de-army-group-a-1942",
+    "theater": "eastern-front",
+    "source": "Robert Forczyk, The Caucasus 1942–43 (2015); Earl F. Ziemke, Moscow to Stalingrad (1987)",
+    "track": [
+      {
+        "date": "1941-11-21",
+        "lng": 39.7015,
+        "lat": 47.2357,
+        "note": "Captured Rostov-on-Don with III Panzer Corps under Generaloberst Ewald von Kleist, only to be struck on its northern flank by Soviet 37th Army.",
+        "source": "Ziemke (1987)",
+        "place": "Rostov-on-Don, Soviet Union",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1941-12-02",
+        "lng": 38.8969,
+        "lat": 47.2362,
+        "note": "Withdrew 60 km from Rostov to the fortified Mius River positions in the Wehrmacht's first major operational retreat.",
+        "source": "Ziemke (1987); Forczyk (2014)",
+        "place": "Mius River Line (Taganrog–Matveyev Kurgan), Soviet Union",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-05-17",
+        "lng": 37.0181,
+        "lat": 48.9056,
+        "note": "Spearheaded Operation Fridericus northwards into the rear of Soviet South-Western Front, sealing the Second Kharkov pocket.",
+        "source": "Glantz (1998)",
+        "place": "Barvenkovo & Slavyansk, Eastern Ukraine",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-08-09",
+        "lng": 40.1006,
+        "lat": 44.6098,
+        "note": "Seized the Maikop oilfields during Operation Edelweiss, finding installations thoroughly demolished by retreating Soviet engineers.",
+        "source": "Forczyk (2015)",
+        "place": "Maikop Oilfields, North Caucasus",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-11-02",
+        "lng": 44.5889,
+        "lat": 43.0281,
+        "note": "Reached the furthest eastern point of the German Caucasus advance (7 km from Ordzhonikidze) before Soviet counterattacks shattered 13th Panzer Division.",
+        "source": "Forczyk (2015)",
+        "place": "Gizel (outskirts of Ordzhonikidze), North Ossetia",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-02-04",
+        "lng": 39.7015,
+        "lat": 47.2357,
+        "note": "Narrowly escaped encirclement after the Stalingrad collapse, retreating 600 km back across the Don through Rostov into the Donbass.",
+        "source": "Forczyk (2015); Ziemke (1968)",
+        "place": "Rostov-on-Don Corridor, Soviet Union",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "de-6th-army-kharkov2",
+    "name": "German 6th Army (Kharkov, May 1942)",
+    "abbr": "6. Armee",
+    "nation": "Germany",
+    "side": "axis",
+    "echelon": "army",
+    "parent": "de-ags-kharkov2",
+    "theater": "eastern-front",
+    "source": "David M. Glantz, Kharkov 1942: Anatomy of a Military Disaster (1998); Robert Citino, Death of the Wehrmacht (2007)",
+    "track": [
+      {
+        "date": "1942-04-30",
+        "lng": 36.2304,
+        "lat": 49.9935,
+        "note": "Under the newly appointed General der Panzertruppe Friedrich Paulus, 6th Army received orders for Operation Fridericus, planned to crush the Soviet Izyum (Barvenkovo) salient south of Kharkov.",
+        "source": "David M. Glantz, Kharkov 1942: Anatomy of a Military Disaster (1998)",
+        "place": "Kharkov, Ukrainian SSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-05-12",
+        "lng": 36.2304,
+        "lat": 49.9935,
+        "note": "Soviet South-Western Front opened its offensive against 6th Army with a dawn bombardment; in the first 72 hours the army lost 16 battalions in holding actions and local counter-attacks.",
+        "source": "David M. Glantz, Kharkov 1942: Anatomy of a Military Disaster (1998)",
+        "place": "Kharkov defensive sector, Ukrainian SSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-05-15",
+        "lng": 36.2304,
+        "lat": 49.9935,
+        "note": "Held its defensive bastions, including Ternovaya, as reinforced Luftwaffe close support helped halt the Soviet northern pincer.",
+        "source": "David M. Glantz, Kharkov 1942: Anatomy of a Military Disaster (1998) (position approximate: army sector)",
+        "place": "Ternovaya & the Volchansk sector north-east of Kharkov, Ukrainian SSR",
+        "confidence": "medium",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-05-19",
+        "lng": 36.05,
+        "lat": 49.8167,
+        "note": "On Bock's orders, Paulus began a general offensive southwards from the Merefa area against the northern face of the Izyum salient.",
+        "source": "David M. Glantz, Kharkov 1942: Anatomy of a Military Disaster (1998)",
+        "place": "Merefa, south of Kharkov, Ukrainian SSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-05-24",
+        "lng": 36.2304,
+        "lat": 49.9935,
+        "note": "By the end of 24 May the Soviet forces south of Kharkov had been surrounded as 6th Army's drive met Kleist's Armeegruppe advancing from the south.",
+        "source": "David M. Glantz, Kharkov 1942: Anatomy of a Military Disaster (1998) (position approximate: pocket area)",
+        "place": "Northern rim of the Barvenkovo pocket, south of Kharkov, Ukrainian SSR",
+        "confidence": "medium",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-05-28",
+        "lng": 37.0181,
+        "lat": 48.9056,
+        "note": "The pocket was reduced as Timoshenko ordered Soviet offensive operations halted; Soviet losses in the battle are given as about 277,000 by Glantz, citing Krivosheev.",
+        "source": "David M. Glantz, Kharkov 1942: Anatomy of a Military Disaster (1998) (position approximate: pocket area)",
+        "place": "Barvenkovo pocket, Kharkov Oblast, Ukrainian SSR",
+        "confidence": "medium",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "su-67th-army-iskra",
+    "name": "Soviet 67th Army (Leningrad Front)",
+    "abbr": "67th Army",
+    "nation": "Soviet Union",
+    "side": "soviet",
+    "echelon": "army",
+    "parent": "su-leningrad-front-iskra",
+    "theater": "eastern-front",
+    "source": "David M. Glantz, The Battle for Leningrad 1941–1944 (2002); TsAMO RF (67th Army War Diary, Jan 1943)",
+    "track": [
+      {
+        "date": "1942-10-10",
+        "lng": 30.6531,
+        "lat": 60.0222,
+        "note": "Formed from the Neva Operational Group under Major-General Mikhail Dukhanov to hold the Neva sector and prepare the Leningrad blockade-breaking offensive.",
+        "source": "Glantz (2002)",
+        "place": "Vsevolozhsk & Right Bank of the Neva, Leningrad",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-01-12",
+        "lng": 30.985,
+        "lat": 59.908,
+        "note": "Following a 140-minute artillery barrage, 136th and 268th Rifle Divisions assaulted across the ice of the Neva River and seized a 3 km deep bridgehead.",
+        "source": "Glantz (2002); TsAMO RF",
+        "place": "Marino & Frozen Neva Crossings, Leningrad Oblast",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-01-14",
+        "lng": 31.055,
+        "lat": 59.895,
+        "note": "Committed 61st Tank Brigade across hastily reinforced ice bridges to push through German 170th Infantry Division strongpoints.",
+        "source": "Glantz (2002)",
+        "place": "Workers' Settlement No. 5 Approaches, Leningrad Oblast",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-01-18",
+        "lng": 31.0361,
+        "lat": 59.9461,
+        "note": "At 09:30, 136th Rifle Division linked up with Volkhov Front's 2nd Shock Army, breaking the 16-month land blockade of Leningrad and liberating Shlisselburg.",
+        "source": "Glantz (2002); TsAMO RF",
+        "place": "Workers' Settlement No. 1 & Shlisselburg, Lake Ladoga",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-01-30",
+        "lng": 31.0894,
+        "lat": 59.8783,
+        "note": "Consolidated the 8–11 km corridor south of Lake Ladoga to protect the 'Road of Victory' rail line entering Leningrad on 7 February.",
+        "source": "Glantz (2002)",
+        "place": "Sinyavino Heights Approaches, Leningrad Oblast",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-01-27",
+        "lng": 31.0642,
+        "lat": 59.7544,
+        "note": "Advanced south during the Leningrad–Novgorod Offensive, clearing Mga and driving German 18th Army back towards Luga and Pskov.",
+        "source": "Glantz (2002)",
+        "place": "Mga & Tosno, Leningrad Oblast",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "su-51st-army-crimea",
+    "name": "Soviet 51st Army (4th Ukrainian Front)",
+    "abbr": "51st Army",
+    "nation": "Soviet Union",
+    "side": "soviet",
+    "echelon": "army",
+    "parent": "su-4th-ukr-front-1944",
+    "theater": "eastern-front",
+    "source": "Robert Forczyk, Where the Iron Crosses Grow: The Crimea 1941–44 (2014); Glantz & House (2015)",
+    "track": [
+      {
+        "date": "1944-04-08",
+        "lng": 34.05,
+        "lat": 45.98,
+        "note": "Launched the 4th Ukrainian Front's main breakthrough assault out of the barren Sivash bridgehead under Lieutenant-General Yakov Kreizer.",
+        "source": "Forczyk (2014)",
+        "place": "Sivash Lagoon Bridgehead, Northern Crimea",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-04-11",
+        "lng": 34.3933,
+        "lat": 45.7094,
+        "note": "Poured through the shattered Romanian 10th Infantry Division front alongside 19th Tank Corps, capturing the vital Dzhankoy railway hub.",
+        "source": "Forczyk (2014)",
+        "place": "Dzhankoy Rail Junction, Crimea",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-04-13",
+        "lng": 34.1024,
+        "lat": 44.9521,
+        "note": "Liberated the Crimean capital of Simferopol after a rapid 90 km pursuit across the steppe.",
+        "source": "Forczyk (2014)",
+        "place": "Simferopol, Central Crimea",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-05-07",
+        "lng": 33.5833,
+        "lat": 44.5533,
+        "note": "Stormed the heavily fortified Sapun Ridge overlooking Sevastopol in nine hours of fierce uphill combat, cracking the Axis fortress line.",
+        "source": "Forczyk (2014)",
+        "place": "Sapun Ridge (Sapun-Gora), East of Sevastopol",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-05-09",
+        "lng": 33.5254,
+        "lat": 44.6166,
+        "note": "Entered Sevastopol alongside 2nd Guards and Separate Coastal Armies, liberating the Black Sea naval base.",
+        "source": "Forczyk (2014)",
+        "place": "Sevastopol, Crimea",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-05-12",
+        "lng": 33.3814,
+        "lat": 44.5839,
+        "note": "Forced the surrender of the final 21,000 Axis troops trapped on Cape Chersonese, completing the liberation of Crimea.",
+        "source": "Forczyk (2014); Axworthy (1995)",
+        "place": "Cape Chersonese, Crimea",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "su-4th-tank-army-lvov",
+    "name": "Soviet 4th Tank Army (1st Ukrainian Front)",
+    "abbr": "4th Tank Army",
+    "nation": "Soviet Union",
+    "side": "soviet",
+    "echelon": "army",
+    "parent": "su-1st-ukr-front-lvov",
+    "theater": "eastern-front",
+    "source": "David M. Glantz & Harold S. Orenstein, The Battle for L'vov, July 1944 (2002); Prit Buttar, Retribution (2019)",
+    "track": [
+      {
+        "date": "1944-07-16",
+        "lng": 25.0028,
+        "lat": 49.8453,
+        "note": "Committed by Marshal Konev behind 3rd Guards Tank Army through the 6 km-wide Koltov breach under heavy German flank counterattacks.",
+        "source": "Glantz & Orenstein (2002)",
+        "place": "Koltov Corridor (near Zolochiv), Western Ukraine",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-07-20",
+        "lng": 24.5586,
+        "lat": 49.6703,
+        "note": "Swung south-west of Lvov under Colonel-General Dmitry Lelyushenko to cut Axis escape routes towards the Carpathians.",
+        "source": "Glantz & Orenstein (2002)",
+        "place": "Olshanytsia & Peremyshliany, Western Ukraine",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-07-22",
+        "lng": 24.0316,
+        "lat": 49.842,
+        "note": "10th Guards Tank Corps broke into southern Lvov and fought five days of intense urban combat against German 101st Jäger and 1st Panzer Divisions.",
+        "source": "Glantz & Orenstein (2002)",
+        "place": "Southern Suburbs of Lvov, Western Ukraine",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-07-27",
+        "lng": 23.2031,
+        "lat": 49.5175,
+        "note": "Completed the liberation of Lvov alongside 60th Army and 3rd Guards Tank Army, then drove west towards the San River.",
+        "source": "Glantz & Orenstein (2002)",
+        "place": "Lvov & Sambir, Galicia",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-08-05",
+        "lng": 21.5356,
+        "lat": 50.5019,
+        "note": "Crossed the Vistula into the vital Sandomierz bridgehead to reinforce 13th Army and 1st Guards Tank Army.",
+        "source": "Buttar (2019)",
+        "place": "Baranów–Sandomierz Bridgehead, Vistula River, Poland",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-08-13",
+        "lng": 21.1667,
+        "lat": 50.5608,
+        "note": "Repelled German III Panzer Corps and s.Pz.Abt. 501's first Eastern Front Tiger II (King Tiger) counterattack, knocking out and capturing three intact Tiger IIs.",
+        "source": "Buttar (2019); Ziemke (1968)",
+        "place": "Staszów & Ogledów, Sandomierz Bridgehead, Poland",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "yu-1st-proletarian-corps",
+    "name": "Yugoslav 1st Proletarian Corps (NOVJ 1st Army Group)",
+    "abbr": "1st Proletarian Corps",
+    "nation": "Yugoslavia",
+    "side": "allied",
+    "echelon": "corps",
+    "parent": "Parent formation not stated in the sourced pack",
+    "theater": "eastern-front",
+    "source": "Jozo Tomasevich, War and Revolution in Yugoslavia, 1941–1945 (2001); Glantz & House (2015)",
+    "track": [
+      {
+        "date": "1944-09-18",
+        "lng": 19.8982,
+        "lat": 44.2751,
+        "note": "Liberated Valjevo under Lieutenant-General Peko Dapčević as the NOVJ 1st Army Group drove north-east into central Serbia.",
+        "source": "Tomasevich (2001)",
+        "place": "Valjevo, Western Serbia",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-10-08",
+        "lng": 20.5561,
+        "lat": 44.3069,
+        "note": "Shattered German screening detachments south of Belgrade and established operational contact with the advancing Soviet 4th Guards Mechanised Corps.",
+        "source": "Tomasevich (2001)",
+        "place": "Aranđelovac & Topola, Central Serbia",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-10-14",
+        "lng": 20.4714,
+        "lat": 44.7625,
+        "note": "Launched the joint Soviet–Yugoslav assault into southern Belgrade, with Partisan riflemen riding Soviet T-34 tanks through German anti-tank barricades.",
+        "source": "Glantz & House (2015)",
+        "place": "Banjica & Dedinje (Southern Belgrade), Yugoslavia",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-10-18",
+        "lng": 20.4664,
+        "lat": 44.8025,
+        "note": "Cleared central Belgrade block-by-block while Soviet 57th Army destroyed German Corps Group Stettner attempting to break in from Mount Avala.",
+        "source": "Tomasevich (2001)",
+        "place": "Slavija Square & Terazije, Central Belgrade",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-10-20",
+        "lng": 20.4503,
+        "lat": 44.8231,
+        "note": "Captured Kalemegdan Fortress and secured the intact Old Sava Bridge, completing the liberation of the Yugoslav capital.",
+        "source": "Tomasevich (2001); Glantz & House (2015)",
+        "place": "Kalemegdan Fortress & Sava Bridge, Belgrade",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-11-01",
+        "lng": 19.6122,
+        "lat": 44.9764,
+        "note": "Pursued retreating German Army Group F west across the Sava River into Syrmia, forming the core of the Yugoslav 1st Army for 1945.",
+        "source": "Tomasevich (2001)",
+        "place": "Sremska Mitrovica (Syrmian Front), Yugoslavia",
+        "confidence": "high",
+        "theater": "eastern-front"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  }
+]

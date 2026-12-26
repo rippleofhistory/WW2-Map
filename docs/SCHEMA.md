@@ -57,6 +57,8 @@ Array. Optional `units` lists tagged unit ids. Villers-Bocage must list `4th-cou
 
 Campaign overview pins also live here: one named-place marker per published campaign (`date | place | lat | lng | summary | source | confidence`). Wikipedia is a finding aid. These are not unit locations. `units.json` and `fronts.json` may stay empty until a unit or front is sourced. Do not digitize a campaign map. Overlord reuses `d-day`.
 
+Optional `endDate` (inclusive YYYY-MM-DD) keeps a battle marker on the map for the sourced span. Without `endDate`, the marker shows on the battle date and for three days either side. The search list still names every battle in the theater.
+
 ## fronts.json
 
 Array. Daily theaters use `allied` and `axis` polylines of `[lng, lat]`. Weekly theaters use `polygon`.

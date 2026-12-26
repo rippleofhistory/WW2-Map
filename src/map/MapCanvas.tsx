@@ -11,7 +11,6 @@ import {
 } from "maplibre-gl";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
 import { buildGraticule } from "../data/graticule.ts";
-import { PLACEHOLDER_SOURCE } from "../data/sample.ts";
 import { theaterById, theaterCameraZoom } from "../data/theaters.ts";
 import { counterSize, darkenHex, nationCounterColor } from "../lib/counter.ts";
 import { placeUnit } from "../lib/position.ts";
@@ -471,8 +470,8 @@ function upsertFrontStroke(map: MapInstance, prepared: ReturnType<typeof prepare
       paint: {
         "line-color": FRONT_COLOR_EXPR as unknown as DataDrivenPropertyValueSpecification<string>,
         "line-width": FRONT_WIDTH_GLOW as unknown as DataDrivenPropertyValueSpecification<number>,
-        "line-opacity": 0.25,
-        "line-blur": 1,
+        "line-opacity": 0.12,
+        "line-blur": 0.4,
       },
     },
     map.getLayer("front-lines-casing") ? "front-lines-casing" : map.getLayer("front-lines-fill") ? "front-lines-fill" : undefined,
@@ -579,10 +578,45 @@ function drawLabel(element: HTMLElement, name: string) {
   element.replaceChildren();
   const title = document.createElement("span");
   title.textContent = name;
-  const tag = document.createElement("span");
-  tag.className = "ph";
-  tag.textContent = "PLACEHOLDER";
-  element.append(title, tag);
+  element.append(title);
+}
+
+function boxesOverlap(
+  a: { x: number; y: number; w: number; h: number },
+  b: { x: number; y: number; w: number; h: number },
+): boolean {
+  return a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y;
+}
+
+function decollideMarkers(map: MapInstance, cache: Map<string, Marker>) {
+  const boxes: { x: number; y: number; w: number; h: number }[] = [];
+  const ranked = [...cache.entries()].sort(([a], [b]) => {
+    const rank = (key: string) => (key.startsWith("unit:") ? 0 : key.startsWith("cluster:") ? 1 : key.startsWith("battle:") ? 2 : 3);
+    return rank(a) - rank(b);
+  });
+  for (const [, marker] of ranked) {
+    const element = marker.getElement();
+    element.classList.remove("label-hidden");
+    const lngLat = marker.getLngLat();
+    const point = map.project([lngLat.lng, lngLat.lat]);
+    const battleName = element.querySelector(".battle-name");
+    const place = element.classList.contains("place-label");
+    const unitShort = element.classList.contains("unit-marker") ? element.querySelector(".short") : null;
+    const width = battleName ? Math.min(120, 12 + (battleName.textContent?.length ?? 0) * 6) : place ? Math.min(110, 16 + (element.textContent?.length ?? 0) * 7) : unitShort ? Math.min(72, 10 + (unitShort.textContent?.length ?? 0) * 6) : 22;
+    const height = battleName || place ? 16 : 22;
+    const box = {
+      x: point.x - width / 2,
+      y: battleName || place ? point.y + 10 : point.y - height / 2,
+      w: width,
+      h: height,
+    };
+    const hits = boxes.some((other) => boxesOverlap(other, box));
+    if (hits && (battleName || place || unitShort) && !element.classList.contains("selected")) {
+      element.classList.add("label-hidden");
+    } else {
+      boxes.push(box);
+    }
+  }
 }
 
 function reducedMotion(): boolean {
@@ -988,7 +1022,7 @@ export function MapCanvas(props: MapCanvasProps) {
           lng: cluster.lng,
           lat: cluster.lat,
           className: "map-marker cluster-marker",
-          label: `Cluster of ${cluster.members.length} units: ${names}. Zoom in. ${PLACEHOLDER_SOURCE}`,
+          label: `Cluster of ${cluster.members.length} units: ${names}. Zoom in.`,
           pressed: false,
           button: true,
           anchor: "center",
@@ -1050,7 +1084,13 @@ export function MapCanvas(props: MapCanvasProps) {
           button: true,
           anchor: "center",
           offset: [0, 0],
-          draw: () => undefined,
+          draw: (element) => {
+            element.replaceChildren();
+            const name = document.createElement("span");
+            name.className = "battle-name";
+            name.textContent = battle.name;
+            element.append(name);
+          },
           onClick: () => current.onSelectBattle(battle.id),
         });
       }
@@ -1062,7 +1102,7 @@ export function MapCanvas(props: MapCanvasProps) {
           lng: label.lng,
           lat: label.lat,
           className: "map-marker place-label",
-          label: `${label.name}. PLACEHOLDER. ${label.source}`,
+          label: `${label.name}. ${label.source}`,
           pressed: false,
           button: false,
           anchor: "bottom",
@@ -1107,6 +1147,7 @@ export function MapCanvas(props: MapCanvasProps) {
         };
       }
     }
+    decollideMarkers(map, cache);
     };
     apply();
     map.on("style.load", apply);

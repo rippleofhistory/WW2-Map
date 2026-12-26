@@ -1,1 +1,727 @@
-[]
+[
+  {
+    "id": "au-2-48th-bn",
+    "name": "2/48th Australian Infantry Battalion",
+    "abbr": "2/48 Bn",
+    "nation": "Australia",
+    "side": "allied",
+    "echelon": "battalion",
+    "parent": "26th Australian Infantry Brigade, 9th Australian Division",
+    "theater": "north-africa",
+    "source": "Australian War Memorial unit history & digitised war diary AWM52 8/3/36; Barton Maughan, Tobruk and El Alamein (Australia in the War of 1939–1945, AWM); WW2Hub dossier au-2-48th-bn.",
+    "track": [
+      {
+        "date": "1940-08-09",
+        "lng": 138.5872,
+        "lat": -34.9461,
+        "note": "Raised at Wayville Showgrounds, Adelaide under Lt-Col Victor Windeyer; embarked on HMT Stratheden on 17 November 1940 for the Middle East.",
+        "source": "AWM52 8/3/36 (2/48th Infantry Battalion War Diary, Nov 1940); AWM U56079.",
+        "place": "Adelaide (Wayville Showgrounds)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1941-03-25",
+        "lng": 23.0667,
+        "lat": 32.3833,
+        "note": "Late March – early April 1941, Tmimi. Deployed to Cyrenaica with 9th Australian Division and held a blocking position near Tmimi during the withdrawal from Rommel's counter-offensive.",
+        "source": "AWM52 8/3/36 (2/48th Bn War Diary); Maughan, Tobruk and El Alamein (AWM).",
+        "place": "Tmimi (Cyrenaica)",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-04-09",
+        "lng": 23.9591,
+        "lat": 32.0836,
+        "note": "9 April 1941, Tobruk. Entered the fortress defences under Lt Col Victor Windeyer; held the Red Line during the Easter Battle (14 April) and captured nearly 800 prisoners of Trento Division on 15–16 April.",
+        "source": "AWM52 8/3/36 (April 1941); Maughan, Tobruk and El Alamein (AWM).",
+        "place": "Tobruk (Red Line Perimeter)",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-04-14",
+        "lng": 23.92,
+        "lat": 32.01,
+        "note": "Easter Battle: helped repulse the major German-Italian armoured and infantry assault on Tobruk's southern perimeter, holding the Red Line pillboxes under heavy Stuka and artillery bombardment.",
+        "source": "AWM52 8/3/36 (2/48th Bn War Diary, 14 April 1941); AWM Unit History (https://www.awm.gov.au/collection/U56079)",
+        "place": "El Adem Road / Red Line, Tobruk, Libya",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-04-16",
+        "lng": 23.86,
+        "lat": 32.025,
+        "note": "Aggressive fighting patrols from 2/48th Battalion swept forward of the Red Line on 15–16 April, capturing nearly 800 prisoners—virtually the entire 1st Battalion of the Italian 62nd Trento Regiment.",
+        "source": "AWM52 8/3/36 (2/48th Bn War Diary, April 1941); AWM Unit History (https://www.awm.gov.au/collection/U56079)",
+        "place": "South-western perimeter, Tobruk, Libya",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-04-17",
+        "lng": 23.828,
+        "lat": 32.054,
+        "note": "Mounted a dawn sortie against Italian Brescia Division positions outside Post R4, capturing over 800 Italian prisoners in one of the earliest aggressive Tobruk counter-strokes.",
+        "source": "AWM52 8/3/36 (2/48th Bn War Diary, 17 Apr 1941); Maughan (AWM, 1966)",
+        "place": "Carrier Hill, Western Perimeter, Tobruk",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-05-01",
+        "lng": 23.8167,
+        "lat": 32.0333,
+        "note": "Committed to counterattack the German lodgement at Ras el Medauuar after Axis forces breached the western perimeter; endured intense close-range fighting and shelling in the rocky Salient.",
+        "source": "AWM52 8/3/36 (2/48th Bn War Diary, May 1941); Barton Maughan, Tobruk and El Alamein (https://www.awm.gov.au/collection/RCDIG1070202)",
+        "place": "The Salient (Ras el Medauuar), Tobruk, Libya",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-05-03",
+        "lng": 23.841,
+        "lat": 32.025,
+        "note": "Participated in 18th/26th Brigade night counter-attack to pinch off the German Salient; heavy casualties under crossfire from German machine guns and anti-tank guns, but Axis advance permanently contained.",
+        "source": "AWM52 8/3/36 (2/48th Bn War Diary, 3–4 May 1941); Maughan (AWM, 1966)",
+        "place": "The Salient, Tobruk",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-05-16",
+        "lng": 23.825,
+        "lat": 32.0389,
+        "note": "Launched night raid with Matilda tank support to recapture forward perimeter posts in the Salient; held the line through months of nightly patrolling and artillery duels.",
+        "source": "AWM52 8/3/36 (2/48th Bn War Diary, May 1941); Barton Maughan, Tobruk and El Alamein (https://www.awm.gov.au/collection/RCDIG1070202)",
+        "place": "Post S8–S10 sector, The Salient, Tobruk, Libya",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-07-15",
+        "lng": 23.962,
+        "lat": 31.988,
+        "note": "Conducted continuous night fighting patrols into No Man's Land to dominate the ground between the perimeter wire and Axis siege outposts.",
+        "source": "AWM52 8/3/36 (2/48th Bn War Diary, Jul 1941)",
+        "place": "Southern Sector (El Adem Road), Tobruk",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-10-19",
+        "lng": 23.9764,
+        "lat": 32.0836,
+        "note": "Evacuated by Royal Navy destroyers during the moonless October relief of 9th Australian Division after six months in the besieged fortress, sailing to Alexandria and Palestine to refit.",
+        "source": "AWM52 8/3/36 (2/48th Bn War Diary, Oct 1941); AWM Unit History (https://www.awm.gov.au/collection/U56079)",
+        "place": "Tobruk Harbour, Libya",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-10-20",
+        "lng": 35.5018,
+        "lat": 33.8938,
+        "note": "October 1941 – June 1942, Palestine and Syria. Relieved from Tobruk by sea; Lt Col Heathcote Hammer assumed command on 8 January 1942.",
+        "source": "AWM52 8/3/36; WW2Hub dossier au-2-48th-bn.",
+        "place": "Beirut / Syria (Rest & Garrison)",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-07-10",
+        "lng": 28.86,
+        "lat": 30.86,
+        "note": "10–22 July 1942, Tel el Eisa. Stormed Trig 33 and Tel el Eisa at dawn on 10 July, taking ~400 prisoners; Pte Arthur Stanley Gurney won a posthumous VC on 22 July.",
+        "source": "AWM52 8/3/36 (July 1942); Maughan, Tobruk and El Alamein (AWM).",
+        "place": "Tel el Eisa & Trig 33 (First El Alamein)",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-07-22",
+        "lng": 28.885,
+        "lat": 30.865,
+        "note": "Assaulted heavily fortified German positions west of Tel el Eisa; Private Arthur Gurney charged and silenced three German machine-gun posts single-handedly before being killed, earning a posthumous Victoria Cross.",
+        "source": "AWM52 8/3/36 (2/48th Bn War Diary, 22 July 1942); Barton Maughan, Tobruk and El Alamein (https://www.awm.gov.au/collection/RCDIG1070202)",
+        "place": "Makh Khad Ridge (West Point 24), El Alamein, Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-10-23",
+        "lng": 28.89,
+        "lat": 30.85,
+        "note": "23–31 October 1942, Second El Alamein. Fought in the bitter northern coastal sector; Pte Percival Gratwick (25 Oct) and Sgt William 'Bill' Kibby (23–31 Oct) both won posthumous VCs.",
+        "source": "AWM52 8/3/36/34 (October 1942); Maughan, Tobruk and El Alamein (AWM).",
+        "place": "El Alamein (Northern Coastal Sector)",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-10-25",
+        "lng": 28.8672,
+        "lat": 30.8758,
+        "note": "Assaulted and captured the vital Trig 29 observation knoll during the night of 25–26 October, taking over 200 prisoners from German 164th Light Division and Italian units; Pte Percy Gratwick awarded posthumous Victoria Cross.",
+        "source": "AWM52 8/3/36 (2/48th Bn War Diary, Oct 1942); Barton Maughan, Tobruk and El Alamein (https://www.awm.gov.au/collection/RCDIG1070202)",
+        "place": "Trig 29 (Point 29), north-west of Tel el Eisa, Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-10-26",
+        "lng": 28.8672,
+        "lat": 30.8758,
+        "note": "Dug in on the exposed sandstone knoll of Trig 29 and repulsed fierce German armoured and infantry counterattacks from 15th Panzer and 164th Light Divisions under heavy shellfire.",
+        "source": "AWM52 8/3/36 (2/48th Bn War Diary, 26 Oct 1942); Barton Maughan, Tobruk and El Alamein (https://www.awm.gov.au/collection/RCDIG1070202)",
+        "place": "Trig 29 perimeter, El Alamein, Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-10-28",
+        "lng": 28.8639,
+        "lat": 30.8964,
+        "note": "Spearheaded 9th Australian Division's northern drive toward the coast road to trap German forces in the coastal pocket; repulsed fierce counterattacks by 90th Light Division.",
+        "source": "AWM52 8/3/36 (2/48th Bn War Diary, Oct 1942); Barton Maughan, Tobruk and El Alamein (https://www.awm.gov.au/collection/RCDIG1070202)",
+        "place": "Thompson's Post & coastal railway, north of Trig 29, Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-10-31",
+        "lng": 28.8411,
+        "lat": 30.9006,
+        "note": "Withstood repeated panzer and infantry counterattacks by 21st Panzer and 90th Light Divisions; Sergeant William Kibby earned a posthumous Victoria Cross knocking out machine-gun posts between 23 and 31 October.",
+        "source": "AWM52 8/3/36 (2/48th Bn War Diary, Oct 1942); Barton Maughan, Tobruk and El Alamein (https://www.awm.gov.au/collection/RCDIG1070202)",
+        "place": "Blockhouse / Cloverleaf salient, El Alamein, Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-11-04",
+        "lng": 28.83,
+        "lat": 30.898,
+        "note": "Following the Operation Supercharge breakthrough further south, Axis units opposing 9th Australian Division began general retreat westward; battalion patrolled forward to clear abandoned enemy positions.",
+        "source": "AWM52 8/3/36 (2/48th Bn War Diary, Nov 1942); Barton Maughan, Tobruk and El Alamein (https://www.awm.gov.au/collection/RCDIG1070202)",
+        "place": "Coastal sector, El Alamein, Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-12-03",
+        "lng": 34.4667,
+        "lat": 31.5,
+        "note": "3–22 December 1942, Gaza. Left El Alamein for Palestine before embarking on Nieuw Amsterdam (24 January 1943) to return to Australia for the Pacific war.",
+        "source": "AWM52 8/3/36; WW2Hub dossier au-2-48th-bn.",
+        "place": "Gaza (9th Division Parade)",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1943-04-01",
+        "lng": 145.4778,
+        "lat": -17.2667,
+        "note": "Returned to Australia in February 1943 and retrained under jungle establishment on the Atherton Tablelands.",
+        "source": "D. Dexter, The New Guinea Offensives (AWM, 1961), ch. 11; AWM U56079.",
+        "place": "Atherton Tablelands (Queensland)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1943-09-04",
+        "lng": 147.24,
+        "lat": -6.71,
+        "note": "4 September 1943, Red Beach near Lae. Amphibious landing with 9th Australian Division, advancing west across the Busu River into Lae.",
+        "source": "AWM52 8/3/36; Dexter, The New Guinea Offensives (AWM).",
+        "place": "Red Beach, Lae (New Guinea)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1943-10-16",
+        "lng": 147.855,
+        "lat": -6.485,
+        "note": "Moved by sea to Finschhafen with 26th Brigade and helped repel the Japanese 20th Division counter-offensive around Scarlet Beach and Katika.",
+        "source": "D. Dexter, The New Guinea Offensives (AWM, 1961), ch. 19–20.",
+        "place": "Scarlet Beach (Finschhafen)",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1943-11-24",
+        "lng": 147.7667,
+        "lat": -6.4833,
+        "note": "24–25 November 1943, Sattelberg. Sgt Tom 'Diver' Derrick DCM knocked out ten Japanese posts to break the deadlock below the summit, earning the battalion's fourth VC of the war.",
+        "source": "AWM52 8/3/36; Dexter, The New Guinea Offensives (AWM).",
+        "place": "Sattelberg, Huon Peninsula",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1943-12-08",
+        "lng": 147.7833,
+        "lat": -6.45,
+        "note": "Continued the Huon Peninsula offensive through Wareo before returning to Australia in February 1944 to refit at Ravenshoe.",
+        "source": "D. Dexter, The New Guinea Offensives (AWM, 1961), ch. 24.",
+        "place": "Wareo",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1945-04-15",
+        "lng": 128.3167,
+        "lat": 2.045,
+        "note": "Staged through Morotai Island with 26th Brigade for Operation Oboe One against Tarakan.",
+        "source": "G. Long, The Final Campaigns (AWM, 1963), ch. 17.",
+        "place": "Morotai",
+        "confidence": "high",
+        "theater": "pacific"
+      },
+      {
+        "date": "1945-05-01",
+        "lng": 117.5914,
+        "lat": 3.3133,
+        "note": "1–23 May 1945, Tarakan. Landed in the first wave; bitter fighting on Sykes and Freda features where Lt Tom Derrick VC DCM was mortally wounded on 23 May.",
+        "source": "AWM52 8/3/36; Long, The Final Campaigns (AWM).",
+        "place": "Tarakan, Borneo (Operation Oboe One)",
+        "confidence": "high",
+        "theater": "pacific"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "nz-2nd-inf",
+    "name": "2nd New Zealand Division",
+    "abbr": "2 NZ DIV",
+    "nation": "New Zealand",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "Eighth Army (British Commonwealth Forces)",
+    "theater": "north-africa",
+    "source": "Archives New Zealand WAII 1 (2nd NZ Division War Diaries, 1941–1945); Official History of New Zealand in the Second World War (NZETC)",
+    "track": [
+      {
+        "date": "1941-04-15",
+        "lng": 22.5964,
+        "lat": 40.0056,
+        "note": "21st Battalion held Platamon Ridge and 5th Brigade defended the Olympus Pass against German 2nd Panzer Division and mountain troops during the Allied delaying action in northern Greece.",
+        "source": "Archives NZ WAII 1; W. G. McClymont, To Greece (NZ Official History)",
+        "place": "Mount Olympus Pass and Platamon Ridge, Greece",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1941-05-20",
+        "lng": 23.8322,
+        "lat": 35.5317,
+        "note": "22nd Battalion bore the brunt of the German Fallschirmjäger assault on Maleme Airfield; despite inflicting severe airborne losses, withdrawal from Point 107 that night allowed German air-landings to begin.",
+        "source": "Archives NZ WAII 1; D. M. Davin, Crete (NZ Official History)",
+        "place": "Maleme Airfield and Point 107, Crete, Greece",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1941-05-25",
+        "lng": 23.9639,
+        "lat": 35.4972,
+        "note": "23rd Battalion and scratch detachments under Col Howard Kippenberger launched a ferocious bayonet counterattack that briefly recaptured Galatas before the division withdrew south to Sfakia for evacuation.",
+        "source": "Archives NZ WAII 1; D. M. Davin, Crete (NZ Official History)",
+        "place": "Galatas, west of Chania, Crete, Greece",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1941-11-26",
+        "lng": 24.0833,
+        "lat": 31.95,
+        "note": "During Operation Crusader, 4th and 6th Brigades linked up with the Tobruk garrison across Ed Duda and Belhamed before enduring devastating counterattacks from Rommel's Afrika Korps.",
+        "source": "Archives NZ WAII 1; W. E. Murphy, Relief of Tobruk (NZ Official History)",
+        "place": "Sidi Rezegh and Belhamed, Cyrenaica, Libya",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-06-27",
+        "lng": 27.1833,
+        "lat": 31.05,
+        "note": "Surrounded by 21st Panzer Division during Eighth Army's retreat toward El Alamein; Lt-Gen Freyberg was wounded, and 4th Brigade spearheaded a famous midnight bayonet breakout that saved the division.",
+        "source": "Archives NZ WAII 1; J. L. Scoullar, Battle for Egypt (NZ Official History)",
+        "place": "Minqar Qaim, Western Desert, Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-07-15",
+        "lng": 29.0167,
+        "lat": 30.7833,
+        "note": "Seized the western end of Ruweisat Ridge in a night assault during First El Alamein, but lack of armoured support left 4th and 5th Brigades exposed to German panzer counterattacks; Capt Charles Upham won his Bar to the VC.",
+        "source": "Archives NZ WAII 1; J. L. Scoullar, Battle for Egypt (NZ Official History)",
+        "place": "Ruweisat Ridge, El Alamein, Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-10-23",
+        "lng": 28.9556,
+        "lat": 30.8611,
+        "note": "Assaulted through deep German minefields behind the opening barrage of Operation Lightfoot to capture Miteiriya Ridge, later spearheading Operation Supercharge on 2 November to break the Axis front.",
+        "source": "Archives NZ WAII 1; Ronald Walker, Alam Halfa and Alamein (NZ Official History)",
+        "place": "Miteiriya Ridge, Second El Alamein, Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1943-03-26",
+        "lng": 9.75,
+        "lat": 33.6667,
+        "note": "Executed Montgomery's wide desert 'left hook' around the Mareth Line as New Zealand Corps; 28th (Māori) Battalion stormed Point 209 (2nd Lt Ngarimu VC) while Allied armour broke through into the plain behind El Hamma.",
+        "source": "Archives NZ WAII 1; W. G. Stevens, Bardia to Enfidaville (NZ Official History)",
+        "place": "Tebaga Gap (Point 209), southern Tunisia",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1943-04-20",
+        "lng": 10.3267,
+        "lat": 36.1489,
+        "note": "28th (Māori) Battalion scaled the sheer rocky pinnacle of Takrouna in hand-to-hand fighting against Italian Folgore paratroopers and German troops during the final phase of the Tunisian campaign.",
+        "source": "Archives NZ WAII 1; W. G. Stevens, Bardia to Enfidaville (NZ Official History)",
+        "place": "Takrouna, Enfidaville Line, Tunisia",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1943-11-28",
+        "lng": 14.375,
+        "lat": 42.1983,
+        "note": "Forced an assault crossing of the flooded River Sangro in winter rain, advancing to Castelfrentano before becoming locked in gruelling ridge warfare outside Orsogna in December 1943.",
+        "source": "Archives NZ WAII 1; N. C. Phillips, Italy, Vol. I: The Sangro to Cassino",
+        "place": "Sangro River (Castelfrentano / Orsogna approaches), Abruzzo, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-02-17",
+        "lng": 13.8319,
+        "lat": 41.4847,
+        "note": "As part of New Zealand Corps during the Second Battle of Monte Cassino, 28th (Māori) Battalion seized Cassino Railway Station across flooded ground before German armour forced their withdrawal.",
+        "source": "Archives NZ WAII 1; N. C. Phillips, Italy, Vol. I: The Sangro to Cassino",
+        "place": "Cassino Railway Station, Lazio, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-03-15",
+        "lng": 13.8286,
+        "lat": 41.4908,
+        "note": "Following the massive Allied aerial bombardment of Cassino town in Operation Dickens, 6th Brigade fought into the bomb-cratered ruins against 1st Parachute Division in ten days of savage close-quarters combat.",
+        "source": "Archives NZ WAII 1; N. C. Phillips, Italy, Vol. I: The Sangro to Cassino",
+        "place": "Cassino town (Continental Hotel and Castle Hill), Lazio, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-08-04",
+        "lng": 11.2486,
+        "lat": 43.7658,
+        "note": "Broke through the Paula Line south of Florence in heavy fighting; 28th (Māori) Battalion patrols were the first Allied troops to reach the southern bank of the River Arno in Florence.",
+        "source": "Archives NZ WAII 1; Robin Kay, Italy, Vol. II: From Cassino to Trieste",
+        "place": "Florence (San Michele / Oltrarno), Tuscany, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1945-05-02",
+        "lng": 13.7768,
+        "lat": 45.6495,
+        "note": "After breaching the Senio and racing across the Po, Adige and Piave rivers in Operation Grapeshot, 2nd New Zealand Division entered Trieste and accepted the surrender of the German garrison in the Castle of San Giusto.",
+        "source": "Archives NZ WAII 1; Robin Kay, Italy, Vol. II: From Cassino to Trieste",
+        "place": "Trieste, Friuli-Venezia Giulia, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "raf-92-squadron",
+    "name": "No. 92 Squadron RAF",
+    "abbr": "92 SQN RAF",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "battalion",
+    "parent": "No. 11 Group RAF / No. 244 Wing, Desert Air Force",
+    "theater": "north-africa",
+    "source": "TNA AIR 27/744–749 (No. 92 Squadron Operations Record Books, 1939–1945); G. Wellum, First Light (2002); C. Shores & C. Williams, Aces High (1994)",
+    "track": [
+      {
+        "date": "1939-10-10",
+        "lng": -0.7064,
+        "lat": 50.8458,
+        "note": "No. 92 Squadron is reformed at RAF Tangmere initially with Blenheim night-fighters before converting to Supermarine Spitfire Mk I aircraft in March 1940.",
+        "source": "TNA AIR 27/744 (No. 92 Squadron ORB, Oct 1939 – Mar 1940)",
+        "place": "RAF Tangmere, West Sussex, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-05-23",
+        "lng": 0.2078,
+        "lat": 51.5397,
+        "note": "In its combat debut over Calais and Dunkirk, No. 92 Squadron engages Luftwaffe formations repeatedly, claiming heavy victories while CO Sqn Ldr Roger Bushell is shot down and captured.",
+        "source": "TNA AIR 27/744 (No. 92 Squadron ORB, 23 May 1940)",
+        "place": "RAF Hornchurch (Patrols over Dunkirk), Essex, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-09-15",
+        "lng": 0.0325,
+        "lat": 51.3308,
+        "note": "Operating at the climax of the Battle of Britain from bomb-damaged Biggin Hill, No. 92 Squadron scrambles repeatedly against Luftwaffe raids on London, becoming the top-scoring Biggin Hill unit.",
+        "source": "TNA AIR 27/745 (No. 92 Squadron ORB, Sep 1940)",
+        "place": "RAF Biggin Hill, Kent, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-06-14",
+        "lng": 1.3461,
+        "lat": 51.3422,
+        "note": "Re-equipped with cannon-armed Spitfire Mk Vb fighters, the squadron escorts daylight bomber Circus raids and flies Rhubarb sweeps across northern France.",
+        "source": "TNA AIR 27/745 (No. 92 Squadron ORB, Jun 1941)",
+        "place": "RAF Manston and Biggin Hill (Circus Sweeps), Kent, England",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1942-04-24",
+        "lng": 30.0667,
+        "lat": 31.3167,
+        "note": "Disembarking in Egypt after the long Cape voyage, the squadron prepares to introduce tropicalised Spitfire Mk Vc fighters into Desert Air Force operations.",
+        "source": "TNA AIR 27/746 (No. 92 Squadron ORB, Apr–May 1942)",
+        "place": "Aboukir and Alexandria, Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-08-28",
+        "lng": 29.55,
+        "lat": 30.9167,
+        "note": "Operating from desert Landing Ground 175 under No. 244 Wing, No. 92 Squadron flies high-altitude sweeps over Alam Halfa, challenging JG 27's Bf 109Fs for air superiority.",
+        "source": "TNA AIR 27/746 (No. 92 Squadron ORB, Aug–Sep 1942)",
+        "place": "LG 175 (Burg el Arab / El Alamein Sector), Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1942-10-23",
+        "lng": 28.955,
+        "lat": 30.83,
+        "note": "At the opening of the Second Battle of El Alamein, No. 92 Squadron maintains continuous top cover over Eighth Army's advance, breaking Axis air interference.",
+        "source": "TNA AIR 27/746 (No. 92 Squadron ORB, Oct–Nov 1942)",
+        "place": "El Alamein Front, Western Desert, Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1943-01-23",
+        "lng": 13.159,
+        "lat": 32.6635,
+        "note": "Advancing rapidly across Cyrenaica and Tripolitania behind Eighth Army, the squadron occupies Castel Benito south of Tripoli to prepare for the Tunisian campaign.",
+        "source": "TNA AIR 27/747 (No. 92 Squadron ORB, Jan 1943)",
+        "place": "Castel Benito Airfield, Tripoli, Libya",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1943-03-21",
+        "lng": 10.6833,
+        "lat": 33.5333,
+        "note": "Flying from forward Tunisian strips, No. 92 Squadron covers Eighth Army's flanking drive at the Mareth Line and Wadi Akarit, intercepting Axis transport and fighter formations.",
+        "source": "TNA AIR 27/747 (No. 92 Squadron ORB, Mar–Apr 1943)",
+        "place": "Bu Grara and Mareth Sector, Tunisia",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1943-07-15",
+        "lng": 15.0919,
+        "lat": 36.7167,
+        "note": "Moving across from Malta just days after Operation Husky begins, No. 92 Squadron operates from dusty Sicilian airfields to cover the advance on Catania and Messina.",
+        "source": "TNA AIR 27/747 (No. 92 Squadron ORB, Jul 1943)",
+        "place": "Pachino and Comiso Airfields, Sicily, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1943-09-25",
+        "lng": 17.4022,
+        "lat": 40.5175,
+        "note": "Re-equipping with Spitfire Mk VIII fighters on the Italian mainland, the squadron provides air superiority and armed reconnaissance for Eighth Army's Adriatic advance.",
+        "source": "TNA AIR 27/747 (No. 92 Squadron ORB, Sep–Oct 1943)",
+        "place": "Grottaglie and Foggia Airfields, Apulia, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-01-22",
+        "lng": 14.3,
+        "lat": 41.0333,
+        "note": "Flying from Marcianise near Naples, No. 92 Squadron flies intense beachhead patrols over Anzio and the Garigliano front, clashing with Luftwaffe Fw 190 fighter-bombers.",
+        "source": "TNA AIR 27/748 (No. 92 Squadron ORB, Jan–May 1944)",
+        "place": "Marcianise (Anzio & Cassino Air Cover), Campania, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1945-04-20",
+        "lng": 12.2035,
+        "lat": 44.4184,
+        "note": "Operating Spitfire Mk IXs in the final Italian spring offensive, the squadron hammers retreating German transport columns north of Bologna and across the Po before VE Day.",
+        "source": "TNA AIR 27/749 (No. 92 Squadron ORB, Apr–May 1945)",
+        "place": "Ravenna and Po Valley Operations, Emilia-Romagna, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "uk-7th-rtr",
+    "name": "7th Royal Tank Regiment",
+    "abbr": "7 RTR",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "regiment",
+    "parent": "uk-wdf-1940",
+    "theater": "north-africa",
+    "source": "TNA WO 169/1405 (7th Royal Tank Regiment War Diary, Dec 1940–Feb 1941); Major-General I.S.O. Playfair, Vol. I (HMSO, 1954)",
+    "track": [
+      {
+        "date": "1940-12-09",
+        "lng": 25.925,
+        "lat": 31.3417,
+        "note": "47 Matilda II infantry tanks of 7th RTR achieved complete surprise attacking Nibeiwa from the undefended north-west rear; their 78mm armour proved impervious to Italian 47mm anti-tank fire, overrunning Maletti Group by 10:40.",
+        "source": "TNA WO 169/1405 (9 Dec 1940); Playfair, Vol. I (1954)",
+        "place": "Nibeiwa Camp, Western Desert, Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1940-12-10",
+        "lng": 25.9256,
+        "lat": 31.6108,
+        "note": "Spearheaded 4th Indian Division's assaults on Tummar West and Tummar East, then drove north to cut the coast road at Sidi Barrani.",
+        "source": "TNA WO 169/1405 (10–11 Dec 1940); Playfair (1954)",
+        "place": "Tummar West & Sidi Barrani, Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-01-03",
+        "lng": 25.0886,
+        "lat": 31.7569,
+        "note": "23 serviceable Matildas crossed sappers' filled anti-tank ditch behind 16th Australian Brigade and rolled up Italian strongpoints inside the Bardia fortress.",
+        "source": "TNA WO 169/1405 (3–5 Jan 1941); Long (1952)",
+        "place": "Bardia perimeter, Libya",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-01-21",
+        "lng": 23.9764,
+        "lat": 32.0836,
+        "note": "18 repaired Matildas supported 6th Australian Division in breaching the south-eastern sector of Tobruk and knocking out hull-down Italian M11/39 tanks.",
+        "source": "TNA WO 169/1405 (21–22 Jan 1941); Playfair (1954)",
+        "place": "Tobruk outer perimeter, Libya",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-02-07",
+        "lng": 20.3125,
+        "lat": 31.2361,
+        "note": "Final operational Matildas were transported forward to support the consolidation of Cyrenaica as the Italian 10th Army surrendered at Beda Fomm; the regiment returned to Egypt for refit after decisive service.",
+        "source": "TNA WO 169/1405 (Feb 1941); Playfair (1954)",
+        "place": "Beda Fomm / Benghazi sector, Libya",
+        "confidence": "high",
+        "theater": "north-africa"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "rn-force-h-catapult",
+    "name": "Royal Navy Force H (Operation Catapult)",
+    "abbr": "Force H",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "corps",
+    "parent": "Parent formation not stated in the sourced pack",
+    "theater": "north-africa",
+    "source": "TNA ADM 199/826 (Vice-Admiral Somerville's Report of Proceedings, July 1940); Stephen Roskill, The War at Sea, Vol. I (1954)",
+    "track": [
+      {
+        "date": "1940-06-28",
+        "lng": -5.3536,
+        "lat": 36.1408,
+        "note": "Vice-Admiral Sir James Somerville hoisted his flag in HMS Hood as Force H assembled (Hood, Valiant, Resolution, Ark Royal, two cruisers, 11 destroyers) to control the western Mediterranean.",
+        "source": "TNA ADM 199/826; Roskill (1954)",
+        "place": "Gibraltar Naval Base",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1940-07-02",
+        "lng": -2.85,
+        "lat": 36.05,
+        "note": "Sailed east from Gibraltar under Admiralty Operation Catapult orders to neutralise the French Force de Raid at Mers-el-Kébir.",
+        "source": "TNA ADM 199/826",
+        "place": "Alboran Sea (en route to Oran)",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1940-07-03",
+        "lng": -0.7069,
+        "lat": 35.7294,
+        "note": "After ultimatum talks with Admiral Gensoul failed, opened 15-inch gunfire at 17:54, sinking Bretagne and damaging Dunkerque and Provence while Strasbourg escaped towards Toulon.",
+        "source": "TNA ADM 199/826; Roskill (1954)",
+        "place": "Off Mers-el-Kébir, French Algeria",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1940-07-04",
+        "lng": -5.3536,
+        "lat": 36.1408,
+        "note": "Returned to Gibraltar after failing to overhaul Strasbourg; prepared follow-up carrier strike on Dunkerque.",
+        "source": "Roskill (1954)",
+        "place": "Gibraltar Naval Base",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1940-07-06",
+        "lng": -0.68,
+        "lat": 36.15,
+        "note": "Launched Swordfish torpedo bombers from HMS Ark Royal in three waves, further disabling the beached battleship Dunkerque.",
+        "source": "TNA ADM 199/826; Roskill (1954)",
+        "place": "Off Oran (Operation Lever)",
+        "confidence": "high",
+        "theater": "north-africa"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  }
+]

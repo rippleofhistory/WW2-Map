@@ -21,7 +21,6 @@ import {
 } from "@cesium/engine";
 import type { MapUnit } from "./MapCanvas.tsx";
 import { buildGraticule } from "../data/graticule.ts";
-import { PLACEHOLDER_SOURCE } from "../data/sample.ts";
 import { theaterById, theaterCameraZoom } from "../data/theaters.ts";
 import { counterSize, darkenHex, nationCounterColor, roundedRectPath, SIDE_PIP } from "../lib/counter.ts";
 import { placeUnit } from "../lib/position.ts";
@@ -617,17 +616,17 @@ function paint(
   if (current.showFronts) {
     prepared.lines.forEach((stroke, index) => {
       const color = FRONT_LINE_COLOR[stroke.side];
-      ensureLine(`front-line:${index}:glow`, stroke.coordinates, color, 16, false);
+      ensureLine(`front-line:${index}:glow`, stroke.coordinates, color, 5, false);
       const glow = widget.entities.getById(`front-line:${index}:glow`);
       if (glow?.polyline) {
         glow.polyline.material = new ColorMaterialProperty(Color.fromCssColorString(color).withAlpha(0.25));
       }
-      ensureLine(`front-line:${index}:casing`, stroke.coordinates, "#000000", 11, false);
+      ensureLine(`front-line:${index}:casing`, stroke.coordinates, "#000000", 3.4, false);
       const casing = widget.entities.getById(`front-line:${index}:casing`);
       if (casing?.polyline) {
         casing.polyline.material = new ColorMaterialProperty(Color.fromCssColorString("#000000").withAlpha(0.85));
       }
-      ensureLine(`front-line:${index}:fill`, stroke.coordinates, color, 6, false);
+      ensureLine(`front-line:${index}:fill`, stroke.coordinates, color, 2.2, false);
     });
     if (current.frontRing.length >= 4 && !current.showControlAreas) {
       const id = "front-polygon";
@@ -709,7 +708,7 @@ function paint(
           suppressRef,
         );
       });
-      entity.name = `Cluster of ${cluster.members.length} units: ${names}. Zoom in. ${PLACEHOLDER_SOURCE}`;
+      entity.name = `Cluster of ${cluster.members.length} units: ${names}. Zoom in.`;
     }
     for (const entry of layout.individuals) {
       const unit = entry.item.unit;
@@ -778,7 +777,7 @@ function paint(
           id,
           position: Cartesian3.fromDegrees(label.lng, label.lat),
           label: {
-            text: `${label.name}\nPLACEHOLDER`,
+            text: label.name,
             font: "16px Barlow Condensed, sans-serif",
             fillColor: Color.fromCssColorString("#ebe6d6"),
             outlineColor: Color.fromCssColorString("#121510"),

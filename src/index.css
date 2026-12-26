@@ -442,11 +442,14 @@ a.share-button {
   top: 8px;
   left: 8px;
   right: 8px;
-  padding: 6px 10px;
+  padding: 4px 8px;
   text-align: center;
   pointer-events: none;
   font-family: var(--cond);
   letter-spacing: 0.04em;
+  font-size: 13px;
+  max-width: min(520px, calc(100% - 24px));
+  margin: 0 auto;
 }
 
 .map-caption p { margin: 0; }
@@ -673,13 +676,13 @@ dd { margin: 0 0 8px; }
 
 .disclaimer {
   margin: 0;
-  padding: 6px 10px;
+  padding: 3px 10px;
   background: #2a2416;
   color: var(--gold);
   border-top: 1px solid #6d5b32;
   font-family: var(--cond);
   letter-spacing: 0.04em;
-  font-size: 14px;
+  font-size: 12px;
 }
 
 .timeline {
@@ -1076,6 +1079,29 @@ dd { margin: 0 0 8px; }
   border-radius: 50%;
 }
 
+.battle-marker .battle-name {
+  position: absolute;
+  left: 50%;
+  top: 30px;
+  transform: translateX(-50%);
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #f3ecda;
+  font-family: var(--cond);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-shadow: 0 1px 2px #000, 0 0 6px #000;
+  pointer-events: none;
+}
+
+.battle-marker.label-hidden .battle-name,
+.place-label.label-hidden,
+.unit-marker.label-hidden .short {
+  visibility: hidden;
+}
+
 .place-label {
   display: flex;
   flex-direction: column;
@@ -1090,11 +1116,7 @@ dd { margin: 0 0 8px; }
   white-space: nowrap;
 }
 
-.place-label .ph {
-  color: var(--japanese);
-  letter-spacing: 0.18em;
-  font-size: 9px;
-}
+.place-label .ph { display: none; }
 
 .maplibregl-ctrl-attrib { font-size: 11px; }
 

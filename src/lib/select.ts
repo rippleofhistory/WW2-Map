@@ -1,5 +1,9 @@
 import { theaterContaining } from "../data/theaters.ts";
+import { dayIndex } from "./dates.ts";
 import type { Battle, Filters, FrontLine, PlaceLabel, TheaterId, Unit, UnitPosition } from "../types.ts";
+
+/** Days either side of a single-date battle that still count as "near". */
+export const BATTLE_NEAR_DAYS = 3;
 
 function frontSector(front: FrontLine): string {
   return front.sector ?? front.theater;
@@ -121,6 +125,28 @@ export function filterUnits(units: readonly Unit[], theater: TheaterId, filters:
 
 export function battlesForTheater(battles: readonly Battle[], theater: TheaterId): Battle[] {
   return battles.filter((battle) => battle.theater === theater);
+}
+
+/** True when the battle is active on the selected date, or within a few days of a single-date marker. */
+export function battleVisibleOnDate(battle: Battle, date: string, selectedId: string | null = null): boolean {
+  if (selectedId && battle.id === selectedId) return true;
+  const start = battle.date;
+  const end = battle.endDate ?? battle.date;
+  if (date >= start && date <= end) return true;
+  if (battle.endDate) {
+    return Math.abs(dayIndex(date) - dayIndex(start)) <= BATTLE_NEAR_DAYS
+      || Math.abs(dayIndex(date) - dayIndex(end)) <= BATTLE_NEAR_DAYS;
+  }
+  return Math.abs(dayIndex(date) - dayIndex(start)) <= BATTLE_NEAR_DAYS;
+}
+
+export function battlesForDate(
+  battles: readonly Battle[],
+  theater: TheaterId,
+  date: string,
+  selectedId: string | null = null,
+): Battle[] {
+  return battlesForTheater(battles, theater).filter((battle) => battleVisibleOnDate(battle, date, selectedId));
 }
 
 export function labelsForTheater(labels: readonly PlaceLabel[], theater: TheaterId): PlaceLabel[] {

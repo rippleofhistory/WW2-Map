@@ -82,5 +82,126 @@
     "summary": "26 September 1943, Singapore. Overview of the named-place fight. Not a unit pin.",
     "source": "Published location, Singapore. Wikipedia Operation Jaywick. Confirm against campaign records.",
     "confidence": "medium"
+  },
+  {
+    "id": "sittang-bridge",
+    "name": "Battle of Sittang Bridge",
+    "theater": "burma",
+    "date": "1942-02-19",
+    "lng": 96.8819,
+    "lat": 17.4439,
+    "zoom": 10,
+    "summary": "19–23 February 1942. Japanese 33rd Division outflanked 17th Indian Division along the Sittang River; at 05:30 on 23 February Maj-Gen J. G. Smyth VC ordered the railway bridge demolished with two-thirds of his division still on the east bank, sealing the fate of Rangoon.",
+    "source": "S. W. Kirby, The War Against Japan, Vol. II (HMSO, 1958), ch. IV.",
+    "confidence": "high",
+    "units": [
+      "in-17th-div",
+      "jp-15th-army",
+      "jp-33rd-div"
+    ]
+  },
+  {
+    "id": "operation-longcloth",
+    "name": "First Chindit Expedition (Operation Longcloth)",
+    "theater": "burma",
+    "date": "1943-02-08",
+    "lng": 95.8833,
+    "lat": 23.95,
+    "zoom": 8,
+    "summary": "8 February–April 1943. Brig Orde Wingate led 77th Indian Infantry Brigade across the Chindwin in seven columns to cut the Mandalay–Myitkyina railway (Bonchaung Gorge, 6 March). Supplied by air, roughly two-thirds returned; the raid proved air-supplied jungle penetration was viable and prompted Japanese plans for U-Go.",
+    "source": "S. W. Kirby, The War Against Japan, Vol. II (HMSO, 1958), ch. XIX–XX.",
+    "confidence": "high",
+    "units": [
+      "uk-77th-bde",
+      "jp-15th-army"
+    ]
+  },
+  {
+    "id": "admin-box",
+    "name": "Battle of the Admin Box (Ngakyedauk)",
+    "theater": "burma",
+    "date": "1944-02-05",
+    "lng": 92.4217,
+    "lat": 21.1489,
+    "zoom": 10,
+    "summary": "5–23 February 1944. During Japanese 55th Division's Ha-Go offensive in the Arakan, 7th Indian Division stood firm inside the Sinzweya Administrative Box supplied entirely by RAF and USAAF air drops until 5th Indian Division broke through Ngakyedauk Pass — the first decisive British-Indian defeat of Japanese encirclement tactics.",
+    "source": "Giffard's Despatch, London Gazette Suppl. 39187 (30 Mar 1951); S. W. Kirby, The War Against Japan, Vol. III (HMSO, 1961), ch. IX.",
+    "confidence": "high",
+    "units": [
+      "in-5th-div",
+      "in-7th-div"
+    ]
+  },
+  {
+    "id": "operation-thursday",
+    "name": "Second Chindit Expedition (Operation Thursday)",
+    "theater": "burma",
+    "date": "1944-03-05",
+    "lng": 96.2667,
+    "lat": 24.7833,
+    "zoom": 8,
+    "summary": "5 March–27 August 1944. Major-General Wingate's Special Force (3rd Indian Division) inserted 77th and 111th Brigades by USAAF 1st Air Commando gliders into 'Broadway' and established the 'White City' (Mawlu) and 'Blackpool' railway blocks behind Japanese 18th Division before storming Mogaung (26 June).",
+    "source": "Giffard's Despatch, London Gazette Suppl. 39187 (30 Mar 1951); S. W. Kirby, The War Against Japan, Vol. III (HMSO, 1961), ch. XI–XXII.",
+    "confidence": "high",
+    "units": [
+      "uk-77th-bde",
+      "jp-15th-army"
+    ]
+  },
+  {
+    "id": "sangshak",
+    "name": "Battle of Sangshak",
+    "theater": "burma",
+    "date": "1944-03-19",
+    "lng": 94.2833,
+    "lat": 24.9667,
+    "zoom": 11,
+    "summary": "19–26 March 1944. 50th Indian Parachute Brigade (with 4/5th Mahratta Light Infantry) held a waterless plateau at Sangshak against Maj-Gen Miyazaki's 58th Infantry Regiment (Japanese 31st Division) for six days before breaking out on 26 March, delaying the Japanese advance on Kohima long enough for reinforcements to arrive.",
+    "source": "Giffard's Despatch, London Gazette Suppl. 39187 (30 Mar 1951); S. W. Kirby, The War Against Japan, Vol. III (HMSO, 1961), ch. XIII.",
+    "confidence": "high",
+    "units": [
+      "in-23rd-div",
+      "jp-31st-div",
+      "jp-15th-army"
+    ]
+  },
+  {
+    "id": "irrawaddy-crossings",
+    "name": "Irrawaddy River Crossings (Operation Extended Capital)",
+    "theater": "burma",
+    "date": "1945-01-14",
+    "lng": 94.9061,
+    "lat": 21.1981,
+    "zoom": 8,
+    "summary": "14 January–25 February 1945. Fourteenth Army deceived Japanese Burma Area Army into defending north of Mandalay (19th Indian Division at Kyaukmyaung, 14 Jan; 20th Indian Division at Myinmu, 12–13 Feb; British 2nd Division at Ngazun, 24 Feb) while IV Corps secretly forced the widest opposed river crossing of the war at Nyaungu (14 Feb) to unleash 17th Division on Meiktila.",
+    "source": "S. W. Kirby, The War Against Japan, Vol. IV (HMSO, 1965), ch. XV–XVII; W. Slim, Defeat into Victory (1956).",
+    "confidence": "high",
+    "units": [
+      "uk-14th-army",
+      "in-17th-div",
+      "in-20th-div",
+      "in-7th-div",
+      "uk-2nd-inf",
+      "jp-15th-army",
+      "jp-31st-div"
+    ]
+  },
+  {
+    "id": "rangoon-dracula",
+    "name": "Capture of Rangoon (Operation Dracula)",
+    "theater": "burma",
+    "date": "1945-05-01",
+    "lng": 96.1565,
+    "lat": 16.8409,
+    "zoom": 9,
+    "summary": "1–3 May 1945. After IV Corps' armoured thrust reached Pegu and XXXIII Corps took Prome, 26th Indian Division and a composite Gurkha parachute battalion landed at Elephant Point and along the Rangoon River to enter evacuated Rangoon on 3 May before the monsoon broke.",
+    "source": "S. W. Kirby, The War Against Japan, Vol. IV (HMSO, 1965), ch. XXIII.",
+    "confidence": "high",
+    "units": [
+      "uk-14th-army",
+      "in-5th-div",
+      "in-17th-div",
+      "in-20th-div"
+    ]
   }
 ]

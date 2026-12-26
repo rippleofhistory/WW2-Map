@@ -5,9 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "npm run validate && tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "validate": "node scripts/validate-map-data.mjs",
+    "merge-sourced": "node scripts/merge-sourced-packs.mjs"
   },
   "dependencies": {
     "@cesium/engine": "^26.4.0",

@@ -466,5 +466,119 @@
     "summary": "3 February 1945, Manila. Overview of the named-place fight. Not a unit pin.",
     "source": "Published location, Manila. Wikipedia Battle of Manila (1945). Confirm against campaign records.",
     "confidence": "medium"
+  },
+  {
+    "id": "buna-gona",
+    "name": "Battle of Buna–Gona",
+    "theater": "pacific",
+    "date": "1942-11-16",
+    "lng": 148.3964,
+    "lat": -8.6714,
+    "zoom": 10,
+    "summary": "16 November 1942–22 January 1943. Following the Kokoda Track victory, Australian 7th Division and US 32nd Infantry Division assaulted entrenched Japanese beachheads at Gona (9 Dec), Buna (2 Jan), and Sanananda (22 Jan) in malarial coastal swamps at heavy cost to both sides.",
+    "source": "D. McCarthy, South-West Pacific Area – First Year (AWM, 1959), ch. 14–18; S. Milner, Victory in Papua (CMH, 1957).",
+    "confidence": "high",
+    "units": [
+      "au-7th-div",
+      "us-32nd-inf",
+      "jp-18th-army"
+    ]
+  },
+  {
+    "id": "salamaua-lae",
+    "name": "Salamaua–Lae Campaign",
+    "theater": "pacific",
+    "date": "1943-04-22",
+    "lng": 147,
+    "lat": -6.7333,
+    "zoom": 9,
+    "summary": "22 April–16 September 1943. Australian 3rd Division and US 162nd Regimental Combat Team drew Japanese 51st Division south towards Salamaua while 9th Australian Division landed east of Lae (4 Sep) and 7th Australian Division flew into Nadzab behind the US 503rd PIR (5 Sep), capturing Lae on 16 September.",
+    "source": "D. Dexter, The New Guinea Offensives (AWM, 1961), ch. 4–14; J. Miller Jr., CARTWHEEL (CMH, 1959).",
+    "confidence": "high",
+    "units": [
+      "au-2-48th-bn",
+      "au-7th-div",
+      "au-9th-div",
+      "jp-18th-army"
+    ]
+  },
+  {
+    "id": "huon-peninsula",
+    "name": "Huon Peninsula Campaign",
+    "theater": "pacific",
+    "date": "1943-09-22",
+    "lng": 147.855,
+    "lat": -6.485,
+    "zoom": 9,
+    "summary": "22 September 1943–24 April 1944. Australian 9th Division landed at Scarlet Beach (22 Sep), captured Finschhafen, repelled Japanese 20th Division's counter-offensive, stormed Sattelberg (24–25 Nov, Derrick VC), and pursued Japanese 18th Army up the coast past Sio towards Madang as US 32nd Division landed at Saidor (2 Jan 1944).",
+    "source": "D. Dexter, The New Guinea Offensives (AWM, 1961), ch. 16–28; J. Miller Jr., CARTWHEEL (CMH, 1959).",
+    "confidence": "high",
+    "units": [
+      "au-2-48th-bn",
+      "au-9th-div",
+      "us-32nd-inf",
+      "jp-18th-army"
+    ]
+  },
+  {
+    "id": "cape-gloucester",
+    "name": "Battle of Cape Gloucester",
+    "theater": "pacific",
+    "date": "1943-12-26",
+    "lng": 148.4167,
+    "lat": -5.45,
+    "zoom": 9,
+    "summary": "26 December 1943–16 January 1944 (mopping up to April 1944). Operation Backhander: 1st Marine Division landed in western New Britain during the monsoon, capturing the Cape Gloucester airfields by 30 December and securing Vitiaz Strait to tighten the isolation of Rabaul.",
+    "source": "H. I. Shaw & D. T. Kane, Isolation of Rabaul, USMC Ops Vol. II (1963), ch. 2–6; J. Miller Jr., CARTWHEEL (CMH, 1959).",
+    "confidence": "high",
+    "units": [
+      "us-1st-marines"
+    ]
+  },
+  {
+    "id": "admiralty-islands",
+    "name": "Admiralty Islands Campaign",
+    "theater": "pacific",
+    "date": "1944-02-29",
+    "lng": 147.4333,
+    "lat": -2.055,
+    "zoom": 9,
+    "summary": "29 February–18 May 1944. Operation Brewer: US 1st Cavalry Division launched a daring reconnaissance-in-force onto Los Negros Island, seized Momote Airfield, repelled Japanese counter-attacks, and captured Manus Island to turn Seeadler Harbor into a major Allied naval and air base sealing off Rabaul.",
+    "source": "J. Miller Jr., CARTWHEEL: The Reduction of Rabaul (CMH, 1959), ch. XVII.",
+    "confidence": "high",
+    "units": [
+      "us-1st-cav"
+    ]
+  },
+  {
+    "id": "tarakan-1945",
+    "name": "Battle of Tarakan (1945)",
+    "theater": "pacific",
+    "date": "1945-05-01",
+    "lng": 117.5964,
+    "lat": 3.2856,
+    "zoom": 11,
+    "summary": "1 May–21 June 1945. Operation Oboe One: Australian 26th Brigade (9th Division, including 2/48th Battalion) landed at Lingkas on Tarakan Island, Borneo, fighting costly hill battles at Sykes and Freda (where Lt Tom Derrick VC was mortally wounded on 23 May); the damaged airstrip was not operational in time for later Borneo landings.",
+    "source": "G. Long, The Final Campaigns (AWM, 1963), ch. 17–18; AWM Unit History (U56079).",
+    "confidence": "high",
+    "units": [
+      "au-2-48th-bn",
+      "au-9th-div"
+    ]
+  },
+  {
+    "id": "balikpapan-1945",
+    "name": "Battle of Balikpapan (1945)",
+    "theater": "pacific",
+    "date": "1945-07-01",
+    "lng": 116.8312,
+    "lat": -1.2654,
+    "zoom": 10,
+    "summary": "1–21 July 1945. Operation Oboe Two: Australia's largest amphibious assault of the war saw 7th Australian Division land at Klandasan Beach, Balikpapan (East Borneo) after heavy Allied naval and air bombardment, securing the oil refining centre and Sepinggang/Manggar airfields.",
+    "source": "G. Long, The Final Campaigns (AWM, 1963), ch. 21–22.",
+    "confidence": "high",
+    "units": [
+      "au-7th-div"
+    ]
   }
 ]

@@ -94,5 +94,108 @@
     "summary": "26 May 1942, Ain el Gazala. Overview of the Gazala battle on the named place. Tobruk remains a later pin. Not a unit pin.",
     "source": "Published location, Ain el Gazala. Wikipedia Battle of Gazala. Confirm against Eighth Army and Panzer Army Africa records.",
     "confidence": "medium"
+  },
+  {
+    "id": "gallabat-1940",
+    "name": "Gallabat and Metemma (1940–41)",
+    "theater": "north-africa",
+    "date": "1940-11-06",
+    "lng": 36.1536,
+    "lat": 12.9617,
+    "zoom": 10,
+    "summary": "6–7 November 1940 & 31 January – 1 February 1941, Sudan–Ethiopia frontier. 10th Indian Infantry Brigade (Brig. W. J. Slim, 5th Indian Division) with B Squadron 6th RTR stormed Gallabat fort on 6 November before Italian air raids and tank losses forced withdrawal. Italians abandoned Gallabat–Metemma on 31 January 1941; 2nd Lt P. S. Bhagat won the first Indian Army VC of WWII during the pursuit.",
+    "source": "Playfair, The Mediterranean and Middle East, vol. I (HMSO); TNA WO 169/2817; WW2Hub extraCampaigns.js & dossier in-5th-div.",
+    "confidence": "high",
+    "endDate": "1941-02-01",
+    "units": [
+      "in-5th-div"
+    ]
+  },
+  {
+    "id": "keren",
+    "name": "Battle of Keren",
+    "theater": "north-africa",
+    "date": "1941-02-03",
+    "lng": 38.4511,
+    "lat": 15.7778,
+    "zoom": 10,
+    "summary": "3 February – 27 March 1941, Keren, Eritrea. Decisive mountain battle of the East African Campaign. 4th and 5th Indian Divisions under Lt Gen. William Platt fought for seven weeks to crack Italian defences guarding the Dongolaas Gorge, seizing Cameron Ridge, Hog's Back, and Fort Dologorodoc before Keren fell on 27 March, opening the road to Asmara and Massawa.",
+    "source": "Playfair, The Mediterranean and Middle East, vol. I, chs. XXI & XXIII (HMSO); TNA WO 169/2783 & WO 169/2815; WW2Hub extraCampaigns.js.",
+    "confidence": "high",
+    "endDate": "1941-03-27",
+    "units": [
+      "in-4th-inf",
+      "in-5th-div"
+    ]
+  },
+  {
+    "id": "amba-alagi-1941",
+    "name": "Battle of Amba Alagi (1941)",
+    "theater": "north-africa",
+    "date": "1941-05-04",
+    "lng": 39.55,
+    "lat": 12.9833,
+    "zoom": 10,
+    "summary": "4–19 May 1941, Amba Alagi, northern Ethiopia. 5th Indian Division (from the north) and 1st South African Brigade (from the south) enveloped the 11,000-foot mountain stronghold held by the Duke of Aosta, Viceroy of Italian East Africa. ~5,000 defenders marched out with honours of war on 19 May; formal surrender followed on 20 May.",
+    "source": "Playfair, The Mediterranean and Middle East, vol. I (HMSO); TNA WO 169/2801; WW2Hub extraCampaigns.js & dossier in-5th-div.",
+    "confidence": "high",
+    "endDate": "1941-05-19",
+    "units": [
+      "in-5th-div"
+    ]
+  },
+  {
+    "id": "gondar-1941",
+    "name": "Battle of Gondar (1941)",
+    "theater": "north-africa",
+    "date": "1941-11-13",
+    "lng": 37.4667,
+    "lat": 12.6,
+    "zoom": 10,
+    "summary": "13–27 November 1941, Gondar, northern Ethiopia. Final major battle of the East African Campaign. British, East African (12th African Division), Sudanese, and Ethiopian Patriot forces under Maj. Gen. Charles Fowkes reduced the last Italian stronghold under Gen. Guglielmo Nasi, ending organised Axis resistance in Italian East Africa.",
+    "source": "Playfair, The Mediterranean and Middle East, vol. I (HMSO); WW2Hub extraCampaigns.js.",
+    "confidence": "high",
+    "endDate": "1941-11-27",
+    "units": [
+      "uk-12th-african"
+    ]
+  },
+  {
+    "id": "operation-crusader",
+    "name": "Operation Crusader",
+    "theater": "north-africa",
+    "date": "1941-11-18",
+    "lng": 24.22,
+    "lat": 31.85,
+    "zoom": 8,
+    "summary": "18 November – 30 December 1941, Cyrenaica (Sidi Rezegh & Tobruk). British Eighth Army's first major offensive, relieving the 241-day Siege of Tobruk on 10 December and driving Rommel's Afrika Korps back to El Agheila after ferocious armoured battles around Sidi Rezegh.",
+    "source": "Playfair, The Mediterranean and Middle East, vol. III (HMSO); Murphy, The Relief of Tobruk (NZ Official History).",
+    "confidence": "high",
+    "endDate": "1941-12-30",
+    "units": [
+      "british-7th-armoured",
+      "nz-2nd-div",
+      "de-afrika-korps"
+    ]
+  },
+  {
+    "id": "mareth-line",
+    "name": "Battle of the Mareth Line",
+    "theater": "north-africa",
+    "date": "1943-03-16",
+    "lng": 10.2908,
+    "lat": 33.6311,
+    "zoom": 9,
+    "summary": "16–31 March 1943, southern Tunisia. Montgomery's Eighth Army assaulted the fortified French-built Mareth Line; when the coastal Wadi Zigzaou attack stalled, the 2nd New Zealand Division and 8th Armoured Brigade (including Sherwood Rangers Yeomanry) forced the inland Tebaga Gap (Operation Supercharge II, 26 March), compelling Axis retreat to Wadi Akarit.",
+    "source": "Playfair, The Mediterranean and Middle East, vol. IV (HMSO); Stevens, Bardia to Enfidaville (NZ Official History).",
+    "confidence": "high",
+    "endDate": "1943-03-31",
+    "units": [
+      "nz-2nd-div",
+      "sherwood-rangers-yeomanry",
+      "british-51st-highland",
+      "in-4th-inf",
+      "de-afrika-korps"
+    ]
   }
 ]

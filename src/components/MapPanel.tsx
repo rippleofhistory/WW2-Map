@@ -4,6 +4,7 @@ import type { Basemap, EchelonCap, Layers } from "../types.ts";
 const LAYER_ITEMS: readonly { key: keyof Layers; label: string }[] = [
   { key: "fronts", label: "Front line" },
   { key: "controlAreas", label: "Control areas" },
+  { key: "occupation", label: "Occupation" },
   { key: "battles", label: "Battles" },
   { key: "labels", label: "Historical labels" },
 ];

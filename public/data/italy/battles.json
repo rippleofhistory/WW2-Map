@@ -130,5 +130,35 @@
     "summary": "12 September 1943, Campo Imperatore. Overview of the named-place fight. Not a unit pin.",
     "source": "Published location, Campo Imperatore. Wikipedia Gran Sasso raid. Confirm against campaign records.",
     "confidence": "medium"
+  },
+  {
+    "id": "malta",
+    "name": "Siege of Malta (Fortress Malta)",
+    "theater": "italy",
+    "date": "1940-06-11",
+    "lng": 14.5146,
+    "lat": 35.8989,
+    "zoom": 10,
+    "summary": "11 June 1940 – 20 November 1942 (air raids continued intermittently into 1943), Malta. Strategic British naval and air base straddling Axis supply lanes to North Africa. Endured over 3,000 Axis air raids, received the George Cross on 15 April 1942, was saved from starvation by Operation Pedestal (SS Ohio reaching Grand Harbour on 15 August 1942), and was relieved by Operation Stoneage on 20 November 1942.",
+    "source": "Playfair, The Mediterranean and Middle East, vols. I–IV (HMSO); Roskill, The War at Sea, vols. I–II (HMSO); IWM archives; WW2Hub extraCampaigns.js; cross-referenced with James Holland, Fortress Malta (2003).",
+    "confidence": "high",
+    "endDate": "1942-11-20"
+  },
+  {
+    "id": "ortona",
+    "name": "Battle of Ortona",
+    "theater": "italy",
+    "date": "1943-12-20",
+    "lng": 14.4036,
+    "lat": 42.3547,
+    "zoom": 12,
+    "summary": "20–28 December 1943, Ortona, Adriatic coast of Italy. Intense house-to-house urban battle between 1st Canadian Infantry Division (2nd Brigade: Loyal Edmonton Regiment, Seaforth Highlanders of Canada, Three Rivers Regiment tanks) and German 1st Fallschirmjäger Division (FJR 3). Pioneered 'mouse-holing' tactics; German paratroopers withdrew on 28 December.",
+    "source": "G. W. L. Nicholson, The Canadians in Italy (Canadian Official History, vol. II); Molony, vol. V (HMSO); Lexikon der Wehrmacht (1. FJD).",
+    "confidence": "high",
+    "endDate": "1943-12-28",
+    "units": [
+      "canadian-1st-division",
+      "de-1-fj"
+    ]
   }
 ]

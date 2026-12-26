@@ -1,1 +1,1171 @@
-[]
+[
+  {
+    "id": "cdn-1st-inf",
+    "name": "1st Canadian Infantry Division",
+    "abbr": "1 CDN INF",
+    "nation": "Canada",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "I Canadian Corps (Eighth Army / First Canadian Army)",
+    "theater": "italy",
+    "source": "Library and Archives Canada RG 24 (1st Canadian Infantry Division War Diaries, 1943–1945); G. W. L. Nicholson, The Canadians in Italy 1943–1945",
+    "track": [
+      {
+        "date": "1943-07-10",
+        "lng": 15.0511,
+        "lat": 36.6889,
+        "note": "Assaulted the Pachino beaches at dawn in Operation Husky, overrunning Italian coastal defences and capturing Pachino airfield before pushing rapidly inland toward Ragusa and Vizzini.",
+        "source": "LAC RG 24 (1st Cdn Inf Div War Diary, Jul 1943); Nicholson, The Canadians in Italy",
+        "place": "Pachino Peninsula (Bark West beaches), Sicily, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1943-07-21",
+        "lng": 14.4167,
+        "lat": 37.6289,
+        "note": "Hastings and Prince Edward Regiment scaled the sheer cliffs of Assoro by night while 2nd Brigade stormed Leonforte against 15th Panzergrenadier Division rearguards.",
+        "source": "LAC RG 24 (1st Cdn Inf Div War Diary, Jul 1943); Nicholson, The Canadians in Italy",
+        "place": "Assoro and Leonforte, central Sicily, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1943-07-28",
+        "lng": 14.5225,
+        "lat": 37.6564,
+        "note": "Captured the fortified hilltop town of Agira after five days of fierce ridge-to-ridge fighting against German 15th Panzergrenadier troops, opening the road to Regalbuto and Adrano.",
+        "source": "LAC RG 24 (1st Cdn Inf Div War Diary, Jul 1943); Nicholson, The Canadians in Italy",
+        "place": "Agira, Sicily, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1943-09-03",
+        "lng": 15.65,
+        "lat": 38.1114,
+        "note": "Crossed the Strait of Messina in Operation Baytown alongside 5th British Division, landing near Reggio Calabria and beginning a rapid pursuit up the toe of Italy.",
+        "source": "LAC RG 24 (1st Cdn Inf Div War Diary, Sep 1943); Nicholson, The Canadians in Italy",
+        "place": "Reggio Calabria, Calabria, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1943-10-14",
+        "lng": 14.6625,
+        "lat": 41.5603,
+        "note": "Outflanked German 29th Panzergrenadier defences in the Apennine foothills to liberate Campobasso, which served as a vital rest and administrative hub ('Maple Leaf City').",
+        "source": "LAC RG 24 (1st Cdn Inf Div War Diary, Oct 1943); Nicholson, The Canadians in Italy",
+        "place": "Campobasso, Molise, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1943-12-06",
+        "lng": 14.3792,
+        "lat": 42.3131,
+        "note": "Forced crossings over the swollen Moro River in pouring rain against 90th Panzergrenadier Division, beginning the bloody grind through 'The Gully' and Casa Berardi toward Ortona.",
+        "source": "LAC RG 24 (1st Cdn Inf Div War Diary, Dec 1943); Nicholson, The Canadians in Italy",
+        "place": "Moro River (San Leonardo and Villa Rogatti), Abruzzo, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1943-12-14",
+        "lng": 14.3658,
+        "lat": 42.3372,
+        "note": "C Company, Royal 22e Régiment under Capt Paul Triquet (VC) supported by Ontario Regiment tanks seized Casa Berardi, breaking the German lateral defence line at The Gully.",
+        "source": "LAC RG 24 (1st Cdn Inf Div War Diary, Dec 1943); London Gazette VC Citation (6 Mar 1944)",
+        "place": "Casa Berardi, north-west of San Leonardo, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1943-12-20",
+        "lng": 14.4036,
+        "lat": 42.3536,
+        "note": "Loyal Edmonton Regiment and Seaforth Highlanders of Canada entered Ortona against elite German 1st Parachute Division defenders; began eight days of brutal house-to-house 'mouse-holing' combat.",
+        "source": "LAC RG 24 (1st Cdn Inf Div War Diary, Dec 1943); Nicholson, The Canadians in Italy",
+        "place": "Ortona (southern outskirts and Piazza Municipale), Abruzzo, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1943-12-28",
+        "lng": 14.4039,
+        "lat": 42.3569,
+        "note": "Cleared the last German paratroopers from the shattered ruins of Ortona after suffering over 2,300 divisional casualties across the December Moro–Ortona battles.",
+        "source": "LAC RG 24 (1st Cdn Inf Div War Diary, 28 Dec 1943); Nicholson, The Canadians in Italy",
+        "place": "Ortona (Piazza Vittoria and northern town), Abruzzo, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-05-23",
+        "lng": 13.6669,
+        "lat": 41.4589,
+        "note": "Spearheaded Operation Chesterfield for I Canadian Corps, smashing through concrete panzer-turret bunkers and wire of the Hitler Line north of Pontecorvo to open the Liri Valley to 5th Canadian Armoured Division.",
+        "source": "LAC RG 24 (1st Cdn Inf Div War Diary, May 1944); Nicholson, The Canadians in Italy",
+        "place": "Hitler Line (Pontecorvo sector, Liri Valley), Lazio, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-09-02",
+        "lng": 12.7406,
+        "lat": 43.9139,
+        "note": "Crossed the Foglia River in Operation Olive, breached the Gothic Line positions around Montecchio and Tomba di Pesaro, and drove north toward the Coriano Ridge and Rimini.",
+        "source": "LAC RG 24 (1st Cdn Inf Div War Diary, Sep 1944); Nicholson, The Canadians in Italy",
+        "place": "Gothic Line (Tomba di Pesaro and Conca River), Marche, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-12-10",
+        "lng": 11.9764,
+        "lat": 44.4161,
+        "note": "Fought across the dyked rivers and flooded flats of the Romagna plain in winter rain, advancing from the Lamone to the Senio River before withdrawing for transfer to North-West Europe.",
+        "source": "LAC RG 24 (1st Cdn Inf Div War Diary, Dec 1944); Nicholson, The Canadians in Italy",
+        "place": "Lamone River and Naviglio Canal (Bagnacavallo sector), Emilia-Romagna, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1945-04-11",
+        "lng": 6.1436,
+        "lat": 52.2167,
+        "note": "Following Operation Goldflake transfer from Italy via Marseille, launched Operation Cannonshot—an assault crossing of the River IJssel in Buffalo amphibious vehicles to outflank Arnhem and drive west into the Netherlands.",
+        "source": "LAC RG 24 (1st Cdn Inf Div War Diary, Apr 1945); C. P. Stacey, The Victory Campaign",
+        "place": "River IJssel (Wilp / Deventer crossing), Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-17",
+        "lng": 5.9699,
+        "lat": 52.2112,
+        "note": "Entered and liberated Apeldoorn intact after flanking manoeuvres forced German forces to withdraw, then halted along the Grebbe Line under the Food Truce until the German capitulation in the Netherlands on 5 May 1945.",
+        "source": "LAC RG 24 (1st Cdn Inf Div War Diary, Apr 1945); C. P. Stacey, The Victory Campaign",
+        "place": "Apeldoorn, Gelderland, Netherlands",
+        "confidence": "high",
+        "theater": "nw-europe"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "us-332-fg",
+    "name": "332nd Fighter Group USAAF ('Tuskegee Airmen')",
+    "abbr": "332 FG",
+    "nation": "United States",
+    "side": "allied",
+    "echelon": "regiment",
+    "parent": "306th Fighter Wing, Fifteenth Air Force USAAF",
+    "theater": "italy",
+    "source": "Air Force Historical Research Agency (AFHRA) 332nd Fighter Group Mission Reports & War Diaries (1943–1945); Daniel L. Haulman, Tuskegee Airmen Chronology",
+    "track": [
+      {
+        "date": "1943-06-02",
+        "lng": 11.9833,
+        "lat": 36.7917,
+        "note": "99th Fighter Squadron flew its first combat mission in P-40L Warhawks from Fardjouna, strafing and escorting bombers over the fortified Italian island of Pantelleria ahead of its 11 June surrender.",
+        "source": "AFHRA 99th FS War Diary (Jun 1943); Haulman, Tuskegee Airmen Chronology",
+        "place": "Fardjouna Airfield (Tunisia) and Pantelleria airspace, Italy",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1943-07-02",
+        "lng": 12.7917,
+        "lat": 37.6786,
+        "note": "While escorting B-25 Mitchell bombers over Sicily ahead of Operation Husky, 1st Lt Charles B. Hall of the 99th FS shot down a Focke-Wulf Fw 190—the first confirmed aerial victory by an African-American USAAF pilot.",
+        "source": "AFHRA 99th FS Mission Report (2 Jul 1943); Haulman, Tuskegee Airmen Chronology",
+        "place": "Castelvetrano airspace, western Sicily, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-01-27",
+        "lng": 12.6283,
+        "lat": 41.4489,
+        "note": "Operating from Madna Airfield, 99th Fighter Squadron pilots intercepted Luftwaffe Fw 190 fighter-bombers attacking the Anzio beachhead, destroying twelve enemy aircraft over 27–28 January 1944.",
+        "source": "AFHRA 99th FS War Diary (Jan 1944); Craven & Cate, AAF in WWII, Vol. III",
+        "place": "Anzio and Nettuno beachhead airspace, Lazio, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-02-05",
+        "lng": 14.2908,
+        "lat": 40.886,
+        "note": "The 332nd Fighter Group (100th, 301st and 302nd Fighter Squadrons) flew its first combat patrols from Montecorvino and Capodichino in P-39 Airacobras, providing harbour defence, convoy escort and coastal sweeps for Twelfth Air Force.",
+        "source": "AFHRA 332nd FG History (Feb 1944); Haulman, Tuskegee Airmen Chronology",
+        "place": "Montecorvino and Capodichino Airfields, Naples, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-05-29",
+        "lng": 15.0594,
+        "lat": 41.9469,
+        "note": "Moved to Ramitelli Airfield on the Adriatic coast upon transferring to Fifteenth Air Force for heavy bomber escort; transitioned from P-47 Thunderbolts to P-51 Mustangs in June–July 1944 and painted aircraft tails red.",
+        "source": "AFHRA 332nd FG War Diary (May–Jun 1944); Haulman, Tuskegee Airmen Chronology",
+        "place": "Ramitelli Airfield, Molise, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-06-09",
+        "lng": 11.582,
+        "lat": 48.1351,
+        "note": "On its first deep penetration bomber escort to Munich, 332nd FG P-47 pilots engaged Luftwaffe Me 109 interceptors over north-eastern Italy, scoring five aerial victories while protecting Fifteenth Air Force B-24s.",
+        "source": "AFHRA 332nd FG Mission Report (9 Jun 1944); Haulman, Tuskegee Airmen Chronology",
+        "place": "Munich target area (Udine–Bavaria corridor), Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-06-25",
+        "lng": 13.7167,
+        "lat": 45.6333,
+        "note": "During a fighter sweep in P-47 Thunderbolts, 332nd FG pilots strafed and crippled the German torpedo boat TA22 (formerly Italian destroyer Giuseppe Missori) off Trieste; long credited as sunk in contemporary USAAF reports, the vessel was towed into Trieste and never returned to service.",
+        "source": "AFHRA 332nd FG Mission Report (25 Jun 1944); Haulman, Tuskegee Airmen Chronology",
+        "place": "Gulf of Trieste approaches, northern Adriatic Sea",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-07-18",
+        "lng": 10.1803,
+        "lat": 47.9839,
+        "note": "Now unified with all four squadrons (99th, 100th, 301st and 302nd FS) in P-51 Mustangs, 332nd FG downed eleven German fighters defending Fifteenth Air Force bombers raiding Memmingen.",
+        "source": "AFHRA 332nd FG Mission Report (18 Jul 1944); Haulman, Tuskegee Airmen Chronology",
+        "place": "Memmingen airfield approaches, Bavaria, Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-07-26",
+        "lng": 26.0254,
+        "lat": 44.9462,
+        "note": "Escorted Fifteenth Air Force heavy bombers through heavy flak and Romanian/German fighter opposition over the Ploesti refineries, shooting down four enemy fighters during the summer oil offensive.",
+        "source": "AFHRA 332nd FG Mission Reports (Jul–Aug 1944); Craven & Cate, AAF in WWII, Vol. III",
+        "place": "Ploesti oil refineries airspace, Romania",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1944-08-15",
+        "lng": 6.2333,
+        "lat": 43.1667,
+        "note": "Flew low-level coastal strafing missions against German radar sites and gun emplacements in support of the Allied amphibious landings in southern France.",
+        "source": "AFHRA 332nd FG Mission Report (15 Aug 1944)",
+        "place": "Toulon–Saint-Tropez coast (Operation Dragoon), southern France",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-10-12",
+        "lng": 17.75,
+        "lat": 46.85,
+        "note": "During a bomber escort and strafing mission into Hungary, 332nd FG pilots destroyed nine German aircraft in the air—including three Bf 109s downed by 1st Lt Lee Archer of the 302nd FS—plus numerous aircraft on airfields.",
+        "source": "AFHRA 332nd FG Mission Report (12 Oct 1944); Haulman, Tuskegee Airmen Chronology",
+        "place": "Lake Balaton and Blechhammer corridor, Hungary",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1945-03-24",
+        "lng": 13.405,
+        "lat": 52.52,
+        "note": "Flew a 1,600-mile round-trip bomber escort from Ramitelli to Berlin—the longest Fifteenth Air Force mission of the war—shooting down three Luftwaffe Me 262 jet fighters (Capt Roscoe Brown, 1st Lt Earl Lane and 2nd Lt Charles Brantley) and earning the Distinguished Unit Citation.",
+        "source": "AFHRA 332nd FG Mission Report (24 Mar 1945) & War Department General Order No. 89 (DUC Citation)",
+        "place": "Berlin (Daimler-Benz tank works escort), Germany",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-26",
+        "lng": 12.7383,
+        "lat": 43.9636,
+        "note": "Having relocated north to Cattolica Airfield in April, four 99th FS pilots shot down four Axis fighters over northern Italy—the final aerial victories scored by the Tuskegee Airmen in Europe.",
+        "source": "AFHRA 332nd FG War Diary (Apr 1945); Haulman, Tuskegee Airmen Chronology",
+        "place": "Cattolica Airfield and Po Valley airspace, northern Italy",
+        "confidence": "high",
+        "theater": "italy"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "us-442nd-rct",
+    "name": "442nd Regimental Combat Team (\"Go For Broke\")",
+    "abbr": "442 RCT",
+    "nation": "United States",
+    "side": "allied",
+    "echelon": "regiment",
+    "parent": "US Fifth Army (34th / 92nd Infantry Divisions) & US Seventh Army (36th Infantry Division)",
+    "theater": "italy",
+    "source": "NARA RG 407 (442nd Regimental Combat Team After-Action Reports & Unit Journals, 1944–1945); US Army Center of Military History",
+    "track": [
+      {
+        "date": "1944-06-26",
+        "lng": 10.6789,
+        "lat": 43.0794,
+        "note": "First combat action of the combined 442nd RCT (attached to 34th Infantry Division): encircles and destroys a German battalion holding Belvedere without preliminary artillery, earning the 100th Battalion a Presidential Unit Citation.",
+        "source": "NARA RG 407 (442nd RCT After-Action Report, Jun 1944); US Army CMH",
+        "place": "Belvedere and Suvereto, Tuscany, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-07-04",
+        "lng": 10.5756,
+        "lat": 43.4114,
+        "note": "Storms heavily fortified German ridge positions at Hill 140 and Castellina Marittima over four days of gruelling uphill combat, opening the Allied advance toward Livorno.",
+        "source": "NARA RG 407 (442nd RCT After-Action Report, Jul 1944)",
+        "place": "Hill 140 (\"Little Cassino\") and Castellina Marittima, Tuscany, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-07-25",
+        "lng": 10.6167,
+        "lat": 43.6833,
+        "note": "Reaches the south bank of the Arno River, conducts night reconnaissance patrols across the river under sniper and mortar fire, and is withdrawn in September for transfer to France.",
+        "source": "NARA RG 407 (442nd RCT After-Action Report, Jul–Sep 1944)",
+        "place": "Arno River sector, Tuscany, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-09-30",
+        "lng": 5.3698,
+        "lat": 43.2965,
+        "note": "Lands at Marseille and moves north by rail and truck up the Rhône Valley to join the 36th Infantry Division (US Seventh Army) in the Vosges Mountains.",
+        "source": "NARA RG 407 (442nd RCT Journal, Sep–Oct 1944)",
+        "place": "Marseille disembarkation, southern France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-10-15",
+        "lng": 6.7189,
+        "lat": 48.2083,
+        "note": "Launches its Vosges offensive in freezing autumn rain and dense fog, fighting through minefields and pine woods to capture the four wooded hills dominating Bruyères.",
+        "source": "NARA RG 407 (442nd RCT After-Action Report, Oct 1944); Jeffrey J. Clarke & Robert Ross Smith, Riviera to the Rhine (CMH)",
+        "place": "Bruyères approaches (Hills A, B, C and D), Vosges, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-10-18",
+        "lng": 6.7189,
+        "lat": 48.2083,
+        "note": "Clears Bruyères house by house against German mountain and Volksgrenadier defenders, liberating the town before pushing east toward Belmont and Biffontaine.",
+        "source": "NARA RG 407 (442nd RCT After-Action Report, 18 Oct 1944); Clarke & Smith, Riviera to the Rhine",
+        "place": "Bruyères liberated, Vosges, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-10-23",
+        "lng": 6.8031,
+        "lat": 48.2108,
+        "note": "3rd Battalion captures Biffontaine along the wooded ridge, briefly cut off behind German lines until 100th Battalion clears the supply road from Bruyères.",
+        "source": "NARA RG 407 (442nd RCT After-Action Report, 23 Oct 1944)",
+        "place": "Biffontaine, Vosges, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-10-27",
+        "lng": 6.835,
+        "lat": 48.215,
+        "note": "Ordered back into the line after barely 48 hours of rest to rescue the surrounded 1st Battalion, 141st Infantry Regiment (36th Division), advancing along a narrow, heavily mined forest ridge.",
+        "source": "NARA RG 407 (442nd RCT After-Action Report, 27 Oct 1944); Clarke & Smith, Riviera to the Rhine",
+        "place": "East of Biffontaine (Relief of the \"Lost Battalion\" begins), Vosges, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-10-30",
+        "lng": 6.8542,
+        "lat": 48.2186,
+        "note": "Following desperate bayonet charges up the German-held ridge by I and K Companies on 29–30 October, 3rd Battalion breaks through and rescues 211 trapped Texans; the RCT suffers over 800 casualties in the rescue and follow-on push.",
+        "source": "NARA RG 407 (442nd RCT After-Action Report, 30 Oct 1944); US Army CMH",
+        "place": "Rescue of the \"Lost Battalion\" (1st Bn, 141st Inf), Vosges, France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1944-11-17",
+        "lng": 7.45,
+        "lat": 43.875,
+        "note": "Withdrawn from the Vosges after 33 days of near-continuous combat, the rebuilt 442nd holds the mountainous Franco-Italian border in the Maritime Alps through the winter of 1944–1945.",
+        "source": "NARA RG 407 (442nd RCT Journal, Nov 1944–Mar 1945)",
+        "place": "Maritime Alps (Menton / Sospel sector), southern France",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1945-04-05",
+        "lng": 10.175,
+        "lat": 44.0083,
+        "note": "Secretly returned to Italy under 92nd Infantry Division, the 442nd scales the sheer 3,000-foot cliffs of Mount Folgorito by night and shatters the western anchor of the Gothic Line in 32 minutes; Pfc Sadao Munemori earns the Medal of Honor at Seravezza.",
+        "source": "NARA RG 407 (442nd RCT After-Action Report, 5 Apr 1945); Ernest F. Fisher, Cassino to the Alps (CMH)",
+        "place": "Mount Folgorito and Seravezza (Gothic Line, Operation Second Wind), Apuan Alps, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1945-04-11",
+        "lng": 10.0978,
+        "lat": 44.0792,
+        "note": "Exploiting the Gothic Line breach, Nisei troops descend from the Apuan Alps to liberate Massa and the marble-quarrying city of Carrara.",
+        "source": "NARA RG 407 (442nd RCT After-Action Report, Apr 1945); Fisher, Cassino to the Alps",
+        "place": "Carrara and Massa, Tuscany, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1945-04-21",
+        "lng": 10.0933,
+        "lat": 44.1614,
+        "note": "2nd Lt Daniel Inouye destroys three German machine-gun nests on Colle Musatello despite losing his right arm (earning the Medal of Honor); the 442nd pursues collapsing Axis forces to Genoa and Turin by 2 May 1945.",
+        "source": "NARA RG 407 (442nd RCT After-Action Report, Apr–May 1945); US Army CMH Medal of Honor Citations",
+        "place": "San Terenzo Monti and Colle Musatello, Liguria/Tuscany, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "de-1-fallschirmjager",
+    "name": "1st Fallschirmjäger Division (7. Flieger-Division)",
+    "abbr": "1 FJD",
+    "nation": "Germany",
+    "side": "axis",
+    "echelon": "division",
+    "parent": "XI. Fliegerkorps / LXXVI Panzer Corps / I Parachute Corps (Tenth Army)",
+    "theater": "italy",
+    "source": "BA-MA RL 33/1–38 (7. Flieger-Division / 1. Fallschirmjäger-Division Kriegstagebücher, 1941–1945); M. Blumenson, Salerno to Cassino & E. F. Fisher, Cassino to the Alps (US Army CMH); N. C. Phillips, Italy Vol. I (NZ Official History)",
+    "track": [
+      {
+        "date": "1941-05-20",
+        "lng": 23.8317,
+        "lat": 35.5317,
+        "note": "As 7. Flieger-Division, drops in Operation Merkur onto western Crete; suffers devastating casualties against 2nd New Zealand Division before capturing Hill 107 and securing Maleme airfield for mountain reinforcements.",
+        "source": "BA-MA RL 33/4 (7. Flieger-Division Crete Report, May 1941); D. M. Davin, Crete (NZ Official History)",
+        "place": "Maleme Airfield and Chania, Crete, Greece",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1941-05-21",
+        "lng": 25.1803,
+        "lat": 35.3397,
+        "note": "Eastern airborne drops land directly onto prepared British, Australian, and Greek defences, incurring crippling losses until the western breakthrough at Maleme forces an Allied evacuation.",
+        "source": "BA-MA RL 33/4 (7. Flieger-Division Crete Report, May 1941)",
+        "place": "Heraklion and Rethymno, Crete, Greece",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1941-09-29",
+        "lng": 30.9333,
+        "lat": 59.845,
+        "note": "Flown urgently to Army Group North as elite ground infantry, fighting brutal swamp and winter trench battles to contain the Soviet bridgehead on the eastern bank of the Neva.",
+        "source": "BA-MA RL 33/11 (7. Flieger-Division KTB, Sep–Dec 1941)",
+        "place": "Neva Bridgehead (Nevskaya Dubrovka), Leningrad Front, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1942-11-15",
+        "lng": 34.3333,
+        "lat": 56.2667,
+        "note": "Holds critical sectors of Army Group Centre during the Soviet Operation Mars winter offensive before withdrawing to France in spring 1943 and redesignating as 1. Fallschirmjäger-Division.",
+        "source": "BA-MA RL 33/18 (7. Flieger-Division KTB, Nov 1942–Mar 1943)",
+        "place": "Rzhev–Sychevka Salient, Eastern Front, USSR",
+        "confidence": "high",
+        "theater": "eastern-front"
+      },
+      {
+        "date": "1943-07-13",
+        "lng": 15.05,
+        "lat": 37.3983,
+        "note": "Air-lifted from southern France and dropped onto the Catania plain to block British Eighth Army's advance toward Messina, clashing fiercely with 1st Parachute Brigade and 50th Division at Primosole Bridge.",
+        "source": "BA-MA RL 33/24 (1. FJD KTB, Jul 1943); A. N. Garland, Sicily and the Surrender of Italy",
+        "place": "Primosole Bridge (Simeto River), Catania Plain, Sicily, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1943-09-25",
+        "lng": 15.5446,
+        "lat": 41.4622,
+        "note": "Conducts skilled mobile delaying actions up the Adriatic flank against Eighth Army, blowing bridges and mining mountain approaches to buy time for the Winter Line fortifications.",
+        "source": "BA-MA RL 33/26 (1. FJD KTB, Sep–Oct 1943)",
+        "place": "Foggia and the Biferno River, Apulia, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1943-12-20",
+        "lng": 14.4036,
+        "lat": 42.3556,
+        "note": "Fallschirmjäger-Regiment 3 turns the medieval coastal town into a fortress of rubble and mines, fighting the 1st Canadian Infantry Division house-by-house for eight days before withdrawing on 28 December.",
+        "source": "BA-MA RL 33/28 (1. FJD KTB, Dec 1943); G. W. L. Nicholson, The Canadians in Italy",
+        "place": "Ortona, Abruzzo, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-02-26",
+        "lng": 13.8139,
+        "lat": 41.49,
+        "note": "Relieves 90th Panzergrenadier Division in the devastated Cassino sector following the Allied bombing of the Abbey, fortifying limestone caves, cellars, and masonry rubble under Gen-Lt Richard Heidrich.",
+        "source": "BA-MA RL 33/31 (1. FJD KTB, Feb 1944); M. Blumenson, Salerno to Cassino",
+        "place": "Monte Cassino (Town and Abbey Ruins), Lazio, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-03-15",
+        "lng": 13.8289,
+        "lat": 41.4864,
+        "note": "Emerges from deep stone cellars after the massive saturation bombing of Operation Dickens to repulse New Zealand and Indian infantry assaults amidst the moonscape of Cassino town.",
+        "source": "BA-MA RL 33/31 (1. FJD KTB, Mar 1944); N. C. Phillips, Italy Vol. I (NZ Official History)",
+        "place": "Castle Hill and Cassino Railway Station, Lazio, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-05-18",
+        "lng": 13.7486,
+        "lat": 41.4981,
+        "note": "Outflanked by the Polish II Corps on Monte Cairo and the French Expeditionary Corps in the Aurunci Mountains during Operation Diadem, evacuates the Abbey ruins in good order into the Hitler Line.",
+        "source": "BA-MA RL 33/33 (1. FJD KTB, May 1944); E. F. Fisher, Cassino to the Alps",
+        "place": "Monte Cassino Evacuation (Piedimonte San Germano), Lazio, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-09-18",
+        "lng": 12.5695,
+        "lat": 44.0678,
+        "note": "Fights a stubborn defensive battle along the Adriatic anchor of the Gothic Line before retiring across the swollen rivers of the Romagna plain.",
+        "source": "BA-MA RL 33/35 (1. FJD KTB, Sep 1944); C. J. C. Molony, Mediterranean and Middle East, Vol. VI",
+        "place": "Rimini and San Fortunato Ridge (Gothic Line), Emilia-Romagna, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1945-04-16",
+        "lng": 11.8833,
+        "lat": 44.3667,
+        "note": "Heavily mauled during the Allied Spring Offensive across the Senio and Santerno rivers; surviving kampfgruppen retreat north across the Po under constant Allied fighter-bomber attack.",
+        "source": "BA-MA RL 33/38 (1. FJD Final Reports, Apr 1945); E. F. Fisher, Cassino to the Alps",
+        "place": "Senio River and Bologna Approaches, Emilia-Romagna, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1945-05-02",
+        "lng": 12.2167,
+        "lat": 46.14,
+        "note": "Lays down arms alongside German Army Group C under the Caserta instrument of surrender, ending four years of continuous combat across three theatres.",
+        "source": "BA-MA RL 33/38 (Army Group C Surrender Records, May 1945)",
+        "place": "Belluno and the Piave Valley, Veneto, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "in-8th-indian-div",
+    "name": "8th Indian Infantry Division",
+    "abbr": "8 IND DIV",
+    "nation": "British India",
+    "side": "allied",
+    "echelon": "division",
+    "parent": "V Corps / XIII Corps / Eighth British Army / Fifth US Army",
+    "theater": "italy",
+    "source": "TNA WO 170/1416–1423 (8th Indian Division War Diaries, Italy, 1943–1945); Official History of the Indian Armed Forces in the Second World War: The Campaign in Italy 1943–45 (1960); C. J. C. Molony, The Mediterranean and Middle East, Vol. V & VI (HMSO)",
+    "track": [
+      {
+        "date": "1940-10-25",
+        "lng": 77.7064,
+        "lat": 28.9845,
+        "note": "8th Indian Infantry Division is raised at Meerut as part of the wartime expansion of the Indian Army, combining British, Indian, and Gurkha battalions.",
+        "source": "TNA WO 169/3284 (8th Indian Division War Diary, 1940–1941)",
+        "place": "Meerut, United Provinces, British India",
+        "confidence": "high",
+        "theater": "burma"
+      },
+      {
+        "date": "1941-08-25",
+        "lng": 48.2934,
+        "lat": 30.3392,
+        "note": "In Operation Countenance, 8th Indian Division secures the vital Anglo-Iranian oil refineries at Abadan and advances northwards to link up with Soviet forces.",
+        "source": "TNA WO 169/3285 (8th Indian Division War Diary, Aug 1941)",
+        "place": "Abadan and Khorramshahr, Khuzestan, Persia",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1943-09-24",
+        "lng": 17.247,
+        "lat": 40.4644,
+        "note": "Shipped from the Levant to join General Montgomery's Eighth Army, 8th Indian Division disembarks at Taranto and moves rapidly northwards towards the Adriatic front.",
+        "source": "TNA WO 169/14738 (8th Indian Division War Diary, Sep 1943)",
+        "place": "Taranto, Apulia, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1943-11-02",
+        "lng": 14.6194,
+        "lat": 41.9178,
+        "note": "In its first major Italian battle, 19th Indian Brigade forces the River Trigno in pouring rain and storms the ridge-top village of Tufillo against stubborn German rearguards.",
+        "source": "TNA WO 169/14739 (8th Indian Division War Diary, Nov 1943)",
+        "place": "River Trigno and Tufillo, Abruzzo, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1943-11-27",
+        "lng": 14.4444,
+        "lat": 42.2122,
+        "note": "Spearheading Eighth Army's Sangro offensive, 17th and 19th Brigades wade the swollen river and capture Mozzagrogna, breaching the eastern anchor of the German Winter Line.",
+        "source": "TNA WO 169/14739 (8th Indian Division War Diary, Nov 1943)",
+        "place": "Mozzagrogna and the River Sangro, Abruzzo, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1943-12-22",
+        "lng": 14.3536,
+        "lat": 42.3133,
+        "note": "In bitter winter close-quarter combat alongside 1st Canadian Division's fight for Ortona, 1/5th Royal Gurkhas and 3/8th Punjabis clear Villa Grande house by house.",
+        "source": "TNA WO 169/14740 (8th Indian Division War Diary, Dec 1943)",
+        "place": "Villa Grande and the River Moro, Abruzzo, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-05-11",
+        "lng": 13.8389,
+        "lat": 41.4525,
+        "note": "Opening Operation Diadem, 8th Indian Division forces the rapid-flowing Rapido River under intense shellfire, builds Bailey bridges within 24 hours, and breaks the Gustav Line south of Cassino.",
+        "source": "TNA WO 170/1417 (8th Indian Division War Diary, May 1944)",
+        "place": "Sant'Angelo in Theodice, River Rapido, Lazio, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-05-15",
+        "lng": 13.7889,
+        "lat": 41.4414,
+        "note": "Clearing Pignataro Interamna with Canadian armoured support, the division opens the Liri Valley floor for the Allied breakout towards Rome.",
+        "source": "TNA WO 170/1417 (8th Indian Division War Diary, May 1944)",
+        "place": "Pignataro Interamna, Liri Valley, Lazio, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-06-17",
+        "lng": 12.6167,
+        "lat": 43.0707,
+        "note": "Driving swiftly north of Rome through the Tiber Valley, 8th Indian Division liberates Assisi intact and pushes German rearguards back into Tuscany.",
+        "source": "TNA WO 170/1418 (8th Indian Division War Diary, Jun 1944)",
+        "place": "Assisi and Perugia Approaches, Umbria, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-08-11",
+        "lng": 11.2558,
+        "lat": 43.7696,
+        "note": "Entering the southern quarters of Florence alongside South African and New Zealand troops, 8th Indian Division clears the Arno banks and prepares to assault the Apennine passes.",
+        "source": "TNA WO 170/1419 (8th Indian Division War Diary, Aug 1944)",
+        "place": "Florence and the River Arno, Tuscany, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-09-18",
+        "lng": 11.5889,
+        "lat": 44.0083,
+        "note": "Scaling precipitous Apennine ridges supplied solely by mule trains, the division storms the concrete bunkers of the Gothic Line on the Florence–Faenza axis.",
+        "source": "TNA WO 170/1420 (8th Indian Division War Diary, Sep 1944)",
+        "place": "Femmina Morta and Monte Veruca, Gothic Line, Tuscany, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1944-12-26",
+        "lng": 10.4819,
+        "lat": 44.0736,
+        "note": "Rushed to reinforce US 92nd Infantry Division against the Axis Operation Wintergewitter offensive, 19th and 21st Brigades halt the German-Italian thrust and restore the line by 28 December.",
+        "source": "TNA WO 170/1421 (8th Indian Division War Diary, Dec 1944)",
+        "place": "Barga and the Serchio Valley, Tuscany, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1945-04-09",
+        "lng": 11.9111,
+        "lat": 44.4194,
+        "note": "Launching Operation Buckland, 8th Indian Division storms the towering floodbanks of the Senio behind heavy air bombardment and flamethrowers, earning two Victoria Crosses and opening the road to Ferrara and the Po.",
+        "source": "TNA WO 170/1423 (8th Indian Division War Diary, Apr 1945)",
+        "place": "River Senio (Lugo Sector), Emilia-Romagna, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "raf-249-squadron",
+    "name": "No. 249 (Gold Coast) Squadron RAF",
+    "abbr": "249 Sqn",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "battalion",
+    "parent": "No. 11 Group / AHQ Malta",
+    "theater": "italy",
+    "source": "TNA AIR 27/1496 (No. 249 Squadron Operations Record Book, 1940–1942); I. S. O. Playfair, The Mediterranean and Middle East, Vol. III (HMSO)",
+    "track": [
+      {
+        "date": "1940-05-16",
+        "lng": -1.1956,
+        "lat": 53.8344,
+        "note": "No. 249 Squadron reformed as a Fighter Command unit, initially receiving Spitfire Mk Is before converting to Hawker Hurricane Mk Is in June 1940.",
+        "source": "TNA AIR 27/1496 (249 Sqn ORB, May 1940); History of War (https://www.historyofwar.org/air/units/RAF/249_wwII.html)",
+        "place": "RAF Church Fenton, Yorkshire, United Kingdom",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-08-14",
+        "lng": -1.7475,
+        "lat": 51.1522,
+        "note": "Moved south from No. 12 Group to No. 10 Group at Boscombe Down to reinforce southern England during the peak of the Luftwaffe's Adlerangriff offensive.",
+        "source": "TNA AIR 27/1496 (249 Sqn ORB, Aug 1940); History of War (https://www.historyofwar.org/air/units/RAF/249_wwII.html)",
+        "place": "RAF Boscombe Down, Wiltshire, United Kingdom",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-08-16",
+        "lng": -1.4044,
+        "lat": 50.9097,
+        "note": "Flight Lieutenant J. B. Nicolson's Hurricane was hit and set ablaze by a Bf 110; despite severe burns he remained in the cockpit to shoot down an enemy Bf 110 before baling out, winning Fighter Command's sole Battle of Britain Victoria Cross.",
+        "source": "TNA AIR 27/1496 (249 Sqn ORB, 16 Aug 1940); London Gazette 34993 (https://www.thegazette.co.uk/London/issue/34993/page/6569)",
+        "place": "Southampton / Gosport airspace, Hampshire, United Kingdom",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-09-01",
+        "lng": 0.1542,
+        "lat": 51.7217,
+        "note": "Transferred to No. 11 Group at North Weald, entering the front line of the London defence sector two days before the airfield suffered a heavy Luftwaffe bombing raid.",
+        "source": "TNA AIR 27/1496 (249 Sqn ORB, Sept 1940); History of War (https://www.historyofwar.org/air/units/RAF/249_wwII.html)",
+        "place": "RAF North Weald, Essex, United Kingdom",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-09-15",
+        "lng": 0.2167,
+        "lat": 51.35,
+        "note": "Battle of Britain Day: scrambled repeatedly from North Weald against two major Luftwaffe daylight raids on London, claiming multiple Dornier Do 17 and Bf 109 victories as Fighter Command broke the German daylight offensive.",
+        "source": "TNA AIR 27/1496 (249 Sqn ORB, 15 Sept 1940); History of War (https://www.historyofwar.org/air/units/RAF/249_wwII.html)",
+        "place": "South-East London and Kent approaches, United Kingdom",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1940-10-29",
+        "lng": 0.55,
+        "lat": 51.5,
+        "note": "Engaged high-altitude Messerschmitt Bf 109 fighter-bomber sweeps over Kent and the Thames Estuary as the Battle of Britain transitioned into autumn attrition.",
+        "source": "TNA AIR 27/1496 (249 Sqn ORB, Oct 1940); History of War (https://www.historyofwar.org/air/units/RAF/249_wwII.html)",
+        "place": "RAF North Weald / Thames Estuary, United Kingdom",
+        "confidence": "high",
+        "theater": "nw-europe"
+      },
+      {
+        "date": "1941-05-21",
+        "lng": 14.4153,
+        "lat": 35.8936,
+        "note": "Operation Splice: flew Hurricane Mk IIs off HMS Ark Royal in the western Mediterranean to land at Ta' Qali, beginning eighteen months at the heart of the defence of Fortress Malta.",
+        "source": "TNA AIR 27/1496 (249 Sqn ORB, May 1941); I. S. O. Playfair, Mediterranean and Middle East, Vol. II (https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-II/)",
+        "place": "RAF Ta' Qali (Takali), Malta",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1942-03-07",
+        "lng": 14.4153,
+        "lat": 35.8936,
+        "note": "Operation Spotter: received the first Supermarine Spitfire Mk Vs flown into Malta from HMS Eagle, giving 249 Squadron a fighter capable of matching the Luftwaffe's Bf 109Fs over the island.",
+        "source": "TNA AIR 27/1496 (249 Sqn ORB, March 1942); I. S. O. Playfair, Mediterranean and Middle East, Vol. III (https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-III/)",
+        "place": "RAF Ta' Qali, Malta",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1942-04-20",
+        "lng": 14.4153,
+        "lat": 35.8936,
+        "note": "Operation Calendar: reinforced by Spitfires flown off USS Wasp, but heavy Fliegerkorps II raids struck Ta' Qali within hours of arrival, destroying or damaging dozens of aircraft on the ground.",
+        "source": "TNA AIR 27/1496 (249 Sqn ORB, April 1942); I. S. O. Playfair, Mediterranean and Middle East, Vol. III (https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-III/)",
+        "place": "RAF Ta' Qali, Malta",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1942-05-10",
+        "lng": 14.5186,
+        "lat": 35.8958,
+        "note": "Following Operation Bowery's rapid refuelling turnaround, 249 Squadron joined Malta's reinforced Spitfire wings to intercept massive Axis raids on the fast minelayer HMS Welshman in Grand Harbour, turning the tide of the air battle.",
+        "source": "TNA AIR 27/1496 (249 Sqn ORB, May 1942); I. S. O. Playfair, Mediterranean and Middle East, Vol. III (https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-III/)",
+        "place": "Grand Harbour, Valletta and Ta' Qali, Malta",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1942-07-27",
+        "lng": 14.5733,
+        "lat": 35.8653,
+        "note": "Intercepted Axis fighter-bomber sweeps off Malta; Sergeant George 'Buzz' Beurling shot down four Axis aircraft (two Macchi C.202s and two Bf 109Fs) in a single day's operations with 249 Squadron.",
+        "source": "TNA AIR 27/1496 (249 Sqn ORB, July 1942); History of War (https://www.historyofwar.org/air/units/RAF/249_wwII.html)",
+        "place": "Zonqor Point / south-east Malta airspace",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1942-08-13",
+        "lng": 14.48,
+        "lat": 35.93,
+        "note": "Flew continuous standing patrols from Ta' Qali to provide fighter cover for the battered Operation Pedestal merchantmen, including the crippled tanker SS Ohio, as they limped into Grand Harbour to save Malta from starvation.",
+        "source": "TNA AIR 27/1496 (249 Sqn ORB, Aug 1942); I. S. O. Playfair, Mediterranean and Middle East, Vol. III (https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-III/)",
+        "place": "Approaches to Grand Harbour, Malta (Operation Pedestal)",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1942-11-15",
+        "lng": 14.4422,
+        "lat": 35.8339,
+        "note": "Relocated from Ta' Qali to the newly completed airfield at Qrendi as Axis air superiority over Malta ended, transitioning to offensive fighter sweeps over Sicily and Axis shipping lanes.",
+        "source": "TNA AIR 27/1496 (249 Sqn ORB, Nov 1942); History of War (https://www.historyofwar.org/air/units/RAF/249_wwII.html)",
+        "place": "RAF Qrendi, Malta",
+        "confidence": "high",
+        "theater": "italy"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "de-7th-flieger-div",
+    "name": "7. Flieger-Division (Fallschirmjäger)",
+    "abbr": "7 FlgDiv",
+    "nation": "Germany",
+    "side": "axis",
+    "echelon": "division",
+    "parent": "de-11th-fliegerkorps",
+    "theater": "italy",
+    "source": "BA-MA RL 32 (7. Flieger-Division War Records, Apr–Jun 1941); D.M. Davin, Crete (NZ Official History, 1953); Playfair, Vol. II (HMSO, 1956)",
+    "track": [
+      {
+        "date": "1941-04-26",
+        "lng": 22.9969,
+        "lat": 37.9261,
+        "note": "Fallschirmjäger-Regiment 2 dropped by parachute and glider to seize the Corinth Canal bridge and cut off withdrawing Commonwealth forces; the bridge blew up during the engagement.",
+        "source": "BA-MA RL 32; Playfair, Vol. II (HMSO, 1956)",
+        "place": "Corinth Canal, Greece",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1941-05-20",
+        "lng": 23.8331,
+        "lat": 35.5314,
+        "note": "Operation Merkur opened at 08:00: Luftlande-Sturm-Regiment dropped around Maleme and Prison Valley; divisional commander Generalleutnant Süssmann was killed when his glider crashed on Aegina.",
+        "source": "BA-MA RL 32; Davin, Crete (1953)",
+        "place": "Maleme Airfield & Hill 107, western Crete",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1941-05-21",
+        "lng": 23.8317,
+        "lat": 35.5322,
+        "note": "After New Zealand 22nd Battalion withdrew from Hill 107 overnight, Fallschirmjäger secured Maleme runway under artillery fire, allowing Ju 52 transports to air-land 5th Mountain Division.",
+        "source": "Davin, Crete (1953); Playfair, Vol. II (1956)",
+        "place": "Maleme Airfield runway, Crete",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1941-05-25",
+        "lng": 23.9636,
+        "lat": 35.4978,
+        "note": "Fought bitter house-to-house battles with 2nd New Zealand Division for Galatas before breaking through towards Canea and Suda Bay.",
+        "source": "Davin, Crete (1953)",
+        "place": "Galatas, near Canea (Chania), Crete",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1941-05-29",
+        "lng": 25.1803,
+        "lat": 35.3397,
+        "note": "Relieved surviving pockets of 1st and 2nd Fallschirmjäger Regiments after British and Australian garrisons evacuated Heraklion and capitulated at Retimo.",
+        "source": "Playfair, Vol. II (HMSO, 1956); Long (1953)",
+        "place": "Heraklion & Retimo, northern Crete",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1941-06-01",
+        "lng": 24.1369,
+        "lat": 35.2008,
+        "note": "Completed occupation of Crete, but 7. Flieger-Division suffered over 3,000 killed and missing—leading Hitler to forbid future large-scale German airborne drops.",
+        "source": "BA-MA RL 32; Davin (1953)",
+        "place": "Sphakia, southern Crete",
+        "confidence": "high",
+        "theater": "italy"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "rn-10th-sub-flotilla",
+    "name": "10th Submarine Flotilla, Royal Navy (Malta)",
+    "abbr": "10th Sub Flot",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "brigade",
+    "parent": "Parent formation not stated in the sourced pack",
+    "theater": "italy",
+    "source": "TNA ADM 199 (10th Submarine Flotilla War Diaries, 1941–42); S.W. Roskill, The War at Sea, Vols. I–II (HMSO, 1954–56)",
+    "track": [
+      {
+        "date": "1941-09-01",
+        "lng": 14.5022,
+        "lat": 35.9019,
+        "note": "Formally constituted as the 10th Submarine Flotilla under Captain George 'Shrimp' Simpson, operating U-class submarines (Upholder, Urge, Upright, Utmost) against Axis North Africa convoys.",
+        "source": "TNA ADM 199; Roskill, Vol. I (1954)",
+        "place": "Lazaretto Creek, Manoel Island, Malta",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1941-09-18",
+        "lng": 13.65,
+        "lat": 33.4,
+        "note": "HMS Upholder (Lt-Cdr Malcolm Wanklyn VC) sank the large Italian troopships Neptunia and Oceania (19,500 GRT each) in a single dawn attack.",
+        "source": "TNA ADM 199; Roskill, Vol. I (1954)",
+        "place": "Off Tripoli Approaches, Central Mediterranean",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1942-04-01",
+        "lng": 15.65,
+        "lat": 37.85,
+        "note": "HMS Urge (Lt-Cdr Edward Tomkinson) torpedoed and sank the Italian light cruiser Giovanni delle Bande Nere off Stromboli.",
+        "source": "TNA ADM 199; Roskill, Vol. II (1956)",
+        "place": "Strait of Messina approaches, Ionian Sea",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1942-04-27",
+        "lng": 14.5067,
+        "lat": 35.9036,
+        "note": "Intense II Fliegerkorps mining and bombing of Lazaretto Creek forced the flotilla to withdraw temporarily to Alexandria; HMS Upholder and HMS Urge were lost on patrol in April.",
+        "source": "TNA ADM 199; Roskill, Vol. II (1956)",
+        "place": "Marsamxett Harbour, Malta (Emergency Withdrawal)",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1942-07-20",
+        "lng": 14.5022,
+        "lat": 35.9019,
+        "note": "Returned to Malta as Spitfires regained local air control, resuming intensive interdiction of Rommel's fuel tankers ahead of El Alamein.",
+        "source": "TNA ADM 199; Playfair, Vol. III (1960)",
+        "place": "Manoel Island, Malta (Return to Operations)",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1942-11-20",
+        "lng": 14.5186,
+        "lat": 35.8953,
+        "note": "With the arrival of the Stoneage convoy lifting the siege of Malta, 10th Flotilla submarines shifted to full offensive patrols against Axis supply lines into Tunisia.",
+        "source": "Roskill, The War at Sea, Vol. II (1956)",
+        "place": "Grand Harbour / Central Mediterranean",
+        "confidence": "high",
+        "theater": "italy"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "rn-mediterranean-fleet-matapan",
+    "name": "Royal Navy Mediterranean Fleet (Battle of Cape Matapan)",
+    "abbr": "Med Fleet",
+    "nation": "United Kingdom",
+    "side": "allied",
+    "echelon": "corps",
+    "parent": "Parent formation not stated in the sourced pack",
+    "theater": "italy",
+    "source": "TNA ADM 199/796 (Admiral Cunningham's Despatch on Cape Matapan); Stephen Roskill, The War at Sea, Vol. I (1954)",
+    "track": [
+      {
+        "date": "1941-03-27",
+        "lng": 29.885,
+        "lat": 31.198,
+        "note": "Warned by Ultra decrypts of an Italian sortie against Greece convoys, Admiral Sir Andrew Cunningham sailed after dark with Warspite, Valiant, Barham, Formidable, and nine destroyers.",
+        "source": "TNA ADM 199/796; Roskill (1954)",
+        "place": "Alexandria Naval Base, Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-03-28",
+        "lng": 20.95,
+        "lat": 35.33,
+        "note": "HMS Formidable's Albacores torpedoed battleship Vittorio Veneto and crippled heavy cruiser Pola; at 22:28 Cunningham's battleships ambushed and sank Zara, Fiume, Pola, and two destroyers in four minutes of radar-directed fire.",
+        "source": "TNA ADM 199/796; Greene & Massignani (1998)",
+        "place": "South of Gavdos Island & Cape Matapan (35°20'N, 20°57'E)",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1941-03-29",
+        "lng": 21.1,
+        "lat": 35.6,
+        "note": "Picked up over 900 Italian survivors before Luftwaffe Ju 88 attacks forced withdrawal; Cunningham broadcast the survivors' coordinates in plain language to the Italian Admiralty.",
+        "source": "TNA ADM 199/796; Roskill (1954)",
+        "place": "Ionian Sea rescue zone (south-west of Peloponnese)",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1941-03-30",
+        "lng": 29.885,
+        "lat": 31.198,
+        "note": "Returned triumphantly to Alexandria without losing a single surface ship, securing Royal Navy night-fighting mastery of the eastern Mediterranean.",
+        "source": "Roskill (1954)",
+        "place": "Alexandria Harbour, Egypt",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-04-21",
+        "lng": 13.1913,
+        "lat": 32.95,
+        "note": "Warspite, Valiant, and Barham bombarded Tripoli harbour for 42 minutes, firing over 500 15-inch shells into Axis supply shipping.",
+        "source": "Roskill (1954)",
+        "place": "Off Tripoli, Libya (Operation MD 2)",
+        "confidence": "high",
+        "theater": "north-africa"
+      },
+      {
+        "date": "1941-05-22",
+        "lng": 23.6,
+        "lat": 35.75,
+        "note": "Fought off Axis seaborne invasion convoys to Crete under relentless Luftwaffe dive-bombing, suffering severe cruiser and destroyer losses.",
+        "source": "Roskill (1954)",
+        "place": "North-west of Crete (Battle of Crete)",
+        "confidence": "high",
+        "theater": "italy"
+      }
+    ],
+    "confidence": "high",
+    "featured": true
+  },
+  {
+    "id": "it-1st-cruiser-div-matapan",
+    "name": "1st Cruiser Division (Regia Marina — Zara, Fiume, Pola)",
+    "abbr": "1ª Div Inc",
+    "nation": "Italy",
+    "side": "axis",
+    "echelon": "brigade",
+    "parent": "it-regia-marina-matapan",
+    "theater": "italy",
+    "source": "Ufficio Storico della Marina Militare (La battaglia di Gaudo e Matapan); Jack Greene & Alessandro Massignani, The Naval War in the Mediterranean (1998)",
+    "track": [
+      {
+        "date": "1940-07-09",
+        "lng": 17.35,
+        "lat": 38.45,
+        "note": "Heavy cruisers Zara, Fiume, and Pola engaged Royal Navy cruisers in the first fleet action between Britain and Italy.",
+        "source": "Greene & Massignani (1998)",
+        "place": "Off Punta Stilo (Calabria), Ionian Sea",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1940-11-27",
+        "lng": 8.85,
+        "lat": 38.4,
+        "note": "Fought an inconclusive long-range gunnery duel with Force H cruisers before breaking off under orders.",
+        "source": "Greene & Massignani (1998)",
+        "place": "Off Cape Spartivento (Teulada), Sardinia",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1941-03-26",
+        "lng": 17.2297,
+        "lat": 40.4644,
+        "note": "Sailed under Ammiraglio Carlo Cattaneo with Zara, Fiume, Pola, and the 9th Destroyer Flotilla to join Admiral Iachino's Operation Gaudo.",
+        "source": "USMM; Greene & Massignani (1998)",
+        "place": "Taranto Naval Base, Italy",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1941-03-28",
+        "lng": 20.95,
+        "lat": 35.35,
+        "note": "After Pola was immobilised by a Fleet Air Arm torpedo at 19:50, Cattaneo turned back with Zara, Fiume, and four destroyers to assist her, steaming blindly without radar into three British battleships.",
+        "source": "Greene & Massignani (1998); Roskill (1954)",
+        "place": "West of Cape Matapan (35°21'N, 20°57'E)",
+        "confidence": "high",
+        "theater": "italy"
+      },
+      {
+        "date": "1941-03-29",
+        "lng": 20.98,
+        "lat": 35.32,
+        "note": "Zara, Fiume, Pola, Alfieri, and Carducci all sank between 23:15 and 04:03 with 2,303 Italian officers and ratings lost, including Admiral Cattaneo.",
+        "source": "USMM; Roskill (1954)",
+        "place": "Cape Matapan (35°19'N, 20°59'E)",
+        "confidence": "high",
+        "theater": "italy"
+      }
+    ],
+    "confidence": "high"
+  }
+]

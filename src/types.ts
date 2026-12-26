@@ -99,6 +99,8 @@ export interface Battle {
   name: string;
   theater: TheaterId;
   date: string;
+  /** Inclusive end date when the source gives a span. */
+  endDate?: string;
   lng: number;
   lat: number;
   zoom: number;
